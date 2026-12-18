@@ -1,0 +1,28 @@
+{
+ "ts": "20261218T004736Z",
+ "who": "b",
+ "site": "numfusa",
+ "method": "PUT",
+ "path": "/wiki/rest/api/content/9633794/restriction",
+ "request_body": [
+  {
+   "operation": "update",
+   "restrictions": {
+    "user": {
+     "results": [
+      {
+       "type": "known",
+       "accountId": "712020:4a2ffddb-c6af-4bbb-ac6f-95f91d5bddea"
+      }
+     ]
+    },
+    "group": {
+     "results": []
+    }
+   }
+  }
+ ],
+ "status": 200,
+ "content_type": "application/json",
+ "response_text": "{\"results\":[{\"operation\":\"read\",\"restrictions\":{\"user\":{\"results\":[],\"start\":0,\"limit\":200,\"size\":0},\"group\":{\"results\":[],\"start\":0,\"limit\":200,\"size\":0}},\"_expandable\":{\"content\":\"/rest/api/content/9633794\"},\"_links\":{\"self\":\"https://numfusa.atlassian.net/wiki/rest/api/content/9633794/restriction/byOperation/read\"}},{\"operation\":\"update\",\"restrictions\":{\"user\":{\"results\":[{\"type\":\"known\",\"accountId\":\"712020:4a2ffddb-c6af-4bbb-ac6f-95f91d5bddea\",\"accountType\":\"atlassian\",\"email\":\"numfusa@gmail.com\",\"publicName\":\"Test\",\"profilePicture\":{\"path\":\"/wiki/aa-avatar/712020:4a2ffddb-c6af-4bbb-ac6f-95f91d5bddea\",\"width\":48,\"height\":48,\"isDefault\":false},\"displayName\":\"Test\",\"isExternalCollaborator\":false,\"isGuest\":false,\"locale\":\"en_US\",\"accountStatus\":\"active\",\"_expandable\":{\"operations\":\"\",\"personalSpace\":\"\"},\"_links\":{\"self\":\"https://numfusa.atlassian.net/wiki/rest/api/user?accountId=712020:4a2ffddb-c6af-4bbb-ac6f-95f91d5bddea\"}}],\"start\":0,\"limit\":200,\"size\":1},\"group\":{\"results\":[],\"start\":0,\"limit\":200,\"size\":0}},\"_expandable\":{\"content\":\"/rest/api/content/9633794\"},\"_links\":{\"self\":\"https://numfusa.atlassian.net/wiki/rest/api/content/9633794/restriction/byOperation/update\"}}],\"start\":0,\"limit\":200,\"size\":2,\"restrictionsHash\":\"534cf9b4a2f09357e68fe799cc7efe863482ad3919fd0ffcd4013b2de6522a70\",\"_links\":{\"context\":\"/wiki\",\"base\":\"https://numfusa.atlassian.net/wiki\",\"byOperation\":\"https://numfusa.atlassian.net/wiki/rest/api/content/9633794/restriction/byOperation\"}}"
+}

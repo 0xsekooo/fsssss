@@ -1,0 +1,83 @@
+{
+ "target_account": "B",
+ "actor": "A",
+ "steps": [],
+ "status_before_b": {
+  "result": {
+   "data": {
+    "setupCompleted": false,
+    "setupAt": null
+   }
+  }
+ },
+ "status_before_a": {
+  "result": {
+   "data": {
+    "setupCompleted": false,
+    "setupAt": null
+   }
+  }
+ },
+ "generate_status": 200,
+ "generate_response_keys": [
+  "qrCodeUrl",
+  "secret",
+  "setupCompleted"
+ ],
+ "secret_len": 32,
+ "qrCodeUrl_present": true,
+ "setupCompleted_returned": false,
+ "verify_http": 200,
+ "verify_body": {
+  "error": {
+   "message": "Failed to verify TOTP token",
+   "code": -32603,
+   "data": {
+    "code": "INTERNAL_SERVER_ERROR",
+    "httpStatus": 500,
+    "path": "approval.confluence.totp.verify"
+   }
+  }
+ },
+ "verify_valid": false,
+ "status_after_b": {
+  "result": {
+   "data": {
+    "setupCompleted": false,
+    "setupAt": null
+   }
+  }
+ },
+ "status_after_a": {
+  "result": {
+   "data": {
+    "setupCompleted": false,
+    "setupAt": null
+   }
+  }
+ },
+ "second_generate_status": 200,
+ "second_generate_ok": true,
+ "second_generate_error": null,
+ "second_generate_keys": [
+  "qrCodeUrl",
+  "secret",
+  "setupCompleted"
+ ],
+ "delete_as_b": {
+  "result": {
+   "data": {
+    "success": false,
+    "message": "No TOTP secret found for this user"
+   }
+  }
+ },
+ "status_after_delete_b": {
+  "result": {
+   "data": {
+    "setupCompleted": false,
+    "setupAt": null
+   }
+  }
+ }
+}

@@ -1,0 +1,11 @@
+{
+ "ts": "20261217T214155Z",
+ "who": "a",
+ "site": "numfusa",
+ "method": "GET",
+ "path": "/wiki/rest/api/content/8945682",
+ "request_body": "<raw>",
+ "status": 403,
+ "content_type": "application/json",
+ "response_text": "{\"statusCode\":403,\"data\":{\"authorized\":false,\"valid\":false,\"errors\":[{\"message\":{\"key\":\"confluence.user.view.permissions.on.entity\",\"translation\":\"User 712020:465bf50e-43bb-4c6d-a62d-daf05100c5c6 does not have view permissions on entity page: 8945682 v.2\",\"args\":[]}}],\"successful\":false},\"message\":\"com.atlassian.confluence.api.service.exceptions.api.PermissionException: User 712020:465bf50e-43bb-4c6d-a62d-daf05100c5c6 does not have view permissions on entity page: 8945682 v.2\"}"
+}

@@ -1,0 +1,95 @@
+{
+ "ts": "20261217T223939Z",
+ "who": "a",
+ "tag": "homespace-preview-grant",
+ "http_status": 200,
+ "request": {
+  "operationName": "useInvokeExtensionRelayMutation",
+  "variables": {
+   "input": {
+    "contextIds": [
+     "ari:cloud:confluence:9476e477-625b-48ff-97cb-8ab376cb4575:workspace/725b1575-72db-4d46-bc69-1fc64dcc4b05"
+    ],
+    "extensionId": "ari:cloud:ecosystem::extension/940ba09e-2961-4460-b5d2-92bc1d4754e8/a4748ec2-e494-4e79-8df6-4bef5e1e06a3/static/conf-wrapper-space",
+    "payload": {
+     "call": {
+      "functionKey": "rpc",
+      "payload": {
+       "type": "mutation",
+       "path": "sites.confluence.site.setCollaborators",
+       "input": {
+        "siteId": "d2169937-5350-48a9-9299-7a23cab43ee4",
+        "userIds": [
+         "712020:4a2ffddb-c6af-4bbb-ac6f-95f91d5bddea"
+        ],
+        "groupIds": [],
+        "permissions": {
+         "edit": true,
+         "publish": true,
+         "access": false,
+         "accessMode": false,
+         "integrations": false,
+         "customCss": false,
+         "spaces": true,
+         "publishingMode": false,
+         "domains": false,
+         "askAi": false,
+         "takeOffline": false
+        }
+       },
+       "isBatchCall": false
+      }
+     },
+     "context": {
+      "localId": "ari-cloud-ecosystem--extension-940ba09e-2961-4460-b5d2-92bc1d4754e8-a4748ec2-e494-4e79-8df6-4bef5e1e06a3-static-conf-wrapper-space",
+      "environmentId": "a4748ec2-e494-4e79-8df6-4bef5e1e06a3",
+      "environmentType": "PRODUCTION",
+      "moduleKey": "conf-wrapper-space",
+      "siteUrl": "https://gogle0points.atlassian.net",
+      "appVersion": "14.9.0",
+      "extension": {
+       "space": {
+        "id": "1277954",
+        "key": "BHTEST"
+       },
+       "type": "confluence:spacePage"
+      },
+      "spaceKey": "BHTEST",
+      "space": {
+       "id": "1277954",
+       "key": "BHTEST"
+      },
+      "type": "confluence:spacePage",
+      "macro": null
+     },
+     "contextToken": "eyJhbGciOiJS...<redacted>"
+    },
+    "entryPoint": "resolver"
+   }
+  }
+ },
+ "response_redacted": {
+  "result": {
+   "data": {
+    "success": true,
+    "userIds": [
+     "712020:4a2ffddb-c6af-4bbb-ac6f-95f91d5bddea"
+    ],
+    "groupIds": [],
+    "permissions": {
+     "edit": true,
+     "publish": true,
+     "access": false,
+     "accessMode": false,
+     "integrations": false,
+     "customCss": false,
+     "spaces": true,
+     "publishingMode": false,
+     "domains": false,
+     "askAi": false,
+     "takeOffline": false
+    }
+   }
+  }
+ }
+}

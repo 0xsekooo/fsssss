@@ -1,0 +1,66 @@
+{
+ "ts": "20261216T222926Z",
+ "who": "a",
+ "tag": "t2-site-previewsite",
+ "http_status": 200,
+ "request": {
+  "operationName": "useInvokeExtensionRelayMutation",
+  "variables": {
+   "input": {
+    "contextIds": [
+     "ari:cloud:confluence:9476e477-625b-48ff-97cb-8ab376cb4575:workspace/725b1575-72db-4d46-bc69-1fc64dcc4b05"
+    ],
+    "extensionId": "ari:cloud:ecosystem::extension/940ba09e-2961-4460-b5d2-92bc1d4754e8/a4748ec2-e494-4e79-8df6-4bef5e1e06a3/static/conf-wrapper-space",
+    "payload": {
+     "call": {
+      "functionKey": "rpc",
+      "payload": {
+       "type": "query",
+       "path": "sites.confluence.site.previewSite",
+       "input": {
+        "siteId": "d2169937-5350-48a9-9299-7a23cab43ee4",
+        "view": "page"
+       },
+       "isBatchCall": false
+      }
+     },
+     "context": {
+      "localId": "ari-cloud-ecosystem--extension-940ba09e-2961-4460-b5d2-92bc1d4754e8-a4748ec2-e494-4e79-8df6-4bef5e1e06a3-static-conf-wrapper-space",
+      "environmentId": "a4748ec2-e494-4e79-8df6-4bef5e1e06a3",
+      "environmentType": "PRODUCTION",
+      "moduleKey": "conf-wrapper-space",
+      "siteUrl": "https://gogle0points.atlassian.net",
+      "appVersion": "14.7.0",
+      "extension": {
+       "space": {
+        "id": "1277954",
+        "key": "BHTEST"
+       },
+       "type": "confluence:spacePage"
+      },
+      "spaceKey": "BHTEST",
+      "space": {
+       "id": "1277954",
+       "key": "BHTEST"
+      },
+      "type": "confluence:spacePage",
+      "macro": null
+     },
+     "contextToken": "eyJhbGciOiJS...<redacted>"
+    },
+    "entryPoint": "resolver"
+   }
+  }
+ },
+ "response_redacted": {
+  "result": {
+   "data": {
+    "html": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"UTF-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n  <title>Site preview</title>\n  <style>\n    html, body { margin: 0; padding: 0; height: 100%; }\n    body {\n      display: flex; align-items: center; justify-content: center;\n      font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;\n      color: #64748b; background: #f8fafc; padding: 2rem; text-align: center;\n    }\n  </style>\n</head>\n<body>\n  <p>Page not found or you do not have permission to view it.</p>\n</body>\n</html>",
+    "title": "Not Found",
+    "location": {
+     "view": "page"
+    }
+   }
+  }
+ }
+}

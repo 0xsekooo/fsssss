@@ -1,0 +1,83 @@
+{
+ "ts": "20261217T210929Z",
+ "who": "a",
+ "tag": "att-trav-rest-current",
+ "http_status": 200,
+ "request": {
+  "operationName": "useInvokeExtensionRelayMutation",
+  "variables": {
+   "input": {
+    "contextIds": [
+     "ari:cloud:confluence:e55b5a6d-274f-4b15-a4c1-35d3e335d6a4:workspace/33a43f51-7a15-4f7c-8e10-9e0c903d75f9"
+    ],
+    "extensionId": "ari:cloud:ecosystem::extension/940ba09e-2961-4460-b5d2-92bc1d4754e8/a4748ec2-e494-4e79-8df6-4bef5e1e06a3/static/conf-wrapper-space",
+    "payload": {
+     "call": {
+      "functionKey": "rpc",
+      "payload": {
+       "type": "query",
+       "path": "images.confluence.content.getAttachmentImage",
+       "input": {
+        "contentId": "819413",
+        "attachmentId": "../../../../user/current?x=1",
+        "version": 1
+       },
+       "isBatchCall": false
+      }
+     },
+     "context": {
+      "cloudId": "e55b5a6d-274f-4b15-a4c1-35d3e335d6a4",
+      "localId": "ari-cloud-ecosystem--extension-940ba09e-2961-4460-b5d2-92bc1d4754e8-a4748ec2-e494-4e79-8df6-4bef5e1e06a3-static-conf-wrapper-space",
+      "accountId": "712020:465bf50e-43bb-4c6d-a62d-daf05100c5c6",
+      "environmentId": "a4748ec2-e494-4e79-8df6-4bef5e1e06a3",
+      "environmentType": "PRODUCTION",
+      "moduleKey": "conf-wrapper-space",
+      "siteUrl": "https://numfusa.atlassian.net",
+      "appVersion": "14.9.0",
+      "extension": {
+       "space": {
+        "id": "819204",
+        "key": "SD"
+       },
+       "type": "confluence:spacePage"
+      },
+      "spaceKey": "SD",
+      "space": {
+       "id": "819204",
+       "key": "SD"
+      },
+      "type": "confluence:spacePage"
+     },
+     "contextToken": "eyJhbGciOiJS...<redacted>"
+    },
+    "entryPoint": "resolver"
+   }
+  }
+ },
+ "response_redacted": {
+  "data": {
+   "invokeExtension": {
+    "success": true,
+    "response": {
+     "body": {
+      "result": {
+       "data": {
+        "base64DataUrl": "data:application/json;base64,eyJ0eXBlIjoia25vd24iLCJhY2NvdW50SWQiOiI3MTIwMjA6NDY1YmY1MGUtNDNiYi00YzZkLWE2MmQtZGFmMDUxMDBjNWM2IiwiYWNjb3VudFR5cGUiOiJhdGxhc3NpYW4iLCJlbWFpbCI6ImdvZ2xlMHBvaW50c0BnbWFpbC5jb20iLCJwdWJsaWNOYW1lIjoiR29vZ2xlIFBvaW50cyIsInByb2ZpbGVQaWN0dXJlIjp7InBhdGgiOiIvd2lraS9hYS1hdmF0YXIvNzEyMDIwOjQ2NWJmNTBlLTQzYmItNGM2ZC1hNjJkLWRhZjA1MTAwYzVjNiIsIndpZHRoIjo0OCwiaGVpZ2h0Ijo0OCwiaXNEZWZhdWx0IjpmYWxzZX0sImRpc3BsYXlOYW1lIjoiR29vZ2xlIFBvaW50cyIsImlzRXh0ZXJuYWxDb2xsYWJvcmF0b3IiOmZhbHNlLCJpc0d1ZXN0IjpmYWxzZSwibG9jYWxlIjoiZW5fVVMiLCJhY2NvdW50U3RhdHVzIjoiYWN0aXZlIiwiX2V4cGFuZGFibGUiOnsib3BlcmF0aW9ucyI6IiIsInBlcnNvbmFsU3BhY2UiOiIifSwiX2xpbmtzIjp7InNlbGYiOiJodHRwczovL251bWZ1c2EuYXRsYXNzaWFuLm5ldC93aWtpL3Jlc3QvYXBpL3VzZXI/YWNjb3VudElkPTcxMjAyMDo0NjViZjUwZS00M2JiLTRjNmQtYTYyZC1kYWYwNTEwMGM1YzYiLCJiYXNlIjoiaHR0cHM6Ly9udW1mdXNhLmF0bGFzc2lhbi5uZXQvd2lraSIsImNvbnRleHQiOiIvd2lraSJ9fQ=="
+       }
+      }
+     }
+    },
+    "contextToken": {
+     "jwt": "eyJhbGciOiJS...<redacted>",
+     "expiresAt": "1797542353000"
+    },
+    "rateLimitProperties": {
+     "rateLimitRemaining": 74,
+     "rateLimitReset": 1797541769,
+     "rateLimitValue": 300
+    },
+    "errors": null
+   }
+  }
+ }
+}

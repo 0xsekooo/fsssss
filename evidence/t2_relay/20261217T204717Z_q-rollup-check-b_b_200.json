@@ -1,0 +1,186 @@
+{
+ "ts": "20261217T204717Z",
+ "who": "b",
+ "tag": "q-rollup-check-b",
+ "http_status": 200,
+ "request": {
+  "operationName": "useInvokeExtensionRelayMutation",
+  "variables": {
+   "input": {
+    "contextIds": [
+     "ari:cloud:confluence:9476e477-625b-48ff-97cb-8ab376cb4575:workspace/725b1575-72db-4d46-bc69-1fc64dcc4b05"
+    ],
+    "extensionId": "ari:cloud:ecosystem::extension/940ba09e-2961-4460-b5d2-92bc1d4754e8/a4748ec2-e494-4e79-8df6-4bef5e1e06a3/static/conf-wrapper-space",
+    "payload": {
+     "call": {
+      "functionKey": "rpc",
+      "payload": {
+       "type": "query",
+       "path": "quality.report.rollup",
+       "input": {},
+       "isBatchCall": false
+      }
+     },
+     "context": {
+      "localId": "ari-cloud-ecosystem--extension-940ba09e-2961-4460-b5d2-92bc1d4754e8-a4748ec2-e494-4e79-8df6-4bef5e1e06a3-static-conf-wrapper-space",
+      "environmentId": "a4748ec2-e494-4e79-8df6-4bef5e1e06a3",
+      "environmentType": "PRODUCTION",
+      "moduleKey": "conf-wrapper-space",
+      "siteUrl": "https://gogle0points.atlassian.net",
+      "appVersion": "14.7.0",
+      "extension": {
+       "space": {
+        "id": "1277954",
+        "key": "BHTEST"
+       },
+       "type": "confluence:spacePage"
+      },
+      "spaceKey": "BHTEST",
+      "space": {
+       "id": "1277954",
+       "key": "BHTEST"
+      },
+      "type": "confluence:spacePage",
+      "macro": null
+     },
+     "contextToken": "eyJhbGciOiJS...<redacted>"
+    },
+    "entryPoint": "resolver"
+   }
+  }
+ },
+ "response_redacted": {
+  "result": {
+   "data": {
+    "generatedAt": 1797540398585,
+    "spaces": [
+     {
+      "checkedAt": 1797540360912,
+      "indexedPages": 7,
+      "olderThanYears": {
+       "1": 0,
+       "2": 0,
+       "3": 0,
+       "5": 0
+      },
+      "spaceId": "1277954",
+      "spaceKey": "BHTEST",
+      "spaceName": "BH Cross Instance Test",
+      "tagCounts": {
+       "alt-text": 1,
+       "cap-sentence": 1,
+       "cap-title-ap": 1,
+       "cap-title-chicago": 1,
+       "empty-page": 4
+      },
+      "totalPages": 7,
+      "wordBuckets": {
+       "300to1000": 0,
+       "50to300": 1,
+       "gte1000": 0,
+       "lt50": 6
+      }
+     },
+     {
+      "checkedAt": 1797540370017,
+      "indexedPages": 4,
+      "olderThanYears": {
+       "1": 0,
+       "2": 0,
+       "3": 0,
+       "5": 0
+      },
+      "spaceId": "1540102",
+      "spaceKey": "~712020465bf50e43bb4c6da62ddaf05100c5c6",
+      "spaceName": "Google Points",
+      "tagCounts": {
+       "alt-text": 1,
+       "cap-sentence": 2,
+       "cap-title-ap": 2,
+       "cap-title-chicago": 2,
+       "empty-page": 2
+      },
+      "totalPages": 4,
+      "wordBuckets": {
+       "300to1000": 1,
+       "50to300": 1,
+       "gte1000": 0,
+       "lt50": 2
+      }
+     },
+     {
+      "checkedAt": 1797540378841,
+      "indexedPages": 2,
+      "olderThanYears": {
+       "1": 0,
+       "2": 0,
+       "3": 0,
+       "5": 0
+      },
+      "spaceId": "1540375",
+      "spaceKey": "BHP60822",
+      "spaceName": "BH Private Space BHP60822",
+      "tagCounts": {
+       "cap-sentence": 1,
+       "cap-title-ap": 1,
+       "cap-title-chicago": 1,
+       "empty-page": 1
+      },
+      "totalPages": 2,
+      "wordBuckets": {
+       "300to1000": 0,
+       "50to300": 1,
+       "gte1000": 0,
+       "lt50": 1
+      }
+     },
+     {
+      "checkedAt": 1797460262516,
+      "indexedPages": 1,
+      "olderThanYears": {
+       "1": 0,
+       "2": 0,
+       "3": 0,
+       "5": 0
+      },
+      "spaceId": "1572867",
+      "spaceKey": "CAPABLEASSETSTORE",
+      "spaceName": "Capable Asset Store",
+      "tagCounts": {
+       "cap-sentence": 1,
+       "cap-title-ap": 1,
+       "cap-title-chicago": 1
+      },
+      "totalPages": 1
+     },
+     {
+      "checkedAt": 1797540388450,
+      "indexedPages": 3,
+      "olderThanYears": {
+       "1": 0,
+       "2": 0,
+       "3": 0,
+       "5": 0
+      },
+      "spaceId": "1966082",
+      "spaceKey": "BHCAN",
+      "spaceName": "BH Canary Space",
+      "tagCounts": {
+       "cap-sentence": 1,
+       "cap-title-ap": 1,
+       "cap-title-chicago": 1,
+       "empty-page": 2
+      },
+      "totalPages": 3,
+      "wordBuckets": {
+       "300to1000": 0,
+       "50to300": 1,
+       "gte1000": 0,
+       "lt50": 2
+      }
+     }
+    ]
+   }
+  }
+ }
+}

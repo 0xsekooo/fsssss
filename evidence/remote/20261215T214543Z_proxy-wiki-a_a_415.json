@@ -1,0 +1,10 @@
+{
+ "ts": "20261215T214543Z",
+ "who": "a",
+ "method": "GET",
+ "path": "/v1/url/proxy?url=aHR0cHM6Ly93d3cud2lraXBlZGlhLm9yZy8=",
+ "status": 415,
+ "request_body": "<raw>",
+ "response_content_type": null,
+ "response_text": "{\"message\":\"Unsupported Media Type\"}"
+}

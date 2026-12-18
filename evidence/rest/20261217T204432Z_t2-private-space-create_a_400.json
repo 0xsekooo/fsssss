@@ -1,0 +1,15 @@
+{
+ "ts": "20261217T204432Z",
+ "who": "a",
+ "site": "gogle0points",
+ "method": "POST",
+ "path": "/wiki/rest/api/space/_private",
+ "request_body": {
+  "key": "BHREST214432",
+  "name": "BH Restricted Space BHREST214432",
+  "description": "Restricted boundary for authorized security testing"
+ },
+ "status": 400,
+ "content_type": "application/json",
+ "response_text": "{\"statusCode\":400,\"message\":\"org.springframework.http.converter.HttpMessageNotReadableException: JSON parse error: Cannot construct instance of `com.atlassian.confluence.api.model.reference.EnrichableMap` (although at least one Creator exists): no String-argument constructor/factory method to deserialize from String value ('Restricted boundary for authorized security testing'); nested exception is com.fasterxml.jackson.databind.exc.MismatchedInputException: Cannot construct instance of `com.atlassian.confluence.api.model.reference.EnrichableMap` (although at least one Creator exists): no String-argument constructor/factory method to deserialize from String value ('Restricted boundary for authorized security testing')\\n at [Source: REDACTED (`StreamReadFeature.INCLUDE_SOURCE_IN_LOCATION` disabled); line: 1, column: 84] (through reference chain: com.atlassian.confluence.api.model.content.Space[\\\"description\\\"])\"}"
+}

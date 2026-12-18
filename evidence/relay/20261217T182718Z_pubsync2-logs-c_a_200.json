@@ -1,0 +1,134 @@
+{
+ "ts": "20261217T182718Z",
+ "who": "a",
+ "tag": "pubsync2-logs-c",
+ "http_status": 200,
+ "request": {
+  "operationName": "useInvokeExtensionRelayMutation",
+  "variables": {
+   "input": {
+    "contextIds": [
+     "ari:cloud:confluence:e55b5a6d-274f-4b15-a4c1-35d3e335d6a4:workspace/33a43f51-7a15-4f7c-8e10-9e0c903d75f9"
+    ],
+    "extensionId": "ari:cloud:ecosystem::extension/940ba09e-2961-4460-b5d2-92bc1d4754e8/a4748ec2-e494-4e79-8df6-4bef5e1e06a3/static/conf-wrapper-space",
+    "payload": {
+     "call": {
+      "functionKey": "rpc",
+      "payload": {
+       "type": "query",
+       "path": "publish.confluence.process.logs",
+       "input": {
+        "processId": "dd855a17-263c-4361-85b0-694266d17124",
+        "limit": 30,
+        "offset": 0
+       },
+       "isBatchCall": false
+      }
+     },
+     "context": {
+      "cloudId": "e55b5a6d-274f-4b15-a4c1-35d3e335d6a4",
+      "localId": "ari-cloud-ecosystem--extension-940ba09e-2961-4460-b5d2-92bc1d4754e8-a4748ec2-e494-4e79-8df6-4bef5e1e06a3-static-conf-wrapper-space",
+      "accountId": "712020:465bf50e-43bb-4c6d-a62d-daf05100c5c6",
+      "environmentId": "a4748ec2-e494-4e79-8df6-4bef5e1e06a3",
+      "environmentType": "PRODUCTION",
+      "moduleKey": "conf-wrapper-space",
+      "siteUrl": "https://numfusa.atlassian.net",
+      "appVersion": "14.6.0",
+      "extension": {
+       "space": {
+        "id": "819204",
+        "key": "SD"
+       },
+       "type": "confluence:spacePage"
+      },
+      "spaceKey": "SD",
+      "space": {
+       "id": "819204",
+       "key": "SD"
+      },
+      "type": "confluence:spacePage"
+     },
+     "contextToken": "eyJhbGciOiJS...<redacted>"
+    },
+    "entryPoint": "resolver"
+   }
+  }
+ },
+ "response_redacted": {
+  "data": {
+   "invokeExtension": {
+    "success": true,
+    "response": {
+     "body": {
+      "result": {
+       "data": {
+        "logs": [
+         {
+          "processLogId": "a3be6c2b-f25a-474e-8456-954d8ae845b6",
+          "processId": "dd855a17-263c-4361-85b0-694266d17124",
+          "processItemId": "a4d893a4-f0ae-4a55-a393-4f0f2eeecd60",
+          "level": "info",
+          "message": "Successfully published page 9371651",
+          "createdAt": "2026-12-17T18:27:16.354Z"
+         },
+         {
+          "processLogId": "325e02bf-2ee2-4c87-bded-d0063bd0479d",
+          "processId": "dd855a17-263c-4361-85b0-694266d17124",
+          "processItemId": "a271dbc6-7aa0-40ad-84de-cd99ff6b0dc6",
+          "level": "info",
+          "message": "Successfully published page 9371799",
+          "createdAt": "2026-12-17T18:27:13.362Z"
+         },
+         {
+          "processLogId": "cd4f8714-c6ca-4e02-83ef-1b452e18b799",
+          "processId": "dd855a17-263c-4361-85b0-694266d17124",
+          "processItemId": null,
+          "level": "info",
+          "message": "Bulk Publish preparation done",
+          "createdAt": "2026-12-17T18:27:10.586Z"
+         },
+         {
+          "processLogId": "a9d6d66d-3a6d-492f-a47c-1d961083feea",
+          "processId": "dd855a17-263c-4361-85b0-694266d17124",
+          "processItemId": null,
+          "level": "debug",
+          "message": "Created 4 process items",
+          "createdAt": "2026-12-17T18:27:10.060Z"
+         },
+         {
+          "processLogId": "f8abae79-79e5-477e-8338-9ddfc1d5d2a3",
+          "processId": "dd855a17-263c-4361-85b0-694266d17124",
+          "processItemId": null,
+          "level": "info",
+          "message": "Preparing Bulk Publish for 4 items",
+          "createdAt": "2026-12-17T18:27:09.618Z"
+         },
+         {
+          "processLogId": "ae755613-d3e8-4267-99f5-44eb76753471",
+          "processId": "dd855a17-263c-4361-85b0-694266d17124",
+          "processItemId": null,
+          "level": "info",
+          "message": "Listing the pages to publish",
+          "createdAt": "2026-12-17T18:27:09.246Z"
+         }
+        ],
+        "total": 6,
+        "hasMore": false
+       }
+      }
+     }
+    },
+    "contextToken": {
+     "jwt": "eyJhbGciOiJS...<redacted>",
+     "expiresAt": "1797532936000"
+    },
+    "rateLimitProperties": {
+     "rateLimitRemaining": 49,
+     "rateLimitReset": 1797532038,
+     "rateLimitValue": 300
+    },
+    "errors": null
+   }
+  }
+ }
+}

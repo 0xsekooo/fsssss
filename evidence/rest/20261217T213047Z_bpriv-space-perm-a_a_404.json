@@ -1,0 +1,11 @@
+{
+ "ts": "20261217T213047Z",
+ "who": "a",
+ "site": "gogle0points",
+ "method": "GET",
+ "path": "/wiki/rest/api/space/BHBPRIV222216?expand=permissions,description",
+ "request_body": "<raw>",
+ "status": 404,
+ "content_type": "application/json",
+ "response_text": "{\"statusCode\":404,\"message\":\"org.springframework.web.server.ResponseStatusException: 404 NOT_FOUND \\\"No space found with key : BHBPRIV222216\\\"\"}"
+}

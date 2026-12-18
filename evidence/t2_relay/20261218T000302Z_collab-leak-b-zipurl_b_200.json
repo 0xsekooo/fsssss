@@ -1,0 +1,62 @@
+{
+ "ts": "20261218T000302Z",
+ "who": "b",
+ "tag": "collab-leak-b-zipurl",
+ "http_status": 200,
+ "request": {
+  "operationName": "useInvokeExtensionRelayMutation",
+  "variables": {
+   "input": {
+    "contextIds": [
+     "ari:cloud:confluence:9476e477-625b-48ff-97cb-8ab376cb4575:workspace/725b1575-72db-4d46-bc69-1fc64dcc4b05"
+    ],
+    "extensionId": "ari:cloud:ecosystem::extension/940ba09e-2961-4460-b5d2-92bc1d4754e8/a4748ec2-e494-4e79-8df6-4bef5e1e06a3/static/conf-wrapper-space",
+    "payload": {
+     "call": {
+      "functionKey": "rpc",
+      "payload": {
+       "type": "mutation",
+       "path": "sites.confluence.site.buildZipDownloadUrl",
+       "input": {
+        "siteId": "d2169937-5350-48a9-9299-7a23cab43ee4",
+        "processId": "208c6c57-7871-4bd9-a2b2-13c086aa8705"
+       },
+       "isBatchCall": false
+      }
+     },
+     "context": {
+      "localId": "ari-cloud-ecosystem--extension-940ba09e-2961-4460-b5d2-92bc1d4754e8-a4748ec2-e494-4e79-8df6-4bef5e1e06a3-static-conf-wrapper-space",
+      "environmentId": "a4748ec2-e494-4e79-8df6-4bef5e1e06a3",
+      "environmentType": "PRODUCTION",
+      "moduleKey": "conf-wrapper-space",
+      "siteUrl": "https://gogle0points.atlassian.net",
+      "appVersion": "14.9.0",
+      "extension": {
+       "space": {
+        "id": "1277954",
+        "key": "BHTEST"
+       },
+       "type": "confluence:spacePage"
+      },
+      "spaceKey": "BHTEST",
+      "space": {
+       "id": "1277954",
+       "key": "BHTEST"
+      },
+      "type": "confluence:spacePage",
+      "macro": null
+     },
+     "contextToken": "eyJhbGciOiJS...<redacted>"
+    },
+    "entryPoint": "resolver"
+   }
+  }
+ },
+ "response_redacted": {
+  "result": {
+   "data": {
+    "downloadUrl": "https://capable-sites-content-eu-production.s3.eu-central-1.amazonaws.com/sites/bhsite460148/_builds/208c6c57-7871-4bd9-a2b2-13c086aa8705.zip?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=ASIAUY6JPODWMQQZ2Q3Q%2F20261218%2Feu-central-1%2Fs3%2Faws4_request&X-Amz-Date=20261218T000302Z&X-Amz-Expires=86400&X-Amz-Security-Token=IQoJb3JpZ2luX2VjEPj%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FwEaDGV1LWNlbnRyYWwtMSJGMEQCIBxqp593pa1ndNaz582TG8exXqjXUw69tLAz9%2FlMmfF5AiBwOX4MRdqTpQcId3cFZvGZNxyAfm5ICJSvPxF2i%2FuYWiqTBAjB%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F8BEAAaDDMyODQ1MDY2NjczMiIMuywfNwQ1dEW13CeYKucDNt7ldapBRqUgMU85PaAWStiWPZ%2FQXlSepxwTJLEyYRPowPcvLpbaYCWQ9vb1%2FKUUhXQAG1%2Fie9UeDn%2F07Fx885hPqYIbvdOvaalYGkq3kRDXkW3fJLOFAmJcaK0DgTBb1aigwCf7S%2B9gAJTNVTNlncrLwWJ%2BcA0BUlO6NTgG3FthsZHc4P13Y%2B8qIxDv2PclM6lWPi5ZjQedLMmo8PW0wJTe%2Fl9%2Be7L5So4vJoLafJ0SIFckErpowLpRepIpDF1LjASTJwPbxveHdO%2BGoWpAyalcd9oxK9FdixFacqe5EXyKp1PlZE%2FB7An2OBsCvf0U%2Fniy%2BRolPgrhYB2AD3Bo0OAI7ns6cVnKZUrW9Dgxy1OlSOd005wlCUDieByfEdW0n6DiZXb377UeuEJphFBsKdCHnM1G9%2BkWI0%2BfYY0PXi7ldTwEfX7DcHxL2iFnHyz7OGe0dgrAMIwcJC7PZRGOVXCzH%2Bb9hkdl%2Fmd%2Btcyz5o%2BfwmnrMDfjaphaiEsk%2FbL2M65DsN1PCy5VPlN1%2B3r2%2F6jY3vTYm9p1NyphzTr6CmnX0pkyivnAj1TkxZNCXTgqmag0k4jWYJajLPjG1XK881pAcShUh3VnLakTVOehnMt3AYyRd1fPAhpDrOhDHI2wJKhmEhz7zzDw7ZHZBjqQAb0QSDIoJ%2Fnzi7SYb1yaBs%2FMLJKf4DcOn7BtmxGYDUU2BN%2B3ON1aS5YNpbQ1qADtR04v1rH%2BNy5K4U5j0I%2F%2FEOMriEFGZO9CIp%2BPXWY4h1168U1BxLSXSh5mP9mOm3PhCjRCQC%2Fz3gmamZlLR%2BJoRRKdR9MkbvGZ3Yxoj10RMp9GoZKX9RvOzl57mmQSF3o5GA%3D%3D&X-Amz-Signature=8c57bbd5547c42c89d6967a5fad715b3664114ec9a3307f6e7e62f34816f891f&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject"
+   }
+  }
+ }
+}

@@ -1,0 +1,14 @@
+{
+ "ts": "20261218T001137Z",
+ "who": "a",
+ "method": "POST",
+ "path": "/v1/diagram/plantuml/svg",
+ "status": 401,
+ "request_body": {
+  "diagram_source": "@startuml\nAlice -> Bob: hi\n@enduml",
+  "diagram_type": "plantuml",
+  "output_format": "svg"
+ },
+ "response_content_type": "application/json",
+ "response_text": "{\"message\":\"Unauthorized\"}"
+}

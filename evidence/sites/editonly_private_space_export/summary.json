@@ -1,0 +1,24 @@
+{
+ "ts": "20261218T002843Z",
+ "siteId": "d2169937-5350-48a9-9299-7a23cab43ee4",
+ "actor": "B",
+ "actor_permissions": {
+  "edit": true,
+  "publish": false,
+  "spaces": false,
+  "access": false
+ },
+ "owner_private_space": "BHREST214432",
+ "owner_private_page": "3440702",
+ "canary": "BH_PRIVATE_CANARY_7c41d9",
+ "previewPage_denied": true,
+ "previewSite_page_no_content": true,
+ "deploy_zip_process": "4e2d482a-a68d-4750-9e59-da0b31d30401",
+ "zip_bytes": 200374,
+ "zip_sha256": "f299e4bf472dd49f966fe81ab5796f07308352885ad43539c90fa6ec2c58e90f",
+ "zip_file_count": 92,
+ "zip_canary_count": 2,
+ "canary_file": "bh-restricted-space-bhrest214432/index.html",
+ "snippet": "s.com%2Fbh-restricted-space-bhrest214432%2Findex.md\" target=\"_blank\" rel=\"noopener\" class=\"ai-toolbar-dropdown-item\">Open in Claude</a>\n            </div>\n          </div>\n        </div>\n          <p>BH_PRIVATE_CANARY_7c41d9 \u2014 only account A can read this space.</p>\n        </article>\n        \n        \n  <footer class=\"site-footer\">\n    \n    <p class=\"site-footer-branding\">Created with <a href=\"https://www.gocapable.com\" target=\"_blank\" rel=\"noop",
+ "notes": "B collaborator cannot read BHREST214432 via Confluence REST or previewPage, but can trigger zip build and download its page content with edit-only permission."
+}

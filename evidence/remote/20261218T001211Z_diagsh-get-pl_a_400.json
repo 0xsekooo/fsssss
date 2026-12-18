@@ -1,0 +1,11 @@
+{
+ "ts": "20261218T001211Z",
+ "who": "a",
+ "method": "GET",
+ "path": "/v1/diagram/plantuml?token=<redacted>",
+ "status": 400,
+ "request_body": null,
+ "response_content_type": null,
+ "response_headers": {},
+ "response_text": ""
+}

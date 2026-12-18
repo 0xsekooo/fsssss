@@ -1,0 +1,114 @@
+{
+ "ts": "20261217T221850Z",
+ "siteId": "d2169937-5350-48a9-9299-7a23cab43ee4",
+ "live": "https://bhsite460148.eu.capable-sites.com",
+ "results": [
+  {
+   "stage": "signout",
+   "wait": 1,
+   "status": 200,
+   "len": 5233,
+   "x_cache": "Hit from cloudfront",
+   "content": true,
+   "location": ""
+  },
+  {
+   "stage": "signout",
+   "wait": 5,
+   "status": 200,
+   "len": 5233,
+   "x_cache": "Hit from cloudfront",
+   "content": true,
+   "location": ""
+  },
+  {
+   "stage": "signout",
+   "wait": 15,
+   "status": 200,
+   "len": 5233,
+   "x_cache": "Hit from cloudfront",
+   "content": true,
+   "location": ""
+  },
+  {
+   "stage": "signout",
+   "wait": 30,
+   "status": 302,
+   "len": 0,
+   "x_cache": "FunctionGeneratedResponse from cloudfront",
+   "content": false,
+   "location": "/_auth/login?site=bhsite460148&return=%2F"
+  },
+  {
+   "stage": "signout",
+   "wait": 60,
+   "status": 302,
+   "len": 0,
+   "x_cache": "FunctionGeneratedResponse from cloudfront",
+   "content": false,
+   "location": "/_auth/login?site=bhsite460148&return=%2F"
+  },
+  {
+   "stage": "signout",
+   "wait": 90,
+   "status": 302,
+   "len": 0,
+   "x_cache": "FunctionGeneratedResponse from cloudfront",
+   "content": false,
+   "location": "/_auth/login?site=bhsite460148&return=%2F"
+  },
+  {
+   "stage": "signout",
+   "wait": 120,
+   "status": 302,
+   "len": 0,
+   "x_cache": "FunctionGeneratedResponse from cloudfront",
+   "content": false,
+   "location": "/_auth/login?site=bhsite460148&return=%2F"
+  },
+  {
+   "stage": "signout_control",
+   "wait": 120.6,
+   "status": 302,
+   "len": 0,
+   "content": false,
+   "location": "/_auth/login?site=bhsite460148&return=%2F"
+  },
+  {
+   "stage": "password_change",
+   "wait": 1,
+   "status": 302,
+   "len": 0,
+   "x_cache": "FunctionGeneratedResponse from cloudfront",
+   "content": false,
+   "location": "/_auth/login?site=bhsite460148&return=%2F"
+  },
+  {
+   "stage": "password_change",
+   "wait": 10,
+   "status": 302,
+   "len": 0,
+   "x_cache": "FunctionGeneratedResponse from cloudfront",
+   "content": false,
+   "location": "/_auth/login?site=bhsite460148&return=%2F"
+  },
+  {
+   "stage": "password_change",
+   "wait": 30,
+   "status": 302,
+   "len": 0,
+   "x_cache": "FunctionGeneratedResponse from cloudfront",
+   "content": false,
+   "location": "/_auth/login?site=bhsite460148&return=%2F"
+  },
+  {
+   "stage": "password_change",
+   "wait": 60,
+   "status": 302,
+   "len": 0,
+   "x_cache": "FunctionGeneratedResponse from cloudfront",
+   "content": false,
+   "location": "/_auth/login?site=bhsite460148&return=%2F"
+  }
+ ]
+}

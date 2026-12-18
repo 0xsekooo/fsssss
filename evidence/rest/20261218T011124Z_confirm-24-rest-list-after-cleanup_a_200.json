@@ -1,0 +1,11 @@
+{
+ "ts": "20261218T011124Z",
+ "who": "a",
+ "site": "gogle0points",
+ "method": "GET",
+ "path": "/wiki/rest/api/content?spaceKey=BHREST214432&limit=50&type=page",
+ "request_body": "<raw>",
+ "status": 200,
+ "content_type": "application/json",
+ "response_text": "{\"results\":[{\"id\":\"3440702\",\"type\":\"page\",\"ari\":\"ari:cloud:confluence:9476e477-625b-48ff-97cb-8ab376cb4575:page/3440702\",\"base64EncodedAri\":\"YXJpOmNsb3VkOmNvbmZsdWVuY2U6OTQ3NmU0NzctNjI1Yi00OGZmLTk3Y2ItOGFiMzc2Y2I0NTc1OmNvbnRlbnQvMzQ0MDcwMg==\",\"status\":\"current\",\"title\":\"BH Restricted Space BHREST214432 Home\",\"macroRenderedOutput\":{},\"extensions\":{\"position\":941},\"_expandable\":{\"container\":\"/rest/api/space/BHREST214432\",\"metadata\":\"\",\"restrictions\":\"/rest/api/content/3440702/restriction/byOperation\",\"history\":\"/rest/api/content/3440702/history\",\"body\":\"\",\"version\":\"\",\"descendants\":\"/rest/api/content/3440702/descendant\",\"space\":\"/rest/api/space/BHREST214432\",\"childTypes\":\"\",\"schedulePublishInfo\":\"\",\"operations\":\"\",\"schedulePublishDate\":\"\",\"children\":\"/rest/api/content/3440702/child\",\"ancestors\":\"\",\"draftVersion\":\"\"},\"_links\":{\"self\":\"https://gogle0points.atlassian.net/wiki/rest/api/content/3440702\",\"tinyui\":\"/x/PoA0\",\"editui\":\"/spaces/BHREST214432/pages/edit-v2/3440702\",\"webui\":\"/spaces/BHREST214432/overview\",\"edituiv2\":\"/spaces/BHREST214432/pages/edit-v2/3440702\"}}],\"start\":0,\"limit\":50,\"size\":1,\"_links\":{\"base\":\"https://gogle0points.atlassian.net/wiki\",\"context\":\"/wiki\",\"self\":\"https://gogle0points.atlassian.net/wiki/rest/api/content?spaceKey=BHREST214432&type=page\"}}"
+}

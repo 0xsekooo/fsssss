@@ -1,0 +1,101 @@
+{
+ "ts": "20261217T214207Z",
+ "who": "b",
+ "tag": "draft-set-b-shared",
+ "http_status": 200,
+ "request": {
+  "operationName": "useInvokeExtensionRelayMutation",
+  "variables": {
+   "input": {
+    "contextIds": [
+     "ari:cloud:confluence:e55b5a6d-274f-4b15-a4c1-35d3e335d6a4:workspace/33a43f51-7a15-4f7c-8e10-9e0c903d75f9"
+    ],
+    "extensionId": "ari:cloud:ecosystem::extension/940ba09e-2961-4460-b5d2-92bc1d4754e8/a4748ec2-e494-4e79-8df6-4bef5e1e06a3/static/conf-wrapper-space",
+    "payload": {
+     "call": {
+      "functionKey": "rpc",
+      "payload": {
+       "type": "mutation",
+       "path": "accessor.confluence.draft.set",
+       "input": {
+        "capability": "diagrams",
+        "feature": "macro",
+        "scope": "bh-shared-draft-test-20261217",
+        "sessionId": "bhsession001",
+        "compressed": false,
+        "data": {
+         "diagram": "@startuml\nAlice->Bob: BH_B_DRAFT_CANARY_91c3f2\n@enduml",
+         "language": "plantuml",
+         "title": "bh draft"
+        },
+        "when": 1797543727046
+       },
+       "isBatchCall": false
+      }
+     },
+     "context": {
+      "cloudId": "e55b5a6d-274f-4b15-a4c1-35d3e335d6a4",
+      "localId": "ari-cloud-ecosystem--extension-940ba09e-2961-4460-b5d2-92bc1d4754e8-a4748ec2-e494-4e79-8df6-4bef5e1e06a3-static-conf-wrapper-space",
+      "accountId": "712020:4a2ffddb-c6af-4bbb-ac6f-95f91d5bddea",
+      "environmentId": "a4748ec2-e494-4e79-8df6-4bef5e1e06a3",
+      "environmentType": "PRODUCTION",
+      "moduleKey": "conf-wrapper-space",
+      "siteUrl": "https://numfusa.atlassian.net",
+      "appVersion": "14.9.0",
+      "extension": {
+       "space": {
+        "id": "819204",
+        "key": "SD"
+       },
+       "type": "confluence:spacePage"
+      },
+      "spaceKey": "SD",
+      "space": {
+       "id": "819204",
+       "key": "SD"
+      },
+      "type": "confluence:spacePage"
+     },
+     "contextToken": "eyJhbGciOiJS...<redacted>"
+    },
+    "entryPoint": "resolver"
+   }
+  }
+ },
+ "response_redacted": {
+  "data": {
+   "invokeExtension": {
+    "success": true,
+    "response": {
+     "body": {
+      "result": {
+       "data": {
+        "sessionId": "bhsession001",
+        "capability": "diagrams",
+        "feature": "macro",
+        "scope": "bh-shared-draft-test-20261217",
+        "data": {
+         "diagram": "@startuml\nAlice->Bob: BH_B_DRAFT_CANARY_91c3f2\n@enduml",
+         "language": "plantuml",
+         "title": "bh draft"
+        },
+        "compressed": false,
+        "when": 1797543727581
+       }
+      }
+     }
+    },
+    "contextToken": {
+     "jwt": "eyJhbGciOiJS...<redacted>",
+     "expiresAt": "1797544345000"
+    },
+    "rateLimitProperties": {
+     "rateLimitRemaining": 74,
+     "rateLimitReset": 1797543727,
+     "rateLimitValue": 300
+    },
+    "errors": null
+   }
+  }
+ }
+}

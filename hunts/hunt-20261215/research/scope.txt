@@ -1,0 +1,286 @@
+# Program: Capable Works Limited — Capable for Confluence (Bugcrowd Managed Bug Bounty)
+# Platform: Bugcrowd — engagement https://bugcrowd.com/engagements/capableforconfluence-market
+# Brief version: ac33c17c-caf5-45b5-b9ee-a57266e1c7b3 (fetched 2026-12-15)
+# Part of the Atlassian Marketplace Bug Bounty Program.
+# State: public engagement. Safe harbor: full.
+# Focus: Capable for Confluence app (Capable Works Limited Atlassian Marketplace).
+# Authorization: ONLY the 15 target apps listed below, tested on OPERATOR-OWNED
+#   Atlassian Cloud instances only. The Marketplace listing page itself is an
+#   identifier, NOT an attack target ("Please do not test marketplace.atlassian.com,
+#   install our apps in your ... instance and test the apps themselves" — Atlassian MBB rule).
+# Operator-directed test identities (2026-12-15): Account A gogle0points@gmail.com,
+#   Account B numfusa@gmail.com (both Google OAuth / email OTP; credentials in
+#   identity-store.md and ./credentials.env; NEVER print credentials/tokens).
+# Operator-owned tenants: https://gogle0points.atlassian.net , https://numfusa.atlassian.net
+#   (operator-directed deviation from bugbounty-test-<username> namespace; record at triage).
+# Automation: automated scanners of any kind are PROHIBITED. automation_allowed=false.
+# Rate: operational default 1 req/s, concurrency 1, low volume, non-destructive.
+
+# --- IN-SCOPE TARGETS (15, verbatim from brief scope group "In Scope", all hosting=cloud, tag Website Testing) ---
+1. Capable for Confluence (All-in-One) — appId 1234376 — key com.gocapable.confluence.suite
+   https://marketplace.atlassian.com/apps/1234376?hosting=cloud&tab=overview
+2. Capable Diagrams for Confluence (Draw, PlantUML, Mermaid) — appId 1235439 — key com.gocapable.confluence.sa.diagrams
+   https://marketplace.atlassian.com/apps/1235439?hosting=cloud&tab=overview
+3. Capable Calendar for Confluence (Team Calendars, Schedule) — appId 1235440 — key com.gocapable.confluence.calendar
+   https://marketplace.atlassian.com/apps/1235440?hosting=cloud&tab=overview
+4. Capable Approval for Confluence (Document Review, Workflow) — appId 1234761 — key com.gocapable.confluence.approval
+   https://marketplace.atlassian.com/apps/1234761?hosting=cloud&tab=overview
+5. Capable Images for Confluence (Image Asset Library, Gallery) — appId 1235690 — key com.gocapable.confluence.images
+   https://marketplace.atlassian.com/apps/1235690?hosting=cloud&tab=overview
+6. Capable Formatting for Confluence (Macros, HTML, Buttons) — appId 1235441 — key com.gocapable.confluence.formatting
+   https://marketplace.atlassian.com/apps/1235441?hosting=cloud&tab=overview
+7. Capable Markdown for Confluence (Markdown Macro, GitHub) — appId 1235438 — key com.gocapable.confluence.sa.markdown
+   https://marketplace.atlassian.com/apps/1235438?hosting=cloud&tab=overview
+8. Capable Markdown for Jira (Specs, README, Documentation) — appId 2029014394 — key com.gocapable.jira.markdown
+   https://marketplace.atlassian.com/apps/2029014394?hosting=cloud&tab=overview
+9. Capable Diagrams for Jira (Draw, PlantUML, Mermaid) — appId 1192022879 — key com.gocapable.jira.diagrams
+   https://marketplace.atlassian.com/apps/1192022879?hosting=cloud&tab=overview
+10. Capable Publishing for Confluence (Space Sync, Copy Space) — appId 1238214 — key com.gocapable.confluence.publish
+   https://marketplace.atlassian.com/apps/1238214?hosting=cloud&tab=overview
+11. Google Analytics for Confluence (Page View Tracker, Reports) — appId 1216514 — key de.resolution.cloud.analytics.google
+   https://marketplace.atlassian.com/apps/1216514/google-analytics-for-confluence-page-view-tracker-reports
+12. PDF for Confluence (PDF Viewer & Embed) — appId 1225465 — key de.resolution.integration.pdf-for-confluence
+   https://marketplace.atlassian.com/apps/1225465/pdf-for-confluence-import-embed-documents?hosting=cloud&tab=overview
+13. Smartsheet for Confluence (Tables, Gantt, Sheets & Roadmap) — appId 1224602 — key de.resolution.integration.smartsheet-for-confluence
+   https://marketplace.atlassian.com/apps/1224602/smartsheet-for-confluence-tables-gantt-sheets-roadmap?hosting=cloud&tab=overview
+14. Miro Whiteboard for Confluence (Embed Miro Boards) — appId 1224156 — key de.resolution.integration.miro-for-confluence
+   https://marketplace.atlassian.com/apps/1224156/miro-whiteboard-for-confluence-draw-miro-boards?hosting=cloud&tab=overview
+15. Microsoft Power BI Embed for Confluence (Reporting) — appId 1224606 — key de.resolution.integration.microsoft-powerbi-for-confluence
+   https://marketplace.atlassian.com/apps/1224606/microsoft-power-bi-embed-for-confluence-reporting?hosting=cloud&tab=overview
+
+# --- OUT OF SCOPE (verbatim from targetsOverview) ---
+# Anything not explicitly declared as a target or in scope above should be considered out of scope.
+# This engagement is strictly for Capable Works Limited Atlassian Marketplace.
+# Any Capable Works Limited website is out of scope for this engagement unless it is directly
+# accessible from one of the targets or any associated services attached to the instance.
+# Out of Scope groups named in brief: Atlassian MBB Targets; Atlassian Built Apps;
+# Capable/Marketing Websites; Published Capable Sites; AWS API.
+#
+# --- FULL PROGRAM BRIEF (verbatim plain text; authoritative rules) ---
+# PROGRAM OVERVIEW
+This bounty is part of the Atlassian Marketplace Bug Bounty Program
+# 
+# Program Overview
+# 
+# At 
+# Capable Works Limited
+# , we value security and are committed to maintaining the integrity of our 
+# Capable for Confluence
+#  app. We invite security researchers to help identify genuine vulnerabilities that pose security risks to our users. This bug bounty program is specifically focused on the 
+# Capable for Confluence
+#  app, ensuring adherence to clear scope and rules to avoid misuse or misaligned reports.
+# 
+# Ratings/Rewards
+# 
+# For the initial prioritization/rating of findings, this engagement will use the 
+# Bugcrowd Vulnerability Rating Taxonomy
+# . However, it is important to note that in some cases a vulnerability priority will be modified due to its likelihood or impact. In any instance where an issue is downgraded, a full, detailed explanation will be provided to the researcher - along with the opportunity to appeal, and make a case for a higher priority.
+# 
+# Rewards will be distributed once for a set of vulnerabilities sharing the same root cause. If multiple endpoints are affected, please group them into a single submission.
+
+# TARGETS OVERVIEW / RULES / EXCLUSIONS
+Out-of-Scope
+# 
+# Anything not explicitly declared as a target or in scope above should be considered out of scope for the purposes of this bug bounty. This engagement is strictly for Capable Works Limited Atlassian Marketplace. If the target affected is not in scope, please report it to the according bug bounty engagement.
+# 
+# Any Capable Works Limited website is out of scope for this engagement unless it is directly accessible from one of the targets or any associated services attached to the instance.
+# 
+# Out of Scope
+# 
+# Atlassian MBB Targets
+# 
+# Atlassian Built Apps
+# 
+# Capable/Marketing Websites
+# 
+# Published Capable Sites
+# 
+# AWS API
+# 
+# Focus Areas
+# 
+# Below is a list of some of the vulnerability classes that we are seeking reports for:
+# 
+# Cross Instance Data Leakage/Access (Unauthorized data access between instances)
+# 
+# Server-side Remote Code Execution (RCE)
+# 
+# Server-Side Request Forgery (SSRF)
+# 
+# Stored/Reflected Cross-site Scripting (XSS)
+# 
+# Cross-site Request Forgery (CSRF)
+# 
+# SQL Injection (SQLi)
+# 
+# XML External Entity Attacks (XXE)
+# 
+# Access Control Vulnerabilities (Insecure Direct Object Reference issues, etc)
+# 
+# Path/Directory Traversal Issues
+# 
+# Guide and Creating Your Instance
+# 
+# Note: Researchers should use the 
+# bugbounty-test-<bugcrowd-name>.atlassian.net
+#  namespace provided in the instructions below. Please do not create additional instances outside of this namespace for testing. To get started with JIRA and Confluence, follow these steps to set up your cloud or on-premises instance(s):
+# 
+# Navigate to the signup page and complete the sign-up process using the format bugbounty-test-<bugcrowd-username> (replace <bugcrowd-username> with your Bugcrowd username).
+# 
+# Follow the on-screen instructions and click "Start now."
+# 
+# Install the respective application from the Atlassian Marketplace and follow the installation instructions if needed.
+# 
+# Accessing the Instance
+# 
+# To access the instance and start your testing (after you've read and understood the scope and exclusions listed below, of course) you can follow the below steps:
+# 
+# Navigate to the site on the URL you chose in the previous step
+# 
+# Open the relevant host product (e.g. 
+# /wiki
+#  for Confluence)
+# 
+# Capable is available from Confluence page or the Apps menu
+# 
+# Excluded Submission Types
+# 
+# P5 vulnerabilities
+# 
+# Clickjacking or issues exploitable only through clickjacking.
+# 
+# CSRF on forms available to anonymous users (e.g., contact forms).
+# 
+# Username/email enumeration.
+# 
+# Cache-Control and Pragma issues.
+# 
+# Local access-required XSS (e.g., User-Agent Header injection), unless demonstrably exploitable through off-path MitM attacks.
+# 
+# Known library vulnerabilities or outdated third-party library reports, unless proven exploitable.
+# 
+# Source code disclosure.
+# 
+# Non-confidential information disclosure (e.g., issue/project IDs, commit hashes).
+# 
+# Submissions that duplicate the same issue for a different app
+# 
+# N-day/Third party 0-day Policy
+# 
+# When N-Day bugs are released to the public, we will consider these as in scope after 30 days has gone by
+# 
+# Example: N-day released on 01/01/2025, we would consider it in-scope on 01/31/2025
+# 
+# Out of Scope
+# 
+# Volumetric attacks e.g.:
+# 
+# DoS/DDoS/Network DoS
+# 
+# Rate limiting
+# 
+# Email bombing/flooding
+# 
+# etc.
+# 
+# Upload/download malicious files to the platform
+# 
+# Blind XSS must not return any user data that you do not have access to (e.g. Screenshots, cookies that aren't owned by you, etc).
+# 
+# Please use the least invasive test possible (e.g. calling 1x1 image or nonexistent page on your web server, etc).
+# 
+# If injecting on any form that may be publicly visible such as forums, etc. Before injection, please make sure your payload can be removed from the site. If it cannot be easily removed, please check with Bugcrowd Support before performing the testing.
+# 
+# Pivoting or post-exploitation attacks (i.e. using a vulnerability to find another vulnerability)
+# 
+# Customer cloud instances and data are explicitly out of scope.
+# 
+# Automated scanners of any kind
+# 
+# Denial of Wallet - Issues causing financial loss without an underlying security vulnerability.
+# 
+# Third-Party Software Bugs - Vulnerabilities in third-party code, including Atlassian services or products.
+# 
+# Non-Security Impacting Data Manipulation via APIs or Atlassian Functionality - Issues related to API use or platform functionality that do not present a security risk.
+# 
+# Best Practice Violations Without Demonstrable Impact - Reports on missing headers, cookie flags, or other best practices without proven security impact.
+# 
+# Low-Risk Vulnerabilities - Clickjacking on non-sensitive pages, verbose error messages without sensitive information, or disclosure of public data.
+# 
+# User Enumeration - Ability to detect if a user or email address exists.
+# 
+# Phishing or Social Engineering Techniques - Attempts to deceive employees, users, or infrastructure.
+# 
+# Automated Scanning Reports - Issues identified purely through automated tools without manual verification.
+# 
+# Spam or Brute-Force Attacks - Issues related to spam or brute-force attacks without valid security exploits.
+# 
+# Lack of Rate Limiting - Reports about missing rate limits unless exploitation leads to a demonstrable security risk.
+# 
+# Self-Exploitation (Self-XSS) - Cross-site scripting attacks requiring significant user interaction or self-inflicted scenarios.
+# 
+# Outdated or Unsupported Versions - Vulnerabilities in unsupported or patched versions of our app.
+# 
+# Issues Without Security Impact - Functional bugs, UI/UX issues, or defects without security implications.
+# 
+# Privacy Concerns Without Security Vulnerabilities - Reports focused on privacy concerns without an underlying security risk.
+# 
+# Malicious User-Defined Content - Vulnerabilities arising from users creating or uploading malicious content.
+# 
+# Vulnerabilities that a privileged user can only exploit against their own tenant, with no impact beyond it.
+# 
+# Information disclosure of non-sensitive data (IDs, timestamps, configuration)
+# 
+# Best practice violations (missing headers, cookie flags, etc.)
+# 
+# Theoretical vulnerabilities without a working exploit
+# 
+# External diagram rendering
+# 
+# Leaked Credentials
+# 
+# If you happen to identify vulnerabilities involving data that has been exposed or leaked such as dark web forums or leaked credential sites, you can report it to this engagement, however, be aware that it is only eligible for points-based compensation. This policy helps maintain the highest standard of operational confidentiality, integrity, and compliance.
+# 
+# Rules
+# 
+# You must ensure that customer data is not affected in any way as a result of your testing. Please ensure you're being non-destructive whilst testing and are only testing on instances that you own.
+# 
+# In addition to the above, customer instances are not to be accessed in any way (i.e. no customer data is accessed, and customer credentials are not to be used or "verified")
+# 
+# If you believe you have found sensitive customer data (e.g., login credentials, API keys, etc) or a way to access customer data (i.e. through a vulnerability) report it, but do not attempt to successfully validate if/that it works.
+# 
+# Reports need to be submitted in plain text (associated pictures/videos are fine as long as they're in standard formats). Non-plain text reports (e.g. PDF, DOCX) will be asked to be resubmitted in plain text.
+# 
+# Grants/awards are at the discretion of Capable Works Limited and we withhold the right to grant, modify or deny grants. But we'll be fair about it.
+# 
+# Tax implications of any payouts are the sole responsibility of the reporter.
+# 
+# Do NOT conduct non-technical attacks such as social engineering, phishing or unauthorized access to infrastructure.
+# 
+# Do NOT test the physical security of Capable Works Limited offices, employees, equipment, etc.
+# 
+# This bounty follows Bugcrowd’s standard disclosure terms.
+# 
+# Testing is only authorized on the targets listed as in scope. Any domain/property of Capable Works Limited not listed in the targets section is out of scope. This includes any/all subdomains not listed above. If you happen to identify a security vulnerability on a target that is not in scope, but demonstrably belongs to Capable Works Limited you can report it to this program. However, be aware that it is ineligible for rewards or points-based compensation.
+# 
+# Public Disclosure
+# 
+# Before disclosing an issue publicly we require that you first request permission from us. Capable Works Limited will process requests for public disclosure on a per-report basis. Requests to publicly disclose an issue that has not yet been fixed for customers will be rejected. Any researcher found publicly disclosing reported vulnerabilities without Capable Works Limited written consent is subject to program removal and/or platform removal. Additional actions may be taken by the Capable Works Limited team.
+# 
+# Safe Harbor
+# 
+# When conducting vulnerability research according to this policy, we consider this research to be:
+# 
+# Authorized in accordance with the Computer Fraud and Abuse Act (CFAA) (and/or similar state laws), and we will not initiate or support legal action against you for accidental, good faith violations of this policy;
+# 
+# Exempt from the Digital Millennium Copyright Act (DMCA), and we will not bring a claim against you for circumvention of technology controls;
+# 
+# Exempt from restrictions in our Terms & Conditions that would interfere with conducting security research, and we waive those restrictions on a limited basis for work done under this policy; and
+# 
+# Lawful, helpful to the overall security of the Internet, and conducted in good faith.
+# 
+# You are expected, as always, to comply with all applicable laws.
+# 
+# If at any time you have concerns or are uncertain whether your security research is consistent with this policy, please 
+# create a ticket with Bugcrowd Support
+#  for clarification before proceeding.

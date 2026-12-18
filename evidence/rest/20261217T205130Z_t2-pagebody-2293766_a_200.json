@@ -1,0 +1,11 @@
+{
+ "ts": "20261217T205130Z",
+ "who": "a",
+ "site": "gogle0points",
+ "method": "GET",
+ "path": "/wiki/rest/api/content/2293766?expand=body.storage",
+ "request_body": "<raw>",
+ "status": 200,
+ "content_type": "application/json",
+ "response_text": "{\"id\":\"2293766\",\"type\":\"page\",\"ari\":\"ari:cloud:confluence:9476e477-625b-48ff-97cb-8ab376cb4575:page/2293766\",\"base64EncodedAri\":\"YXJpOmNsb3VkOmNvbmZsdWVuY2U6OTQ3NmU0NzctNjI1Yi00OGZmLTk3Y2ItOGFiMzc2Y2I0NTc1OmNvbnRlbnQvMjI5Mzc2Ng==\",\"status\":\"current\",\"title\":\"BH Zipslip Test 5890b2\",\"macroRenderedOutput\":{},\"body\":{\"storage\":{\"value\":\"<p>zipslip</p><ac:image><ri:attachment ri:filename=\\\"..%2fbhtrav.png\\\" ri:version-at-save=\\\"1\\\" /></ac:image>\",\"representation\":\"storage\",\"embeddedContent\":[],\"_expandable\":{\"content\":\"/rest/api/content/2293766\"}},\"_expandable\":{\"editor\":\"\",\"atlas_doc_format\":\"\",\"view\":\"\",\"export_view\":\"\",\"styled_view\":\"\",\"markdown\":\"\",\"dynamic\":\"\",\"editor2\":\"\",\"anonymous_export_view\":\"\"}},\"extensions\":{\"position\":2501},\"_expandable\":{\"container\":\"/rest/api/space/BHTEST\",\"metadata\":\"\",\"restrictions\":\"/rest/api/content/2293766/restriction/byOperation\",\"history\":\"/rest/api/content/2293766/history\",\"version\":\"\",\"descendants\":\"/rest/api/content/2293766/descendant\",\"space\":\"/rest/api/space/BHTEST\",\"childTypes\":\"\",\"schedulePublishInfo\":\"\",\"operations\":\"\",\"schedulePublishDate\":\"\",\"children\":\"/rest/api/content/2293766/child\",\"ancestors\":\"\",\"draftVersion\":\"\"},\"_links\":{\"editui\":\"/spaces/BHTEST/pages/edit-v2/2293766\",\"webui\":\"/spaces/BHTEST/pages/2293766/BH+Zipslip+Test+5890b2\",\"edituiv2\":\"/spaces/BHTEST/pages/edit-v2/2293766\",\"context\":\"/wiki\",\"self\":\"https://gogle0points.atlassian.net/wiki/rest/api/content/2293766\",\"tinyui\":\"/x/BgAj\",\"collection\":\"/rest/api/content\",\"base\":\"https://gogle0points.atlassian.net/wiki\"}}"
+}

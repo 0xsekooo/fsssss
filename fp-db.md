@@ -1,0 +1,8 @@
+# Capable — False-Positive / Documented-Behavior DB
+
+Rows below are confirmed non-findings (documented intended behavior or benign).
+The DB never shrinks; reopen on application change.
+
+| Pattern | Class | Benign explanation | Confuser that triggered it | Date | Hash | exclusion_rule | Hits | first_seen_scope_version | last_seen_scope_version | status | asset | endpoint |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| `publish.confluence.bulk.publish {contents:[{id}]}` by a source+target space admin copies a page-restricted source page into the target space (copy readable by admin) | documented-behavior | Vendor docs: "Page restrictions are deliberately not copied. A restricted source page becomes an unrestricted page in the target space" (help.gocapable.com/publishing/restricted-source-page-...); app adds its own app user to source restrictions "to read and republish restricted content" (confluence-page-restrictions); FAQ: "Bulk runs need a space administrator of both the source and the target space". Server enforces both admin checks (A denied on SD source: "must be a space administrator"; config.set target=SD denied: "permission to administer the target space"). | A (space admin of fixture source space, 403 on restricted page, cannot alter restriction) read copied page in own target space via bulk.publish contents | 2026-12-17 | pub-restriction-copy-20261217 | NA-documented: help.gocapable.com/publishing/confluence-page-restrictions + restricted-source-page-was-published... + frequently-asked-questions | 1 | 2026-12-17 | 2026-12-17 | ACTIVE | Capable for Confluence (All-in-One) 14.6.0 (940ba09e-2961-4460-b5d2-92bc1d4754e8) | publish.confluence.bulk.publish / publish.confluence.config.set |

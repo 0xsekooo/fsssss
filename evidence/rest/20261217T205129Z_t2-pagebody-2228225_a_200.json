@@ -1,0 +1,11 @@
+{
+ "ts": "20261217T205129Z",
+ "who": "a",
+ "site": "gogle0points",
+ "method": "GET",
+ "path": "/wiki/rest/api/content/2228225?expand=body.storage",
+ "request_body": "<raw>",
+ "status": 200,
+ "content_type": "application/json",
+ "response_text": "{\"id\":\"2228225\",\"type\":\"page\",\"ari\":\"ari:cloud:confluence:9476e477-625b-48ff-97cb-8ab376cb4575:page/2228225\",\"base64EncodedAri\":\"YXJpOmNsb3VkOmNvbmZsdWVuY2U6OTQ3NmU0NzctNjI1Yi00OGZmLTk3Y2ItOGFiMzc2Y2I0NTc1OmNvbnRlbnQvMjIyODIyNQ==\",\"status\":\"current\",\"title\":\"BH Slug Canary 99d97c\",\"macroRenderedOutput\":{},\"body\":{\"storage\":{\"value\":\"<p>SLUG-CANARY-F2D90A0786</p>\",\"representation\":\"storage\",\"embeddedContent\":[],\"_expandable\":{\"content\":\"/rest/api/content/2228225\"}},\"_expandable\":{\"editor\":\"\",\"atlas_doc_format\":\"\",\"view\":\"\",\"export_view\":\"\",\"styled_view\":\"\",\"markdown\":\"\",\"dynamic\":\"\",\"editor2\":\"\",\"anonymous_export_view\":\"\"}},\"extensions\":{\"position\":1505},\"_expandable\":{\"container\":\"/rest/api/space/BHTEST\",\"metadata\":\"\",\"restrictions\":\"/rest/api/content/2228225/restriction/byOperation\",\"history\":\"/rest/api/content/2228225/history\",\"version\":\"\",\"descendants\":\"/rest/api/content/2228225/descendant\",\"space\":\"/rest/api/space/BHTEST\",\"childTypes\":\"\",\"schedulePublishInfo\":\"\",\"operations\":\"\",\"schedulePublishDate\":\"\",\"children\":\"/rest/api/content/2228225/child\",\"ancestors\":\"\",\"draftVersion\":\"\"},\"_links\":{\"editui\":\"/spaces/BHTEST/pages/edit-v2/2228225\",\"webui\":\"/spaces/BHTEST/pages/2228225/BH+Slug+Canary+99d97c\",\"edituiv2\":\"/spaces/BHTEST/pages/edit-v2/2228225\",\"context\":\"/wiki\",\"self\":\"https://gogle0points.atlassian.net/wiki/rest/api/content/2228225\",\"tinyui\":\"/x/AQAi\",\"collection\":\"/rest/api/content\",\"base\":\"https://gogle0points.atlassian.net/wiki\"}}"
+}

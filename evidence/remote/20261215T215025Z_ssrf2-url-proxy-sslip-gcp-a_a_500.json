@@ -1,0 +1,10 @@
+{
+ "ts": "20261215T215025Z",
+ "who": "a",
+ "method": "GET",
+ "path": "/v1/url/proxy?url=aHR0cDovLzE2OS4yNTQuMTY5LjI1NC5zc2xpcC5pby9jb21wdXRlTWV0YWRhdGEvdjEv",
+ "status": 500,
+ "request_body": "<raw>",
+ "response_content_type": null,
+ "response_text": "{\"message\":\"Unable to fetch the requested resource\"}"
+}

@@ -1,0 +1,12 @@
+{
+ "ts": "20261215T214815Z",
+ "who": "a",
+ "method": "POST",
+ "path": "/v1/rss",
+ "status": 404,
+ "request_body": {
+  "url": "https://www.wikipedia.org/"
+ },
+ "response_content_type": null,
+ "response_text": "{\"message\":\"Not Found\"}"
+}

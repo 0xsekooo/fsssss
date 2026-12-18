@@ -1,0 +1,27 @@
+Capable for Confluence (All-in-One) — Capable Sites module
+Asset: https://gogle0points.atlassian.net (operator-owned Confluence Cloud tenant; apps installed for testing)
+Version observed: Capable for Confluence suite 14.9.0 on gogle0points; Capable Sites is delivered as part of the suite module surface (sites.confluence.*).
+
+Business function
+- Capable for Confluence is an Atlassian Marketplace app suite for Confluence Cloud. The Capable Sites module builds and hosts a separate static website from selected Confluence spaces (spaces, URLs, navigation, theme, redirects, custom domains, access modes, analytics/cookie integration, Ask AI, translations).
+- Confluence admins create/delete sites, choose which spaces are published (Spaces & URLs), choose the site access mode, custom domains, and collaborators. Site collaborators can run the site day to day according to per-collaborator permission flags (edit, publish, access, accessMode, integrations, customCss, spaces, publishingMode, domains, askAi, takeOffline) that "apply to everyone listed above" on a site.
+- A site build reads Confluence pages with the app's own access ("Capable Sites reads the space with the app's own access and publishes a copy as a separate website"); page restrictions in Confluence do not carry over to a published site, and the `capable-sites-exclude` label is the documented way to keep a page off a site. Updates build a staging preview; Promote publishes it. Export to ZIP runs exactly the same build and returns the archive without touching staging/production.
+- Site access modes (Public, Password, Atlassian, Google, Microsoft) control who can view a published/protected site. The site management UI's preview paths (previewPage/previewSite) render or filter content per caller; page metadata endpoints enforce caller read access.
+
+Sensitive assets and trust boundaries
+- Confidential Confluence content: pages and attachments in restricted/private spaces (e.g. space-level permissions separate from page restrictions), and unpublished/configured site scope before Promote.
+- Authorization boundaries: Confluence space/page read permissions; Confluence admin vs site collaborator vs ordinary tenant member; the granular site collaborator permission flags; the site access mode for published visitors.
+- Site export archives concentrate the full built content of every selected space, so any violation of the caller's content-read boundary or collaborator permission boundary can disclose private space content in bulk.
+
+Business consequences
+- Loss of confidentiality of restricted Confluence content if a low-privilege or zero-permission collaborator can obtain the export archive for private spaces they cannot read in Confluence or the site preview.
+- Unauthorized build/export operations consume the shared 12-publishes-per-hour site quota and create persistent signed archives (24-hour download window) even when the collaborator lacks the publish permission.
+
+Sources
+- https://help.gocapable.com/sites/who-can-do-what.md
+- https://help.gocapable.com/sites/site-settings.md
+- https://help.gocapable.com/sites/exporting-instead-of-publishing.md
+- https://help.gocapable.com/sites/page-i-restricted-in-confluence-is-visible-on-my-public-site.md
+- https://help.gocapable.com/sites/who-can-see-your-site.md
+- https://help.gocapable.com/sites/access-modes.md
+- Observed authorizations in evidence/t2_relay and evidence/rest (2026-12-17/18) and /root/bughunt/capable/scope.txt.

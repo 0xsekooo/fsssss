@@ -1,0 +1,8 @@
+Error 400: ! Undefined control sequence.
+l.5 \undefinedcommand
+
+latex: Not reading from /dev/null.tex (openin_any = p; no extended check).
+
+latex: Not reading from /dev/null.tex (openin_any = p; no extended check).
+
+latex: Not reading from /dev/null.tex (openin_any = p; no extended check). (exit code 1)

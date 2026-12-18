@@ -1,0 +1,10 @@
+{
+ "ts": "20261217T211242Z",
+ "who": "a",
+ "method": "GET",
+ "path": "/v1/url/i/<redacted>",
+ "status": 200,
+ "request_body": "<raw>",
+ "response_content_type": null,
+ "response_text": "<svg id=\"Layer_1\" data-name=\"Layer 1\" width=\"64\" height=\"64\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 192 192\"><defs><style>.cls-1,.cls-2{fill:none;stroke-linecap:round;stroke-linejoin:round;stroke-width:7.00px;}.cls-1{stroke:#ff5640;}.cls-2{stroke:#080808;}</style></defs><polyline class=\"cls-1\" points=\"57.56 125.99 57.56 85.68 37.7 113.76 66.18 113.76\"></polyline><polyline class=\"cls-1\" points=\"146.06 125.99 146.06 85.68 126.19 113.76 154.67 113.76\"></polyline><rect class=\"cls-1\" x=\"83.5\" y=\"85.68\" width=\"25.69\" height=\"40.31\" rx=\"12.84\"></rect><line class=\"cls-2\" x1=\"11.07\" y1=\"55\" x2=\"181.3\" y2=\"55\"></line><path class=\"cls-2\" d=\"M181.3,93.06v53.77a10,10,0,0,1-10,10H21.07a10,10,0,0,1-10-10V42a10,10,0,0,1,10-10H171.3a10,10,0,0,1,10,10V70.89\"></path><line class=\"cls-2\" x1=\"164\" y1=\"43.5\" x2=\"164\" y2=\"43.5\"></line><line class=\"cls-2\" x1=\"152\" y1=\"43.5\" x2=\"152\" y2=\"43.5\"></line><line class=\"cls-2\" x1=\"140\" y1=\"43.5\" x2=\"140\" y2=\"43.5\"></line></svg>"
+}

@@ -1,0 +1,98 @@
+{
+  "schema": "bughunter.counter-evidence.v1",
+  "hypothesis_id": "h-capable-sites-export-20261218",
+  "cache_key": "955ba2ca4888124fc18e89ec20ab594200713332ad770521473aedda87ccb867",
+  "generated_at": "2026-12-18T01:24:46+00:00",
+  "checks": [
+    {
+      "check_id": "q7-1-baseline_comparison",
+      "check_type": "baseline_comparison",
+      "hypothesis_id": "h-capable-sites-export-20261218",
+      "method": "control request/response pair vs attack pair",
+      "baseline_reference": "evidence/zcode/h-capable-sites-export/pairs/control_previewpage_denied.txt",
+      "observed_result": "baseline and attack artifacts differ \u2014 differential behavior recorded",
+      "outcome": "PASS",
+      "evidence_refs": [
+        "evidence/zcode/h-capable-sites-export/pairs/control_previewpage_denied.txt",
+        "evidence/zcode/h-capable-sites-export/behavior_review.json",
+        "evidence/zcode/h-capable-sites-export/confirm_run.json",
+        "evidence/zcode/h-capable-sites-export/controls.json"
+      ],
+      "limitations": "",
+      "timestamp": "2026-12-18T01:24:46+00:00"
+    },
+    {
+      "check_id": "q7-2-fp_db_search",
+      "check_type": "fp_db_search",
+      "hypothesis_id": "h-capable-sites-export-20261218",
+      "method": "fp-db lookup by fingerprint, class, and security property",
+      "baseline_reference": "",
+      "observed_result": "no active fp-db rule matches this class, property, or fingerprint",
+      "outcome": "PASS",
+      "evidence_refs": [
+        "fp-db.md"
+      ],
+      "limitations": "",
+      "timestamp": "2026-12-18T01:24:46+00:00"
+    },
+    {
+      "check_id": "q7-3-alternative_explanations",
+      "check_type": "alternative_explanations",
+      "hypothesis_id": "h-capable-sites-export-20261218",
+      "method": "enumerate and test benign explanations",
+      "baseline_reference": "",
+      "observed_result": "tested and referenced: documented page-restriction warning does not cover space-level restriction/no-promote; any-collaborator export not intended because UI/release define per-site p",
+      "outcome": "PASS",
+      "evidence_refs": [
+        "evidence/zcode/h-capable-sites-export/captures/restricted_page_docs.md",
+        "evidence/zcode/h-capable-sites-export/captures/release_notes.md",
+        "evidence/zcode/h-capable-sites-export/captures/product_contract_ui.txt",
+        "evidence/rest/20261218T011002Z_confirm-06-rest-privpage-b_b_403.json",
+        "evidence/t2_relay/20261218T011006Z_confirm-08-b-previewpage-priv_b_200.json",
+        "evidence/t2_relay/20261218T011118Z_confirm-21-b-deploy-mode-denied_b_200.json",
+        "evidence/t2_relay/20261218T011012Z_confirm-10-b-previewsite-home_b_200.json",
+        "evidence/t2_relay/20261218T011015Z_confirm-11-a-previewsite-home_a_200.json"
+      ],
+      "limitations": "",
+      "timestamp": "2026-12-18T01:24:46+00:00"
+    },
+    {
+      "check_id": "q7-4-attack_class_checklist",
+      "check_type": "attack_class_checklist",
+      "hypothesis_id": "h-capable-sites-export-20261218",
+      "method": "class 'broken-access-control' registry assertions: two_identity_test",
+      "baseline_reference": "",
+      "observed_result": "two_identity_test=PASS (tests=0, supported_claim=True)",
+      "outcome": "PASS",
+      "evidence_refs": [
+        "authz-matrix.json"
+      ],
+      "limitations": "",
+      "timestamp": "2026-12-18T01:24:46+00:00"
+    },
+    {
+      "check_id": "q7-5-contradictory_evidence",
+      "check_type": "contradictory_evidence",
+      "hypothesis_id": "h-capable-sites-export-20261218",
+      "method": "ledger, triage, and claim audit for undercutting signals",
+      "baseline_reference": "",
+      "observed_result": "no contradicting signals recorded",
+      "outcome": "PASS",
+      "evidence_refs": [],
+      "limitations": "",
+      "timestamp": "2026-12-18T01:24:46+00:00"
+    },
+    {
+      "check_id": "q7-6-duplicate_candidates",
+      "check_type": "duplicate_candidates",
+      "hypothesis_id": "h-capable-sites-export-20261218",
+      "method": "root-cause comparison across ledger and submissions",
+      "baseline_reference": "",
+      "observed_result": "no duplicate candidates \u2014 no prior report has a materially matching root cause",
+      "outcome": "PASS",
+      "evidence_refs": [],
+      "limitations": "",
+      "timestamp": "2026-12-18T01:24:46+00:00"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+ "ts": "20261217T211928Z",
+ "who": "a",
+ "method": "POST",
+ "path": "/v1/diagram/plantuml",
+ "status": 400,
+ "request_body": {
+  "diagram_source": "@startuml\nAlice -> Bob: hi\n@enduml",
+  "diagram_type": "plantuml;id",
+  "engine_version": "",
+  "dark_mode": false
+ },
+ "response_content_type": null,
+ "response_text": "{\"message\":\"Unsupported diagram type\"}"
+}

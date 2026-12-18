@@ -1,0 +1,14 @@
+{
+  "name": "session-20261216-baseline",
+  "agent": "orchestrator",
+  "note": "Manual RPC authz sweep with A/B; no confirmed violation. Continue with sites preview/metadata, publish process logs, and untested content access paths; image fileId metadata lead retained.",
+  "ts": "2026-12-16T22:27:07+00:00",
+  "next_action": "Test sites.confluence.site.previewPage/previewSite and pageMetadata.get as A against B-restricted SECRET page; inspect sites.* source for input shapes",
+  "slice_status": "CHECKPOINTED",
+  "objective": {
+    "kind": "p1p2p3-until-found",
+    "status": "OPEN"
+  },
+  "event_count": 4,
+  "state_sha256": "07b94a0cb6d7e04f"
+}

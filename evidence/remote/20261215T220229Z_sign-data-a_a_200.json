@@ -1,0 +1,15 @@
+{
+ "ts": "20261215T220229Z",
+ "who": "a",
+ "method": "POST",
+ "path": "/v1/url/sign",
+ "status": 200,
+ "request_body": {
+  "purpose": "img",
+  "urls": [
+   "ZGF0YTp0ZXh0L3BsYWluLGhlbGxv"
+  ]
+ },
+ "response_content_type": null,
+ "response_text": "{\"signed\":{\"data:text/plain,hello\":null}}"
+}

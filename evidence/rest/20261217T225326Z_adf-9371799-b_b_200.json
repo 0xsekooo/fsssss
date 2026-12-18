@@ -1,0 +1,11 @@
+{
+ "ts": "20261217T225326Z",
+ "who": "b",
+ "site": "numfusa",
+ "method": "GET",
+ "path": "/wiki/api/v2/pages/9371799?body-format=atlas_doc_format",
+ "request_body": "<raw>",
+ "status": 200,
+ "content_type": "application/json",
+ "response_text": "{\"authorId\":\"712020:465bf50e-43bb-4c6d-a62d-daf05100c5c6\",\"parentType\":\"page\",\"parentId\":\"9076855\",\"ownerId\":\"712020:465bf50e-43bb-4c6d-a62d-daf05100c5c6\",\"lastOwnerId\":null,\"createdAt\":\"2026-12-17T18:24:30.701Z\",\"position\":1370,\"version\":{\"number\":1,\"message\":\"\",\"minorEdit\":false,\"authorId\":\"712020:465bf50e-43bb-4c6d-a62d-daf05100c5c6\",\"createdAt\":\"2026-12-17T18:24:30.701Z\",\"ncsStepVersion\":\"1\"},\"id\":\"9371799\",\"spaceId\":\"9076748\",\"status\":\"current\",\"body\":{\"atlas_doc_format\":{\"representation\":\"atlas_doc_format\",\"value\":\"{\\\"type\\\":\\\"doc\\\",\\\"content\\\":[{\\\"type\\\":\\\"paragraph\\\",\\\"content\\\":[{\\\"text\\\":\\\"readable page content A\\\",\\\"type\\\":\\\"text\\\"}]}],\\\"version\\\":1}\"}},\"title\":\"A readable pub test e080c8\",\"_links\":{\"editui\":\"/spaces/AHTGTB4D9/pages/edit-v2/9371799\",\"webui\":\"/spaces/AHTGTB4D9/pages/9371799/A+readable+pub+test+e080c8\",\"edituiv2\":\"/spaces/AHTGTB4D9/pages/edit-v2/9371799\",\"tinyui\":\"/x/lwCP\",\"base\":\"https://numfusa.atlassian.net/wiki\"}}"
+}

@@ -1,0 +1,8 @@
+{
+ "ts": "20261217T235705Z",
+ "who": "a",
+ "method": "GET",
+ "path": "/wiki/rest/api/content?spaceKey=BHBPRIV222216&limit=200&type=page&expand=version",
+ "status": 404,
+ "response_text": "{\"statusCode\":404,\"data\":{\"authorized\":true,\"valid\":true,\"errors\":[],\"successful\":true},\"message\":\"com.atlassian.confluence.api.service.exceptions.api.NotFoundException: No space with key : BHBPRIV222216\"}"
+}

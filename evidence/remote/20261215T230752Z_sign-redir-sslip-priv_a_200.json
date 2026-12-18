@@ -1,0 +1,15 @@
+{
+ "ts": "20261215T230752Z",
+ "who": "a",
+ "method": "POST",
+ "path": "/v1/url/sign",
+ "status": 200,
+ "request_body": {
+  "purpose": "img",
+  "urls": [
+   "aHR0cHM6Ly9wb3N0bWFuLWVjaG8uY29tL3JlZGlyZWN0LXRvP3VybD1odHRwcyUzQSUyRiUyRjEwLjI1NS4yNTUuMS5zc2xpcC5pbyUyRg"
+  ]
+ },
+ "response_content_type": null,
+ "response_text": "{\"signed\":{\"https://postman-echo.com/redirect-to?url=https%3A%2F%2F10.255.255.1.sslip.io%2F\":\"https://client.api.app.eu.gocapable.com/v1/url/i/eyJ2IjoxLCJ1IjoiaHR0cHM6Ly9wb3N0bWFuLWVjaG8uY29tL3JlZGlyZWN0LXRvP3VybD1odHRwcyUzQSUyRiUyRjEwLjI1NS4yNTUuMS5zc2xpcC5pbyUyRiIsImMiOiJlNTViNWE2ZC0yNzRmLTRiMTUtYTRjMS0zNWQzZTMzNWQ2YTQiLCJhIjoiY29uZmx1ZW5jZS1zdWl0ZSIsInQiOiJpbWciLCJtIjoyNjIxNDQwLCJlIjoxNzk3MzgyODAwfQ/hXZHCV23wj26Me4BPdhxF7rhEn45XEmd5ThIVDu35Xc\"}}"
+}

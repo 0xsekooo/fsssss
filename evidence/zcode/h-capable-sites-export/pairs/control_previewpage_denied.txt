@@ -1,0 +1,18 @@
+request_id: cap-previewpage-denied-1
+method: POST
+url: https://gogle0points.atlassian.net/gateway/api/graphql/pq/17357ad13472c97d7073c2a1eb4b600d98011b17893ba0a316e9e5de283bfc82?operation=useInvokeExtensionRelayMutation
+identity_context: B — site collaborator on gogle0points.atlassian.net, all 11 site permissions false (Confluence member; no read access to BHREST214432)
+request_description: sites.confluence.site.previewPage {siteId:"d2169937-5350-48a9-9299-7a23cab43ee4", pageId:"3440702"} with B
+response_status: 200
+--- response body (redacted) ---
+{
+ "error": {
+  "message": "Cannot access this page",
+  "code": -32003,
+  "data": {
+   "code": "FORBIDDEN",
+   "httpStatus": 403,
+   "path": "sites.confluence.site.previewPage"
+  }
+ }
+}

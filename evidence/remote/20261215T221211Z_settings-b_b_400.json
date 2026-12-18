@@ -1,0 +1,10 @@
+{
+ "ts": "20261215T221211Z",
+ "who": "b",
+ "method": "GET",
+ "path": "/v1/settings?token=<redacted>",
+ "status": 400,
+ "request_body": "<raw>",
+ "response_content_type": null,
+ "response_text": ""
+}

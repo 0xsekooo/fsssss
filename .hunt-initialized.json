@@ -1,0 +1,15 @@
+{
+  "schema": "bughunter.hunt-initialized.v1",
+  "program": "capable",
+  "initialized_at": "2026-12-15T20:40:30.142140+00:00",
+  "scope_sha256": "ef5a0220a058ce261664b11fffea3d7f46953432879328572f86507f940c7cab",
+  "scope_bytes": 16711,
+  "artifacts": [
+    "coverage-matrix.json",
+    "surface-inventory.json",
+    "authz-matrix.json",
+    "coverage-plan.json",
+    "coverage-plan.md"
+  ],
+  "tool_version": "3.9.111"
+}

@@ -1,0 +1,15 @@
+{
+ "ts": "20261215T220227Z",
+ "who": "a",
+ "method": "POST",
+ "path": "/v1/url/sign",
+ "status": 200,
+ "request_body": {
+  "purpose": "img",
+  "urls": [
+   "aHR0cDovLzEyNy4wLjAuMTo4MDgwLw"
+  ]
+ },
+ "response_content_type": null,
+ "response_text": "{\"signed\":{\"http://127.0.0.1:8080/\":null}}"
+}

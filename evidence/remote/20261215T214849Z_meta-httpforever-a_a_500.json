@@ -1,0 +1,10 @@
+{
+ "ts": "20261215T214849Z",
+ "who": "a",
+ "method": "GET",
+ "path": "/v1/url/meta?url=aHR0cDovL2h0dHBmb3JldmVyLmNvbS8=",
+ "status": 500,
+ "request_body": "<raw>",
+ "response_content_type": null,
+ "response_text": "{\"error\":\"Unable to load URL metadata\"}"
+}

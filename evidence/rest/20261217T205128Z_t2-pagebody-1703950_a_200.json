@@ -1,0 +1,11 @@
+{
+ "ts": "20261217T205128Z",
+ "who": "a",
+ "site": "gogle0points",
+ "method": "GET",
+ "path": "/wiki/rest/api/content/1703950?expand=body.storage",
+ "request_body": "<raw>",
+ "status": 200,
+ "content_type": "application/json",
+ "response_text": "{\"id\":\"1703950\",\"type\":\"page\",\"ari\":\"ari:cloud:confluence:9476e477-625b-48ff-97cb-8ab376cb4575:page/1703950\",\"base64EncodedAri\":\"YXJpOmNsb3VkOmNvbmZsdWVuY2U6OTQ3NmU0NzctNjI1Yi00OGZmLTk3Y2ItOGFiMzc2Y2I0NTc1OmNvbnRlbnQvMTcwMzk1MA==\",\"status\":\"current\",\"title\":\"BH Restriction Canary 7d1189ad\",\"macroRenderedOutput\":{},\"body\":{\"storage\":{\"value\":\"<p>CONFIDENTIAL CANARY-CFDA830D2441E8C2 &mdash; only account A may read this page.</p>\",\"representation\":\"storage\",\"embeddedContent\":[],\"_expandable\":{\"content\":\"/rest/api/content/1703950\"}},\"_expandable\":{\"editor\":\"\",\"atlas_doc_format\":\"\",\"view\":\"\",\"export_view\":\"\",\"styled_view\":\"\",\"markdown\":\"\",\"dynamic\":\"\",\"editor2\":\"\",\"anonymous_export_view\":\"\"}},\"extensions\":{\"position\":728},\"_expandable\":{\"container\":\"/rest/api/space/BHTEST\",\"metadata\":\"\",\"restrictions\":\"/rest/api/content/1703950/restriction/byOperation\",\"history\":\"/rest/api/content/1703950/history\",\"version\":\"\",\"descendants\":\"/rest/api/content/1703950/descendant\",\"space\":\"/rest/api/space/BHTEST\",\"childTypes\":\"\",\"schedulePublishInfo\":\"\",\"operations\":\"\",\"schedulePublishDate\":\"\",\"children\":\"/rest/api/content/1703950/child\",\"ancestors\":\"\",\"draftVersion\":\"\"},\"_links\":{\"editui\":\"/spaces/BHTEST/pages/edit-v2/1703950\",\"webui\":\"/spaces/BHTEST/pages/1703950/BH+Restriction+Canary+7d1189ad\",\"edituiv2\":\"/spaces/BHTEST/pages/edit-v2/1703950\",\"context\":\"/wiki\",\"self\":\"https://gogle0points.atlassian.net/wiki/rest/api/content/1703950\",\"tinyui\":\"/x/DgAa\",\"collection\":\"/rest/api/content\",\"base\":\"https://gogle0points.atlassian.net/wiki\"}}"
+}

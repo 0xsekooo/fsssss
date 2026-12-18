@@ -1,0 +1,11 @@
+{
+ "ts": "20261217T213428Z",
+ "who": "a",
+ "site": "gogle0points",
+ "method": "GET",
+ "path": "/wiki/rest/api/search?cql=type%20%3D%20space%20AND%20space.title%20~%20%22BHBPRIV%22&limit=50",
+ "request_body": "<raw>",
+ "status": 200,
+ "content_type": "application/json",
+ "response_text": "{\"results\":[],\"start\":0,\"limit\":50,\"size\":0,\"totalSize\":0,\"cqlQuery\":\"type = space AND space.title ~ \\\"BHBPRIV\\\"\",\"searchDuration\":180,\"archivedResultCount\":0,\"_links\":{\"base\":\"https://gogle0points.atlassian.net/wiki\",\"context\":\"/wiki\",\"self\":\"https://gogle0points.atlassian.net/wiki/rest/api/search?cql=type%20%3D%20space%20AND%20space.title%20~%20%22BHBPRIV%22\"}}"
+}

@@ -1,0 +1,24 @@
+{
+ "ts": "20261218T004738Z",
+ "who": "a",
+ "site": "numfusa",
+ "method": "PUT",
+ "path": "/wiki/rest/api/content/9633794",
+ "request_body": {
+  "id": "9633794",
+  "type": "page",
+  "title": "BH SD ReadOnly 550754",
+  "version": {
+   "number": 2
+  },
+  "body": {
+   "storage": {
+    "value": "<p>A_EDIT_ATTEMPT</p>",
+    "representation": "storage"
+   }
+  }
+ },
+ "status": 403,
+ "content_type": "application/json",
+ "response_text": "{\"statusCode\":403,\"data\":{\"authorized\":false,\"valid\":true,\"errors\":[],\"successful\":false},\"message\":\"com.atlassian.confluence.api.service.exceptions.api.PermissionException: Could not update Content of type : page with id 9633794\"}"
+}

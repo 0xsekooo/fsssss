@@ -1,0 +1,11 @@
+{
+ "ts": "20261217T205333Z",
+ "who": "b",
+ "site": "numfusa",
+ "method": "GET",
+ "path": "/wiki/rest/api/search?limit=10&cql=macro%20%3D%20%22njyzjq-cf-mc-markdown%22",
+ "request_body": "<raw>",
+ "status": 200,
+ "content_type": "application/json",
+ "response_text": "{\"results\":[{\"content\":{\"id\":\"2752523\",\"type\":\"page\",\"status\":\"current\",\"title\":\"\\uD83D\\uDCC4 Capable Markdown\",\"childTypes\":{},\"macroRenderedOutput\":{},\"restrictions\":{},\"_expandable\":{\"container\":\"\",\"metadata\":\"\",\"extensions\":\"\",\"operations\":\"\",\"children\":\"\",\"history\":\"/rest/api/content/2752523/history\",\"ancestors\":\"\",\"body\":\"\",\"version\":\"\",\"descendants\":\"\",\"space\":\"/rest/api/space/CAPABLEASSETSTORE\"},\"_links\":{\"webui\":\"/spaces/CAPABLEASSETSTORE/pages/2752523/Capable+Markdown\",\"self\":\"https://numfusa.atlassian.net/wiki/rest/api/content/2752523\",\"tinyui\":\"/x/CwAq\"}},\"title\":\"\\uD83D\\uDCC4 Capable Markdown\",\"excerpt\":\"Capable Markdown renders Markdown beautifully inside Confluence - whether it lives in the page itself, at a URL, or in a Git repository. Perfect for READMEs, changelogs and docs that are authored outside the wiki but need to be read inside it.\\nCapable Markdown renders Markdown beautifully inside Confluence - whether it lives in the page itself, at a URL, or\",\"url\":\"/spaces/CAPABLEASSETSTORE/pages/2752523/Capable+Markdown\",\"resultGlobalContainer\":{\"title\":\"Capable Asset Store\",\"displayUrl\":\"/spaces/CAPABLEASSETSTORE\"},\"breadcrumbs\":[],\"entityType\":\"content\",\"iconCssClass\":\"aui-icon content-type-page\",\"lastModified\":\"2026-12-15T21:00:47.000Z\",\"friendlyLastModified\":\"Dec 15, 2026\",\"score\":0.0}],\"start\":0,\"limit\":10,\"size\":1,\"totalSize\":1,\"cqlQuery\":\"macro = \\\"njyzjq-cf-mc-markdown\\\"\",\"searchDuration\":231,\"archivedResultCount\":0,\"_links\":{\"base\":\"https://numfusa.atlassian.net/wiki\",\"context\":\"/wiki\",\"self\":\"https://numfusa.atlassian.net/wiki/rest/api/search?cql=macro%20%3D%20%22njyzjq-cf-mc-markdown%22\"}}"
+}

@@ -1,0 +1,10 @@
+{
+ "ts": "20261215T215014Z",
+ "who": "a",
+ "method": "GET",
+ "path": "/v1/rss?url=aHR0cDovLzE2OS4yNTQuMTcwLjIuc3NsaXAuaW8vdjIvY3JlZGVudGlhbHM=",
+ "status": 500,
+ "request_body": "<raw>",
+ "response_content_type": null,
+ "response_text": "{\"error\":\"Failed to fetch or parse feed data\"}"
+}

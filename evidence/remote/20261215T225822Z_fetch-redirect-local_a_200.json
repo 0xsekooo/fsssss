@@ -1,0 +1,10 @@
+{
+ "ts": "20261215T225822Z",
+ "who": "a",
+ "method": "GET",
+ "path": "/v1/url/i/<redacted>",
+ "status": 200,
+ "request_body": "<raw>",
+ "response_content_type": null,
+ "response_text": "<svg id=\"Layer_1\" data-name=\"Layer 1\" width=\"64\" height=\"64\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 192 192\"><defs><style>.cls-1,.cls-2{fill:none;stroke-linecap:round;stroke-linejoin:round;stroke-width:7.00px;}.cls-1{stroke:#080808;}.cls-2{stroke:#ff5640;}</style></defs><path class=\"cls-1\" d=\"M36.56,53.62l-9.63,9.63A10,10,0,0,0,24,70.32v51.36a10,10,0,0,0,2.93,7.07l36.32,36.32A10,10,0,0,0,70.32,168h51.36a10,10,0,0,0,7.07-2.93l36.32-36.32a10,10,0,0,0,2.93-7.07V70.32a10,10,0,0,0-2.93-7.07L128.75,26.93A10,10,0,0,0,121.68,24H70.32a10,10,0,0,0-7.07,2.93L53.06,37.12\"></path><line class=\"cls-2\" x1=\"96\" y1=\"110.61\" x2=\"96\" y2=\"60.17\"></line><line class=\"cls-2\" x1=\"96\" y1=\"131.83\" x2=\"96\" y2=\"126.61\"></line></svg>"
+}

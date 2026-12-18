@@ -1,0 +1,10 @@
+{
+ "ts": "20261215T222844Z",
+ "who": "a",
+ "method": "GET",
+ "path": "/v1/rss?url=aHR0cHM6Ly90bXBmaWxlcy5vcmcvZGwvMTc5NzM3NDAxNy40OWJmMDEwODdhOWFiYjVmL3dMQVdyMlBoVDg1ZC9iaGZlZWQueG1s",
+ "status": 200,
+ "request_body": "<raw>",
+ "response_content_type": null,
+ "response_text": "{\"title\":\"BHFEEDTEST\",\"link\":\"https://example.org/\",\"description\":\"BH feed parser control\",\"language\":\"\",\"generator\":\"\",\"published\":\"\",\"entries\":[{\"id\":\"s7j9yl-NaN\",\"title\":\"ItemOne\",\"link\":\"https://example.org/1\",\"published\":\"\",\"description\":\"desc\",\"image\":{}}]}"
+}

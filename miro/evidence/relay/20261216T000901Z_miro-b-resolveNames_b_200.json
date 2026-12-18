@@ -1,0 +1,83 @@
+{
+ "ts": "20261216T000901Z",
+ "who": "b",
+ "tag": "miro-b-resolveNames",
+ "http_status": 200,
+ "request": {
+  "operationName": "useInvokeExtensionRelayMutation",
+  "variables": {
+   "input": {
+    "contextIds": [
+     "ari:cloud:confluence:e55b5a6d-274f-4b15-a4c1-35d3e335d6a4:workspace/33a43f51-7a15-4f7c-8e10-9e0c903d75f9"
+    ],
+    "extensionId": "ari:cloud:ecosystem::extension/dcbcbc4b-3c11-4fc8-bf86-9a9792019c41/76d79d63-c4df-41cc-98d2-bdbc44081444/static/conf-miro-gallery",
+    "payload": {
+     "call": {
+      "functionKey": "rpc",
+      "payload": {
+       "type": "query",
+       "path": "miro.confluence.boards.resolveNames",
+       "input": {
+        "boardIds": [
+         "uXjVN000000="
+        ]
+       },
+       "isBatchCall": false
+      }
+     },
+     "context": {
+      "appVersion": "4.0.0",
+      "environmentId": "76d79d63-c4df-41cc-98d2-bdbc44081444",
+      "environmentType": "PRODUCTION",
+      "siteUrl": "https://numfusa.atlassian.net",
+      "extension": {
+       "space": {
+        "id": "819204",
+        "key": "SD"
+       },
+       "type": "confluence:spacePage"
+      },
+      "localId": "ari-cloud-ecosystem--extension-dcbcbc4b-3c11-4fc8-bf86-9a9792019c41-76d79d63-c4df-41cc-98d2-bdbc44081444-static-conf-miro-gallery",
+      "moduleKey": "conf-miro-gallery",
+      "spaceKey": "SD",
+      "space": {
+       "id": "819204",
+       "key": "SD"
+      },
+      "type": "confluence:spacePage",
+      "macro": null
+     },
+     "contextToken": "eyJhbGciOiJS...<redacted>"
+    },
+    "entryPoint": "resolver"
+   }
+  }
+ },
+ "response_redacted": {
+  "data": {
+   "invokeExtension": {
+    "success": true,
+    "response": {
+     "body": {
+      "result": {
+       "data": {
+        "names": {},
+        "thumbnails": {}
+       }
+      }
+     }
+    },
+    "contextToken": {
+     "jwt": "eyJhbGciOiJS...<redacted>",
+     "expiresAt": "1797380635000"
+    },
+    "rateLimitProperties": {
+     "rateLimitRemaining": 99,
+     "rateLimitReset": 1797379741,
+     "rateLimitValue": 300
+    },
+    "errors": null
+   }
+  }
+ }
+}

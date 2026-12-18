@@ -1,0 +1,11 @@
+{
+ "ts": "20261217T203901Z",
+ "who": "a",
+ "site": "gogle0points",
+ "method": "GET",
+ "path": "/wiki/rest/api/content/1278150/restriction/byOperation",
+ "request_body": "<raw>",
+ "status": 200,
+ "content_type": "application/json",
+ "response_text": "{\"read\":{\"operation\":\"read\",\"restrictions\":{\"user\":{\"results\":[],\"start\":0,\"limit\":200,\"size\":0},\"group\":{\"results\":[],\"start\":0,\"limit\":200,\"size\":0}},\"_expandable\":{\"content\":\"/rest/api/content/1278150\"},\"_links\":{\"self\":\"https://gogle0points.atlassian.net/wiki/rest/api/content/1278150/restriction/byOperation/read\"}},\"update\":{\"operation\":\"update\",\"restrictions\":{\"user\":{\"results\":[],\"start\":0,\"limit\":200,\"size\":0},\"group\":{\"results\":[],\"start\":0,\"limit\":200,\"size\":0}},\"_expandable\":{\"content\":\"/rest/api/content/1278150\"},\"_links\":{\"self\":\"https://gogle0points.atlassian.net/wiki/rest/api/content/1278150/restriction/byOperation/update\"}},\"_links\":{\"self\":\"https://gogle0points.atlassian.net/wiki/rest/api/content/1278150/restriction/byOperation\",\"base\":\"https://gogle0points.atlassian.net/wiki\",\"context\":\"/wiki\"}}"
+}

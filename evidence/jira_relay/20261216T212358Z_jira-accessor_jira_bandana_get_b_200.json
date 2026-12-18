@@ -1,0 +1,59 @@
+{
+ "ts": "20261216T212358Z",
+ "who": "b",
+ "tag": "jira-accessor_jira_bandana_get",
+ "http_status": 200,
+ "template_path": "ai.available,accessor.shared.jwt.regular",
+ "request": {
+  "call": {
+   "functionKey": "rpc",
+   "payload": {
+    "type": "query",
+    "path": "accessor.jira.bandana.get",
+    "input": {
+     "containerId": "10033",
+     "entityType": "issue"
+    },
+    "isBatchCall": false
+   }
+  },
+  "context": {
+   "cloudId": "e55b5a6d-274f-4b15-a4c1-35d3e335d6a4",
+   "localId": "ari:cloud:ecosystem::extension/e19c262b-81ab-46df-a5f3-4ee6f7108834/0d6b7d80-669f-443a-a10d-abe3b7535e9e/static/jira-issue-diagram-23fdac21-1797381627020",
+   "environmentId": "0d6b7d80-669f-443a-a10d-abe3b7535e9e",
+   "environmentType": "PRODUCTION",
+   "moduleKey": "jira-issue-diagram",
+   "siteUrl": "https://numfusa.atlassian.net",
+   "appVersion": "5.7.0",
+   "extension": {
+    "issue": {
+     "key": "CRM-7",
+     "id": "10033",
+     "type": "Task",
+     "typeId": "10008"
+    },
+    "project": {
+     "id": "10001",
+     "key": "CRM",
+     "type": "software"
+    },
+    "type": "jira:issuePanel",
+    "jira": {
+     "isNewNavigation": true
+    }
+   }
+  },
+  "extensionId": "ari:cloud:ecosystem::extension/e19c262b-81ab-46df-a5f3-4ee6f7108834/0d6b7d80-669f-443a-a10d-abe3b7535e9e/static/jira-issue-diagram"
+ },
+ "response_redacted": {
+  "error": {
+   "message": "User does not have read permission for container: 10033",
+   "code": -32603,
+   "data": {
+    "code": "INTERNAL_SERVER_ERROR",
+    "httpStatus": 500,
+    "path": "accessor.jira.bandana.get"
+   }
+  }
+ }
+}

@@ -1,0 +1,15 @@
+{
+ "ts": "20261215T230746Z",
+ "who": "a",
+ "method": "POST",
+ "path": "/v1/url/sign",
+ "status": 200,
+ "request_body": {
+  "purpose": "img",
+  "urls": [
+   "aHR0cHM6Ly8xMC4yNTUuMjU1LjEuc3NsaXAuaW8v"
+  ]
+ },
+ "response_content_type": null,
+ "response_text": "{\"signed\":{\"https://10.255.255.1.sslip.io/\":\"https://client.api.app.eu.gocapable.com/v1/url/i/eyJ2IjoxLCJ1IjoiaHR0cHM6Ly8xMC4yNTUuMjU1LjEuc3NsaXAuaW8vIiwiYyI6ImU1NWI1YTZkLTI3NGYtNGIxNS1hNGMxLTM1ZDNlMzM1ZDZhNCIsImEiOiJjb25mbHVlbmNlLXN1aXRlIiwidCI6ImltZyIsIm0iOjI2MjE0NDAsImUiOjE3OTczODI4MDB9/LV487vdCh4cX07mhEUq0h1hC6Z4CyJmUzxjxyi31DOY\"}}"
+}

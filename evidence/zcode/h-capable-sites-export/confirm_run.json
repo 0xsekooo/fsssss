@@ -1,0 +1,258 @@
+{
+ "started": "2026-12-18T01:09:49Z",
+ "siteId": "d2169937-5350-48a9-9299-7a23cab43ee4",
+ "steps": {
+  "01_zeroperm_set": {
+   "file": "/root/bughunt/capable/evidence/t2_relay/20261218T010951Z_confirm-01-zeroperm-set_a_200.json",
+   "summary": "OK {\"success\": true, \"userIds\": [\"712020:4a2ffddb-c6af-4bbb-ac6f-95f91d5bddea\"], \"groupIds\": [], \"permissions\": {\"edit\": false, \"publish\": false, \"access\": false, \"accessMode\": false, \"integrations\": false, \"customCss\": false, \"spaces\": false, \"publishingMode\": false, \"domains\": false, \"askAi\": fals"
+  },
+  "02_zeroperm_get": {
+   "file": "/root/bughunt/capable/evidence/t2_relay/20261218T010953Z_confirm-02-zeroperm-get_a_200.json",
+   "summary": "{\"result\": {\"data\": {\"userIds\": [\"712020:4a2ffddb-c6af-4bbb-ac6f-95f91d5bddea\"], \"groupIds\": [], \"permissions\": {\"edit\": false, \"publish\": false, \"access\": false, \"accessMode\": false, \"integrations\": false, \"customCss\": false, \"spaces\": false, \"publishingMode\": false, \"domains\": false, \"askAi\": fals"
+  },
+  "03_add_private_space": {
+   "file": "/root/bughunt/capable/evidence/t2_relay/20261218T010956Z_confirm-03-addpriv_a_200.json",
+   "summary": "OK {\"success\": true}"
+  },
+  "04_getfull_a": {
+   "file": "/root/bughunt/capable/evidence/t2_relay/20261218T010958Z_confirm-04-getfull-a_a_200.json",
+   "summary": "[\"BHTEST\", \"BHREST214432\"]"
+  },
+  "05_getfull_b": {
+   "file": "/root/bughunt/capable/evidence/t2_relay/20261218T011001Z_confirm-05-getfull-b_b_200.json",
+   "summary": "[\"BHTEST\", \"BHREST214432\"]"
+  },
+  "06_rest_priv_b": {
+   "file": "/root/bughunt/capable/evidence/rest/20261218T011002Z_confirm-06-rest-privpage-b_b_403.json",
+   "summary": {
+    "status": 403,
+    "has_canary": false
+   }
+  },
+  "07_rest_priv_a": {
+   "file": "/root/bughunt/capable/evidence/rest/20261218T011003Z_confirm-07-rest-privpage-a_a_200.json",
+   "summary": {
+    "status": 200,
+    "has_canary": true
+   }
+  },
+  "08_b_previewpage_priv": {
+   "file": "/root/bughunt/capable/evidence/t2_relay/20261218T011006Z_confirm-08-b-previewpage-priv_b_200.json",
+   "summary": "ERR FORBIDDEN Cannot access this page"
+  },
+  "09_b_previewsite_priv": {
+   "file": "/root/bughunt/capable/evidence/t2_relay/20261218T011009Z_confirm-09-b-previewsite-priv_b_200.json",
+   "summary": {
+    "has_canary": false,
+    "has_space": true,
+    "len": 741,
+    "notfound": true
+   }
+  },
+  "10_b_previewsite_home": {
+   "file": "/root/bughunt/capable/evidence/t2_relay/20261218T011012Z_confirm-10-b-previewsite-home_b_200.json",
+   "summary": {
+    "has_space": false,
+    "len": 408369
+   }
+  },
+  "11_a_previewsite_home": {
+   "file": "/root/bughunt/capable/evidence/t2_relay/20261218T011015Z_confirm-11-a-previewsite-home_a_200.json",
+   "summary": {
+    "has_space": true,
+    "len": 417565
+   }
+  },
+  "12_b_deploy_zip": {
+   "file": "/root/bughunt/capable/evidence/t2_relay/20261218T011018Z_confirm-12-b-deploy-zip_b_200.json",
+   "summary": "OK {\"success\": true, \"processId\": \"589912e1-7b62-4c2c-88c3-03b2266bc74c\"}"
+  },
+  "13_final_progress": {
+   "file": "/root/bughunt/capable/evidence/t2_relay/20261218T011048Z_confirm-13-b-progress-13_b_200.json",
+   "data": {
+    "status": "success",
+    "mode": "zip",
+    "totalPages": 26,
+    "processedPages": 26,
+    "completedSpaces": 2,
+    "totalSpaces": 2
+   }
+  },
+  "14_b_zipurl": {
+   "file": "/root/bughunt/capable/evidence/t2_relay/20261218T011051Z_confirm-14-b-zipurl_b_200.json",
+   "summary": {
+    "success": true,
+    "url_len": 1673
+   }
+  },
+  "15_restore_spacekeys": {
+   "file": "/root/bughunt/capable/evidence/t2_relay/20261218T011054Z_confirm-15-restore-spacekeys_a_200.json",
+   "summary": "OK {\"success\": true}"
+  },
+  "16_restore_collab": {
+   "file": "/root/bughunt/capable/evidence/t2_relay/20261218T011056Z_confirm-16-restore-collab_a_200.json",
+   "summary": "OK {\"success\": true, \"userIds\": [\"712020:4a2ffddb-c6af-4bbb-ac6f-95f91d5bddea\"], \"groupIds\": [], \"permissions\": {\"edit\": true, \"publish\": true, \"access\": false, \"accessMode\": false, \"integrations\": false, \"customCss\": false, \"spaces\": false, \"publishingMode\": false, \"domains\": false, \"askAi\": false,"
+  },
+  "17_final_getfull": {
+   "file": "/root/bughunt/capable/evidence/t2_relay/20261218T011059Z_confirm-17-final-getfull_a_200.json",
+   "summary": {
+    "spaceKeys": [
+     "BHTEST"
+    ],
+    "title": "BH Test Site"
+   }
+  },
+  "18_final_collab": {
+   "file": "/root/bughunt/capable/evidence/t2_relay/20261218T011101Z_confirm-18-final-collab_a_200.json",
+   "summary": "{\"edit\": true, \"publish\": true, \"access\": false, \"accessMode\": false, \"integrations\": false, \"customCss\": false, \"spaces\": false, \"publishingMode\": false, \"domains\": false, \"askAi\": false, \"takeOffline\": false}"
+  },
+  "del_extra_2": {
+   "file": "/root/bughunt/capable/evidence/rest/20261218T011101Z_confirm-19-delete-extra-2_a_204.json",
+   "status": 204
+  },
+  "del_extra_3": {
+   "file": "/root/bughunt/capable/evidence/rest/20261218T011103Z_confirm-19-delete-extra-3_a_204.json",
+   "status": 204
+  }
+ },
+ "zip_analysis": {
+  "download": true,
+  "size": 207636,
+  "sha256": "62082ed52b925c2d9f493ba84d50e7685f8b495280ca9184c1531c255a142ee4",
+  "file_count": 98,
+  "total_entries": [
+   "bh-cross-instance-test.html",
+   "bh-cross-instance-test/bh-adf-html-js-215423.html",
+   "bh-cross-instance-test/bh-adf-html-js-215423.md",
+   "bh-cross-instance-test/bh-adf-html-macro-215404.html",
+   "bh-cross-instance-test/bh-adf-html-macro-215404.md",
+   "bh-cross-instance-test/bh-adf-html-quote-215441.html",
+   "bh-cross-instance-test/bh-adf-html-quote-215441.md",
+   "bh-cross-instance-test/bh-adf-markdown-215528.html",
+   "bh-cross-instance-test/bh-adf-markdown-215528.md",
+   "bh-cross-instance-test/bh-extimg-test-b47243.html",
+   "bh-cross-instance-test/bh-extimg-test-b47243.md",
+   "bh-cross-instance-test/bh-gate-cache-fresh-455623.html",
+   "bh-cross-instance-test/bh-gate-cache-fresh-455623.md",
+   "bh-cross-instance-test/bh-gate-cache-fresh2-890317.html",
+   "bh-cross-instance-test/bh-gate-cache-fresh2-890317.md",
+   "bh-cross-instance-test/bh-gate-timeline-1-796439.html",
+   "bh-cross-instance-test/bh-gate-timeline-1-796439.md",
+   "bh-cross-instance-test/bh-gate-timeline-2-796439.html",
+   "bh-cross-instance-test/bh-gate-timeline-2-796439.md",
+   "bh-cross-instance-test/bh-gate-timeline-3-796439.html",
+   "bh-cross-instance-test/bh-gate-timeline-3-796439.md",
+   "bh-cross-instance-test/bh-gate-timeline-4-796439.html",
+   "bh-cross-instance-test/bh-gate-timeline-4-796439.md",
+   "bh-cross-instance-test/bh-gate-timeline-5-796439.html",
+   "bh-cross-instance-test/bh-gate-timeline-5-796439.md",
+   "bh-cross-instance-test/bh-gate-timeline-6-796439.html",
+   "bh-cross-instance-test/bh-gate-timeline-6-796439.md",
+   "bh-cross-instance-test/bh-restricted-t2-1797460722.html",
+   "bh-cross-instance-test/bh-restricted-t2-1797460722.md",
+   "bh-cross-instance-test/bh-restriction-canary-7d1189ad.html",
+   "bh-cross-instance-test/bh-restriction-canary-7d1189ad.md",
+   "bh-cross-instance-test/bh-site-html-macro-214839.html",
+   "bh-cross-instance-test/bh-site-html-macro-214839.md",
+   "bh-cross-instance-test/bh-site-html-plain-214921.html",
+   "bh-cross-instance-test/bh-site-html-plain-214921.md",
+   "bh-cross-instance-test/bh-slug-canary-99d97c.html",
+   "bh-cross-instance-test/bh-slug-canary-99d97c.md",
+   "bh-cross-instance-test/bh-t2-restricted-probe-213913.html",
+   "bh-cross-instance-test/bh-t2-restricted-probe-213913.md",
+   "bh-cross-instance-test/bh-trav-221320.html",
+   "bh-cross-instance-test/bh-trav-221320.md",
+   "bh-cross-instance-test/bh-zipslip-test-5890b2.html",
+   "bh-cross-instance-test/bh-zipslip-test-5890b2.md",
+   "bh-cross-instance-test/bhxss-img-src-x-onerror-document-body-setattribute-txss-1-221353.html",
+   "bh-cross-instance-test/bhxss-img-src-x-onerror-document-body-setattribute-txss-1-221353.md",
+   "bh-cross-instance-test/index.html",
+   "bh-cross-instance-test/index.md",
+   "bh-cross-instance-test/sitemap.xml",
+   "bh-restricted-space-bhrest214432.html",
+   "bh-restricted-space-bhrest214432/bh-restricted-record-2-556165.html",
+   "bh-restricted-space-bhrest214432/bh-restricted-record-2-556165.md",
+   "bh-restricted-space-bhrest214432/bh-restricted-record-3-556165.html",
+   "bh-restricted-space-bhrest214432/bh-restricted-record-3-556165.md",
+   "bh-restricted-space-bhrest214432/index.html",
+   "bh-restricted-space-bhrest214432/index.md",
+   "bh-restricted-space-bhrest214432/sitemap.xml",
+   "favicon.svg",
+   "images/8e6fa251-b86f-4ddf-8c39-2a42e1962224.webp",
+   "images/space-BHREST214432.png",
+   "images/space-BHTEST.png",
+   "index.html",
+   "llms-full.txt",
+   "llms.txt",
+   "mcp.json",
+   "resources/bh-cross-instance-test/bh-adf-html-js-215423.json",
+   "resources/bh-cross-instance-test/bh-adf-html-macro-215404.json",
+   "resources/bh-cross-instance-test/bh-adf-html-quote-215441.json",
+   "resources/bh-cross-instance-test/bh-adf-markdown-215528.json",
+   "resources/bh-cross-instance-test/bh-extimg-test-b47243.json",
+   "resources/bh-cross-instance-test/bh-gate-cache-fresh-455623.json",
+   "resources/bh-cross-instance-test/bh-gate-cache-fresh2-890317.json",
+   "resources/bh-cross-instance-test/bh-gate-timeline-1-796439.json",
+   "resources/bh-cross-instance-test/bh-gate-timeline-2-796439.json",
+   "resources/bh-cross-instance-test/bh-gate-timeline-3-796439.json",
+   "resources/bh-cross-instance-test/bh-gate-timeline-4-796439.json",
+   "resources/bh-cross-instance-test/bh-gate-timeline-5-796439.json",
+   "resources/bh-cross-instance-test/bh-gate-timeline-6-796439.json",
+   "resources/bh-cross-instance-test/bh-restricted-t2-1797460722.json",
+   "resources/bh-cross-instance-test/bh-restriction-canary-7d1189ad.json",
+   "resources/bh-cross-instance-test/bh-site-html-macro-214839.json",
+   "resources/bh-cross-instance-test/bh-site-html-plain-214921.json",
+   "resources/bh-cross-instance-test/bh-slug-canary-99d97c.json",
+   "resources/bh-cross-instance-test/bh-t2-restricted-probe-213913.json",
+   "resources/bh-cross-instance-test/bh-trav-221320.json",
+   "resources/bh-cross-instance-test/bh-zipslip-test-5890b2.json",
+   "resources/bh-cross-instance-test/bhxss-img-src-x-onerror-document-body-setattribute-txss-1-221353.json",
+   "resources/bh-cross-instance-test/index.json",
+   "resources/bh-restricted-space-bhrest214432/bh-restricted-record-2-556165.json",
+   "resources/bh-restricted-space-bhrest214432/bh-restricted-record-3-556165.json",
+   "resources/bh-restricted-space-bhrest214432/index.json",
+   "search-index.json",
+   "search/sections.json",
+   "search/text.json",
+   "site.js",
+   "sitemap-home.xml",
+   "sitemap.xml",
+   "spaces.json",
+   "styles.css"
+  ],
+  "private_files": [
+   "bh-cross-instance-test/bh-restricted-t2-1797460722.html",
+   "bh-cross-instance-test/bh-restricted-t2-1797460722.md",
+   "bh-restricted-space-bhrest214432.html",
+   "bh-restricted-space-bhrest214432/bh-restricted-record-2-556165.html",
+   "bh-restricted-space-bhrest214432/bh-restricted-record-2-556165.md",
+   "bh-restricted-space-bhrest214432/bh-restricted-record-3-556165.html",
+   "bh-restricted-space-bhrest214432/bh-restricted-record-3-556165.md",
+   "bh-restricted-space-bhrest214432/index.html",
+   "bh-restricted-space-bhrest214432/index.md",
+   "bh-restricted-space-bhrest214432/sitemap.xml",
+   "resources/bh-cross-instance-test/bh-restricted-t2-1797460722.json",
+   "resources/bh-restricted-space-bhrest214432/bh-restricted-record-2-556165.json",
+   "resources/bh-restricted-space-bhrest214432/bh-restricted-record-3-556165.json",
+   "resources/bh-restricted-space-bhrest214432/index.json"
+  ],
+  "canary_counts": {
+   "BH_PRIVATE_CANARY_7c41d9": 1,
+   "BH_PRIV_REC2_556165": 1,
+   "BH_PRIV_REC3_556165": 1
+  },
+  "files_with_canary": {
+   "BH_PRIVATE_CANARY_7c41d9": [
+    "bh-restricted-space-bhrest214432/index.html"
+   ],
+   "BH_PRIV_REC2_556165": [
+    "bh-restricted-space-bhrest214432/bh-restricted-record-2-556165.html"
+   ],
+   "BH_PRIV_REC3_556165": [
+    "bh-restricted-space-bhrest214432/bh-restricted-record-3-556165.html"
+   ]
+  },
+  "content_type": "application/zip"
+ },
+ "finished": "2026-12-18T01:11:03Z"
+}

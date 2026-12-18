@@ -1,0 +1,8 @@
+{
+ "ts": "20261217T235649Z",
+ "who": "a",
+ "method": "GET",
+ "path": "/rest/api/content?spaceKey=BHBPRIV222216&limit=200&expand=version",
+ "status": 404,
+ "response_text": "{\"type\":\"about:blank\",\"title\":\"Not Found\",\"status\":404,\"detail\":\"No endpoint GET /rest/api/content.\",\"instance\":\"/rest/api/content\"}"
+}

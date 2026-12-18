@@ -1,0 +1,11 @@
+{
+ "ts": "20261217T203711Z",
+ "who": "a",
+ "site": "gogle0points",
+ "method": "GET",
+ "path": "/wiki/rest/api/user/current",
+ "request_body": "<raw>",
+ "status": 200,
+ "content_type": "application/json",
+ "response_text": "{\"type\":\"known\",\"accountId\":\"712020:465bf50e-43bb-4c6d-a62d-daf05100c5c6\",\"accountType\":\"atlassian\",\"email\":\"gogle0points@gmail.com\",\"publicName\":\"Google Points\",\"profilePicture\":{\"path\":\"/wiki/aa-avatar/712020:465bf50e-43bb-4c6d-a62d-daf05100c5c6\",\"width\":48,\"height\":48,\"isDefault\":false},\"displayName\":\"Google Points\",\"isExternalCollaborator\":false,\"isGuest\":false,\"locale\":\"en_US\",\"accountStatus\":\"active\",\"_expandable\":{\"operations\":\"\",\"personalSpace\":\"\"},\"_links\":{\"self\":\"https://gogle0points.atlassian.net/wiki/rest/api/user?accountId=712020:465bf50e-43bb-4c6d-a62d-daf05100c5c6\",\"base\":\"https://gogle0points.atlassian.net/wiki\",\"context\":\"/wiki\"}}"
+}

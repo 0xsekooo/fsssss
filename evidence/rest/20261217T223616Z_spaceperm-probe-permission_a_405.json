@@ -1,0 +1,11 @@
+{
+ "ts": "20261217T223616Z",
+ "who": "a",
+ "site": "gogle0points",
+ "method": "GET",
+ "path": "/wiki/rest/api/space/BHREST214432/permission",
+ "request_body": "<raw>",
+ "status": 405,
+ "content_type": "application/json",
+ "response_text": "{\"errors\":[{\"status\":405,\"code\":\"METHOD_NOT_ALLOWED\",\"title\":\"org.springframework.web.HttpRequestMethodNotSupportedException: Request method 'GET' not supported\"}]}"
+}

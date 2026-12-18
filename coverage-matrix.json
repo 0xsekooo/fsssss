@@ -1,0 +1,1822 @@
+{
+  "program": "capable",
+  "created_at": "2026-12-15T20:40:29.165831+00:00",
+  "updated_at": "2026-12-15T20:40:29.166152+00:00",
+  "states": [
+    "UNKNOWN",
+    "DISCOVERED",
+    "HYPOTHESIZED",
+    "TESTING",
+    "CONFIRMED",
+    "FALSIFIED",
+    "PARTIAL",
+    "UNTESTED",
+    "BLOCKED",
+    "TEST_INVALID",
+    "INCONCLUSIVE"
+  ],
+  "note": "DERIVED VIEW — ledger.jsonl is the append-only source of truth. UNTESTED ≠ FALSIFIED; hunt completion is gated by 'verdict'. Evidence lives in evidence/, only pointers here.",
+  "rows": [
+    {
+      "attack_class": "account-takeover",
+      "surface": "program-wide",
+      "auth_state": "any",
+      "operation": "any",
+      "status": "UNKNOWN",
+      "hypotheses": [],
+      "assigned_agents": [],
+      "tests_executed": 0,
+      "evidence": [],
+      "negative_evidence": [],
+      "confidence": null,
+      "next_action": "assess applicability (§39.3)",
+      "primary_skills": [
+        "hunt-ato",
+        "hunt-auth-bypass",
+        "hunt-forgot-password",
+        "hunt-mfa-bypass",
+        "hunt-oauth",
+        "hunt-session"
+      ],
+      "updated_at": "2026-12-15T20:40:29.165831+00:00"
+    },
+    {
+      "attack_class": "active-directory-authz",
+      "surface": "program-wide",
+      "auth_state": "any",
+      "operation": "any",
+      "status": "UNKNOWN",
+      "hypotheses": [],
+      "assigned_agents": [],
+      "tests_executed": 0,
+      "evidence": [],
+      "negative_evidence": [],
+      "confidence": null,
+      "next_action": "assess applicability (§39.3)",
+      "primary_skills": [
+        "ad-attacker"
+      ],
+      "updated_at": "2026-12-15T20:40:29.165831+00:00"
+    },
+    {
+      "attack_class": "admin-access",
+      "surface": "program-wide",
+      "auth_state": "any",
+      "operation": "any",
+      "status": "UNKNOWN",
+      "hypotheses": [],
+      "assigned_agents": [],
+      "tests_executed": 0,
+      "evidence": [],
+      "negative_evidence": [],
+      "confidence": null,
+      "next_action": "assess applicability (§39.3)",
+      "primary_skills": [
+        "hunt-auth-bypass"
+      ],
+      "updated_at": "2026-12-15T20:40:29.165831+00:00"
+    },
+    {
+      "attack_class": "android-client-security",
+      "surface": "program-wide",
+      "auth_state": "any",
+      "operation": "any",
+      "status": "UNKNOWN",
+      "hypotheses": [],
+      "assigned_agents": [],
+      "tests_executed": 0,
+      "evidence": [],
+      "negative_evidence": [],
+      "confidence": null,
+      "next_action": "assess applicability (§39.3)",
+      "primary_skills": [
+        "apk-redteam-pipeline",
+        "mobile-pentest"
+      ],
+      "updated_at": "2026-12-15T20:40:29.165831+00:00"
+    },
+    {
+      "attack_class": "api-misconfig",
+      "surface": "program-wide",
+      "auth_state": "any",
+      "operation": "any",
+      "status": "UNKNOWN",
+      "hypotheses": [],
+      "assigned_agents": [],
+      "tests_executed": 0,
+      "evidence": [],
+      "negative_evidence": [],
+      "confidence": null,
+      "next_action": "assess applicability (§39.3)",
+      "primary_skills": [
+        "hunt-api-misconfig"
+      ],
+      "updated_at": "2026-12-15T20:40:29.165831+00:00"
+    },
+    {
+      "attack_class": "aspnet-misconfiguration",
+      "surface": "program-wide",
+      "auth_state": "any",
+      "operation": "any",
+      "status": "UNKNOWN",
+      "hypotheses": [],
+      "assigned_agents": [],
+      "tests_executed": 0,
+      "evidence": [],
+      "negative_evidence": [],
+      "confidence": null,
+      "next_action": "assess applicability (§39.3)",
+      "primary_skills": [
+        "hunt-aspnet"
+      ],
+      "updated_at": "2026-12-15T20:40:29.165831+00:00"
+    },
+    {
+      "attack_class": "auth-bypass",
+      "surface": "program-wide",
+      "auth_state": "any",
+      "operation": "any",
+      "status": "UNKNOWN",
+      "hypotheses": [],
+      "assigned_agents": [],
+      "tests_executed": 0,
+      "evidence": [],
+      "negative_evidence": [],
+      "confidence": null,
+      "next_action": "assess applicability (§39.3)",
+      "primary_skills": [
+        "hunt-auth-bypass"
+      ],
+      "updated_at": "2026-12-15T20:40:29.165831+00:00"
+    },
+    {
+      "attack_class": "b2b-ssrf",
+      "surface": "program-wide",
+      "auth_state": "any",
+      "operation": "any",
+      "status": "UNKNOWN",
+      "hypotheses": [],
+      "assigned_agents": [],
+      "tests_executed": 0,
+      "evidence": [],
+      "negative_evidence": [],
+      "confidence": null,
+      "next_action": "assess applicability (§39.3)",
+      "primary_skills": [
+        "hunt-ssrf"
+      ],
+      "updated_at": "2026-12-15T20:40:29.165831+00:00"
+    },
+    {
+      "attack_class": "bfla-function-authz",
+      "surface": "program-wide",
+      "auth_state": "any",
+      "operation": "any",
+      "status": "UNKNOWN",
+      "hypotheses": [],
+      "assigned_agents": [],
+      "tests_executed": 0,
+      "evidence": [],
+      "negative_evidence": [],
+      "confidence": null,
+      "next_action": "assess applicability (§39.3)",
+      "primary_skills": [
+        "hunt-auth-bypass"
+      ],
+      "updated_at": "2026-12-15T20:40:29.165831+00:00"
+    },
+    {
+      "attack_class": "broken-access-control",
+      "surface": "program-wide",
+      "auth_state": "any",
+      "operation": "any",
+      "status": "UNKNOWN",
+      "hypotheses": [],
+      "assigned_agents": [],
+      "tests_executed": 0,
+      "evidence": [],
+      "negative_evidence": [],
+      "confidence": null,
+      "next_action": "assess applicability (§39.3)",
+      "primary_skills": [
+        "hunt-auth-bypass",
+        "hunt-idor"
+      ],
+      "updated_at": "2026-12-15T20:40:29.165831+00:00"
+    },
+    {
+      "attack_class": "business-logic",
+      "surface": "program-wide",
+      "auth_state": "any",
+      "operation": "any",
+      "status": "UNKNOWN",
+      "hypotheses": [],
+      "assigned_agents": [],
+      "tests_executed": 0,
+      "evidence": [],
+      "negative_evidence": [],
+      "confidence": null,
+      "next_action": "assess applicability (§39.3)",
+      "primary_skills": [
+        "hunt-business-logic"
+      ],
+      "updated_at": "2026-12-15T20:40:29.165831+00:00"
+    },
+    {
+      "attack_class": "cache-deception",
+      "surface": "program-wide",
+      "auth_state": "any",
+      "operation": "any",
+      "status": "UNKNOWN",
+      "hypotheses": [],
+      "assigned_agents": [],
+      "tests_executed": 0,
+      "evidence": [],
+      "negative_evidence": [],
+      "confidence": null,
+      "next_action": "assess applicability (§39.3)",
+      "primary_skills": [
+        "hunt-cache-poison"
+      ],
+      "updated_at": "2026-12-15T20:40:29.165831+00:00"
+    },
+    {
+      "attack_class": "cache-poisoning",
+      "surface": "program-wide",
+      "auth_state": "any",
+      "operation": "any",
+      "status": "UNKNOWN",
+      "hypotheses": [],
+      "assigned_agents": [],
+      "tests_executed": 0,
+      "evidence": [],
+      "negative_evidence": [],
+      "confidence": null,
+      "next_action": "assess applicability (§39.3)",
+      "primary_skills": [
+        "hunt-cache-poison"
+      ],
+      "updated_at": "2026-12-15T20:40:29.165831+00:00"
+    },
+    {
+      "attack_class": "captcha-bypass",
+      "surface": "program-wide",
+      "auth_state": "any",
+      "operation": "any",
+      "status": "UNKNOWN",
+      "hypotheses": [],
+      "assigned_agents": [],
+      "tests_executed": 0,
+      "evidence": [],
+      "negative_evidence": [],
+      "confidence": null,
+      "next_action": "assess applicability (§39.3)",
+      "primary_skills": [
+        "hunt-captcha-bypass"
+      ],
+      "updated_at": "2026-12-15T20:40:29.165831+00:00"
+    },
+    {
+      "attack_class": "cicd-security",
+      "surface": "program-wide",
+      "auth_state": "any",
+      "operation": "any",
+      "status": "UNKNOWN",
+      "hypotheses": [],
+      "assigned_agents": [],
+      "tests_executed": 0,
+      "evidence": [],
+      "negative_evidence": [],
+      "confidence": null,
+      "next_action": "assess applicability (§39.3)",
+      "primary_skills": [
+        "hunt-cicd"
+      ],
+      "updated_at": "2026-12-15T20:40:29.165831+00:00"
+    },
+    {
+      "attack_class": "clickjacking",
+      "surface": "program-wide",
+      "auth_state": "any",
+      "operation": "any",
+      "status": "UNKNOWN",
+      "hypotheses": [],
+      "assigned_agents": [],
+      "tests_executed": 0,
+      "evidence": [],
+      "negative_evidence": [],
+      "confidence": null,
+      "next_action": "assess applicability (§39.3)",
+      "primary_skills": [
+        "hunt-clickjacking"
+      ],
+      "updated_at": "2026-12-15T20:40:29.165831+00:00"
+    },
+    {
+      "attack_class": "client-side-trust-boundary",
+      "surface": "program-wide",
+      "auth_state": "any",
+      "operation": "any",
+      "status": "UNKNOWN",
+      "hypotheses": [],
+      "assigned_agents": [],
+      "tests_executed": 0,
+      "evidence": [],
+      "negative_evidence": [],
+      "confidence": null,
+      "next_action": "assess applicability (§39.3)",
+      "primary_skills": [
+        "hunt-dom",
+        "client-reverse"
+      ],
+      "updated_at": "2026-12-15T20:40:29.165831+00:00"
+    },
+    {
+      "attack_class": "cloud-iam-escalation",
+      "surface": "program-wide",
+      "auth_state": "any",
+      "operation": "any",
+      "status": "UNKNOWN",
+      "hypotheses": [],
+      "assigned_agents": [],
+      "tests_executed": 0,
+      "evidence": [],
+      "negative_evidence": [],
+      "confidence": null,
+      "next_action": "assess applicability (§39.3)",
+      "primary_skills": [
+        "cloud-iam-deep"
+      ],
+      "updated_at": "2026-12-15T20:40:29.165831+00:00"
+    },
+    {
+      "attack_class": "cloud-misconfiguration",
+      "surface": "program-wide",
+      "auth_state": "any",
+      "operation": "any",
+      "status": "UNKNOWN",
+      "hypotheses": [],
+      "assigned_agents": [],
+      "tests_executed": 0,
+      "evidence": [],
+      "negative_evidence": [],
+      "confidence": null,
+      "next_action": "assess applicability (§39.3)",
+      "primary_skills": [
+        "hunt-cloud-misconfig"
+      ],
+      "updated_at": "2026-12-15T20:40:29.165831+00:00"
+    },
+    {
+      "attack_class": "command-injection",
+      "surface": "program-wide",
+      "auth_state": "any",
+      "operation": "any",
+      "status": "UNKNOWN",
+      "hypotheses": [],
+      "assigned_agents": [],
+      "tests_executed": 0,
+      "evidence": [],
+      "negative_evidence": [],
+      "confidence": null,
+      "next_action": "assess applicability (§39.3)",
+      "primary_skills": [
+        "hunt-rce"
+      ],
+      "updated_at": "2026-12-15T20:40:29.165831+00:00"
+    },
+    {
+      "attack_class": "container-escape",
+      "surface": "program-wide",
+      "auth_state": "any",
+      "operation": "any",
+      "status": "UNKNOWN",
+      "hypotheses": [],
+      "assigned_agents": [],
+      "tests_executed": 0,
+      "evidence": [],
+      "negative_evidence": [],
+      "confidence": null,
+      "next_action": "assess applicability (§39.3)",
+      "primary_skills": [
+        "container-breakout"
+      ],
+      "updated_at": "2026-12-15T20:40:29.165831+00:00"
+    },
+    {
+      "attack_class": "cors",
+      "surface": "program-wide",
+      "auth_state": "any",
+      "operation": "any",
+      "status": "UNKNOWN",
+      "hypotheses": [],
+      "assigned_agents": [],
+      "tests_executed": 0,
+      "evidence": [],
+      "negative_evidence": [],
+      "confidence": null,
+      "next_action": "assess applicability (§39.3)",
+      "primary_skills": [
+        "hunt-cors"
+      ],
+      "updated_at": "2026-12-15T20:40:29.165831+00:00"
+    },
+    {
+      "attack_class": "coupon-injection",
+      "surface": "program-wide",
+      "auth_state": "any",
+      "operation": "any",
+      "status": "UNKNOWN",
+      "hypotheses": [],
+      "assigned_agents": [],
+      "tests_executed": 0,
+      "evidence": [],
+      "negative_evidence": [],
+      "confidence": null,
+      "next_action": "assess applicability (§39.3)",
+      "primary_skills": [
+        "hunt-business-logic"
+      ],
+      "updated_at": "2026-12-15T20:40:29.165831+00:00"
+    },
+    {
+      "attack_class": "csrf",
+      "surface": "program-wide",
+      "auth_state": "any",
+      "operation": "any",
+      "status": "UNKNOWN",
+      "hypotheses": [],
+      "assigned_agents": [],
+      "tests_executed": 0,
+      "evidence": [],
+      "negative_evidence": [],
+      "confidence": null,
+      "next_action": "assess applicability (§39.3)",
+      "primary_skills": [
+        "hunt-csrf"
+      ],
+      "updated_at": "2026-12-15T20:40:29.165831+00:00"
+    },
+    {
+      "attack_class": "debug-error-exposure",
+      "surface": "program-wide",
+      "auth_state": "any",
+      "operation": "any",
+      "status": "UNKNOWN",
+      "hypotheses": [],
+      "assigned_agents": [],
+      "tests_executed": 0,
+      "evidence": [],
+      "negative_evidence": [],
+      "confidence": null,
+      "next_action": "assess applicability (§39.3)",
+      "primary_skills": [
+        "hunt-exceptional-conditions",
+        "hunt-misc"
+      ],
+      "updated_at": "2026-12-15T20:40:29.165831+00:00"
+    },
+    {
+      "attack_class": "deployed-agent-abuse",
+      "surface": "program-wide",
+      "auth_state": "any",
+      "operation": "any",
+      "status": "UNKNOWN",
+      "hypotheses": [],
+      "assigned_agents": [],
+      "tests_executed": 0,
+      "evidence": [],
+      "negative_evidence": [],
+      "confidence": null,
+      "next_action": "assess applicability (§39.3)",
+      "primary_skills": [
+        "agentic-app-audit",
+        "hunt-llm-ai"
+      ],
+      "updated_at": "2026-12-15T20:40:29.165831+00:00"
+    },
+    {
+      "attack_class": "deserialization",
+      "surface": "program-wide",
+      "auth_state": "any",
+      "operation": "any",
+      "status": "UNKNOWN",
+      "hypotheses": [],
+      "assigned_agents": [],
+      "tests_executed": 0,
+      "evidence": [],
+      "negative_evidence": [],
+      "confidence": null,
+      "next_action": "assess applicability (§39.3)",
+      "primary_skills": [
+        "hunt-deserialization"
+      ],
+      "updated_at": "2026-12-15T20:40:29.165831+00:00"
+    },
+    {
+      "attack_class": "entra-identity-control",
+      "surface": "program-wide",
+      "auth_state": "any",
+      "operation": "any",
+      "status": "UNKNOWN",
+      "hypotheses": [],
+      "assigned_agents": [],
+      "tests_executed": 0,
+      "evidence": [],
+      "negative_evidence": [],
+      "confidence": null,
+      "next_action": "assess applicability (§39.3)",
+      "primary_skills": [
+        "m365-entra-attack"
+      ],
+      "updated_at": "2026-12-15T20:40:29.165831+00:00"
+    },
+    {
+      "attack_class": "error-message-leak",
+      "surface": "program-wide",
+      "auth_state": "any",
+      "operation": "any",
+      "status": "UNKNOWN",
+      "hypotheses": [],
+      "assigned_agents": [],
+      "tests_executed": 0,
+      "evidence": [],
+      "negative_evidence": [],
+      "confidence": null,
+      "next_action": "assess applicability (§39.3)",
+      "primary_skills": [
+        "hunt-exceptional-conditions"
+      ],
+      "updated_at": "2026-12-15T20:40:29.165831+00:00"
+    },
+    {
+      "attack_class": "file-filter-bypass",
+      "surface": "program-wide",
+      "auth_state": "any",
+      "operation": "any",
+      "status": "UNKNOWN",
+      "hypotheses": [],
+      "assigned_agents": [],
+      "tests_executed": 0,
+      "evidence": [],
+      "negative_evidence": [],
+      "confidence": null,
+      "next_action": "assess applicability (§39.3)",
+      "primary_skills": [
+        "hunt-lfi"
+      ],
+      "updated_at": "2026-12-15T20:40:29.165831+00:00"
+    },
+    {
+      "attack_class": "file-processing",
+      "surface": "program-wide",
+      "auth_state": "any",
+      "operation": "any",
+      "status": "UNKNOWN",
+      "hypotheses": [],
+      "assigned_agents": [],
+      "tests_executed": 0,
+      "evidence": [],
+      "negative_evidence": [],
+      "confidence": null,
+      "next_action": "assess applicability (§39.3)",
+      "primary_skills": [
+        "hunt-file-upload",
+        "hunt-xxe"
+      ],
+      "updated_at": "2026-12-15T20:40:29.165831+00:00"
+    },
+    {
+      "attack_class": "file-upload",
+      "surface": "program-wide",
+      "auth_state": "any",
+      "operation": "any",
+      "status": "UNKNOWN",
+      "hypotheses": [],
+      "assigned_agents": [],
+      "tests_executed": 0,
+      "evidence": [],
+      "negative_evidence": [],
+      "confidence": null,
+      "next_action": "assess applicability (§39.3)",
+      "primary_skills": [
+        "hunt-file-upload"
+      ],
+      "updated_at": "2026-12-15T20:40:29.165831+00:00"
+    },
+    {
+      "attack_class": "fintech-graphql",
+      "surface": "program-wide",
+      "auth_state": "any",
+      "operation": "any",
+      "status": "UNKNOWN",
+      "hypotheses": [],
+      "assigned_agents": [],
+      "tests_executed": 0,
+      "evidence": [],
+      "negative_evidence": [],
+      "confidence": null,
+      "next_action": "assess applicability (§39.3)",
+      "primary_skills": [
+        "hunt-fintech-graphql"
+      ],
+      "updated_at": "2026-12-15T20:40:29.165831+00:00"
+    },
+    {
+      "attack_class": "ftp-listing",
+      "surface": "program-wide",
+      "auth_state": "any",
+      "operation": "any",
+      "status": "UNKNOWN",
+      "hypotheses": [],
+      "assigned_agents": [],
+      "tests_executed": 0,
+      "evidence": [],
+      "negative_evidence": [],
+      "confidence": null,
+      "next_action": "assess applicability (§39.3)",
+      "primary_skills": [
+        "hunt-source-leak",
+        "hunt-lfi"
+      ],
+      "updated_at": "2026-12-15T20:40:29.165831+00:00"
+    },
+    {
+      "attack_class": "ftp-path-bypass",
+      "surface": "program-wide",
+      "auth_state": "any",
+      "operation": "any",
+      "status": "UNKNOWN",
+      "hypotheses": [],
+      "assigned_agents": [],
+      "tests_executed": 0,
+      "evidence": [],
+      "negative_evidence": [],
+      "confidence": null,
+      "next_action": "assess applicability (§39.3)",
+      "primary_skills": [
+        "hunt-lfi"
+      ],
+      "updated_at": "2026-12-15T20:40:29.165831+00:00"
+    },
+    {
+      "attack_class": "graphql",
+      "surface": "program-wide",
+      "auth_state": "any",
+      "operation": "any",
+      "status": "UNKNOWN",
+      "hypotheses": [],
+      "assigned_agents": [],
+      "tests_executed": 0,
+      "evidence": [],
+      "negative_evidence": [],
+      "confidence": null,
+      "next_action": "assess applicability (§39.3)",
+      "primary_skills": [
+        "hunt-graphql"
+      ],
+      "updated_at": "2026-12-15T20:40:29.165831+00:00"
+    },
+    {
+      "attack_class": "grpc",
+      "surface": "program-wide",
+      "auth_state": "any",
+      "operation": "any",
+      "status": "UNKNOWN",
+      "hypotheses": [],
+      "assigned_agents": [],
+      "tests_executed": 0,
+      "evidence": [],
+      "negative_evidence": [],
+      "confidence": null,
+      "next_action": "assess applicability (§39.3)",
+      "primary_skills": [
+        "hunt-grpc"
+      ],
+      "updated_at": "2026-12-15T20:40:29.165831+00:00"
+    },
+    {
+      "attack_class": "host-header",
+      "surface": "program-wide",
+      "auth_state": "any",
+      "operation": "any",
+      "status": "UNKNOWN",
+      "hypotheses": [],
+      "assigned_agents": [],
+      "tests_executed": 0,
+      "evidence": [],
+      "negative_evidence": [],
+      "confidence": null,
+      "next_action": "assess applicability (§39.3)",
+      "primary_skills": [
+        "hunt-host-header"
+      ],
+      "updated_at": "2026-12-15T20:40:29.165831+00:00"
+    },
+    {
+      "attack_class": "html-injection",
+      "surface": "program-wide",
+      "auth_state": "any",
+      "operation": "any",
+      "status": "UNKNOWN",
+      "hypotheses": [],
+      "assigned_agents": [],
+      "tests_executed": 0,
+      "evidence": [],
+      "negative_evidence": [],
+      "confidence": null,
+      "next_action": "assess applicability (§39.3)",
+      "primary_skills": [
+        "hunt-html-injection"
+      ],
+      "updated_at": "2026-12-15T20:40:29.165831+00:00"
+    },
+    {
+      "attack_class": "idor-bola",
+      "surface": "program-wide",
+      "auth_state": "any",
+      "operation": "any",
+      "status": "UNKNOWN",
+      "hypotheses": [],
+      "assigned_agents": [],
+      "tests_executed": 0,
+      "evidence": [],
+      "negative_evidence": [],
+      "confidence": null,
+      "next_action": "assess applicability (§39.3)",
+      "primary_skills": [
+        "hunt-idor"
+      ],
+      "updated_at": "2026-12-15T20:40:29.165831+00:00"
+    },
+    {
+      "attack_class": "idor-order",
+      "surface": "program-wide",
+      "auth_state": "any",
+      "operation": "any",
+      "status": "UNKNOWN",
+      "hypotheses": [],
+      "assigned_agents": [],
+      "tests_executed": 0,
+      "evidence": [],
+      "negative_evidence": [],
+      "confidence": null,
+      "next_action": "assess applicability (§39.3)",
+      "primary_skills": [
+        "hunt-idor"
+      ],
+      "updated_at": "2026-12-15T20:40:29.165831+00:00"
+    },
+    {
+      "attack_class": "info-disclosure",
+      "surface": "program-wide",
+      "auth_state": "any",
+      "operation": "any",
+      "status": "UNKNOWN",
+      "hypotheses": [],
+      "assigned_agents": [],
+      "tests_executed": 0,
+      "evidence": [],
+      "negative_evidence": [],
+      "confidence": null,
+      "next_action": "assess applicability (§39.3)",
+      "primary_skills": [
+        "saikorag-information-disclosure"
+      ],
+      "updated_at": "2026-12-15T20:40:29.165831+00:00"
+    },
+    {
+      "attack_class": "ios-client-security",
+      "surface": "program-wide",
+      "auth_state": "any",
+      "operation": "any",
+      "status": "UNKNOWN",
+      "hypotheses": [],
+      "assigned_agents": [],
+      "tests_executed": 0,
+      "evidence": [],
+      "negative_evidence": [],
+      "confidence": null,
+      "next_action": "assess applicability (§39.3)",
+      "primary_skills": [
+        "ios-redteam-pipeline",
+        "mobile-pentest"
+      ],
+      "updated_at": "2026-12-15T20:40:29.165831+00:00"
+    },
+    {
+      "attack_class": "jwt-token",
+      "surface": "program-wide",
+      "auth_state": "any",
+      "operation": "any",
+      "status": "UNKNOWN",
+      "hypotheses": [],
+      "assigned_agents": [],
+      "tests_executed": 0,
+      "evidence": [],
+      "negative_evidence": [],
+      "confidence": null,
+      "next_action": "assess applicability (§39.3)",
+      "primary_skills": [
+        "hunt-jwt-crypto"
+      ],
+      "updated_at": "2026-12-15T20:40:29.165831+00:00"
+    },
+    {
+      "attack_class": "kubernetes-exposure",
+      "surface": "program-wide",
+      "auth_state": "any",
+      "operation": "any",
+      "status": "UNKNOWN",
+      "hypotheses": [],
+      "assigned_agents": [],
+      "tests_executed": 0,
+      "evidence": [],
+      "negative_evidence": [],
+      "confidence": null,
+      "next_action": "assess applicability (§39.3)",
+      "primary_skills": [
+        "hunt-k8s"
+      ],
+      "updated_at": "2026-12-15T20:40:29.165831+00:00"
+    },
+    {
+      "attack_class": "laravel-misconfiguration",
+      "surface": "program-wide",
+      "auth_state": "any",
+      "operation": "any",
+      "status": "UNKNOWN",
+      "hypotheses": [],
+      "assigned_agents": [],
+      "tests_executed": 0,
+      "evidence": [],
+      "negative_evidence": [],
+      "confidence": null,
+      "next_action": "assess applicability (§39.3)",
+      "primary_skills": [
+        "hunt-laravel"
+      ],
+      "updated_at": "2026-12-15T20:40:29.165831+00:00"
+    },
+    {
+      "attack_class": "ldap-injection",
+      "surface": "program-wide",
+      "auth_state": "any",
+      "operation": "any",
+      "status": "UNKNOWN",
+      "hypotheses": [],
+      "assigned_agents": [],
+      "tests_executed": 0,
+      "evidence": [],
+      "negative_evidence": [],
+      "confidence": null,
+      "next_action": "assess applicability (§39.3)",
+      "primary_skills": [
+        "hunt-ldap"
+      ],
+      "updated_at": "2026-12-15T20:40:29.165831+00:00"
+    },
+    {
+      "attack_class": "llm-tool-abuse",
+      "surface": "program-wide",
+      "auth_state": "any",
+      "operation": "any",
+      "status": "UNKNOWN",
+      "hypotheses": [],
+      "assigned_agents": [],
+      "tests_executed": 0,
+      "evidence": [],
+      "negative_evidence": [],
+      "confidence": null,
+      "next_action": "assess applicability (§39.3)",
+      "primary_skills": [
+        "hunt-llm-ai"
+      ],
+      "updated_at": "2026-12-15T20:40:29.165831+00:00"
+    },
+    {
+      "attack_class": "mass-assignment",
+      "surface": "program-wide",
+      "auth_state": "any",
+      "operation": "any",
+      "status": "UNKNOWN",
+      "hypotheses": [],
+      "assigned_agents": [],
+      "tests_executed": 0,
+      "evidence": [],
+      "negative_evidence": [],
+      "confidence": null,
+      "next_action": "assess applicability (§39.3)",
+      "primary_skills": [
+        "api-security",
+        "hunt-api-misconfig"
+      ],
+      "updated_at": "2026-12-15T20:40:29.165831+00:00"
+    },
+    {
+      "attack_class": "mass-pii-exposure",
+      "surface": "program-wide",
+      "auth_state": "any",
+      "operation": "any",
+      "status": "UNKNOWN",
+      "hypotheses": [],
+      "assigned_agents": [],
+      "tests_executed": 0,
+      "evidence": [],
+      "negative_evidence": [],
+      "confidence": null,
+      "next_action": "assess applicability (§39.3)",
+      "primary_skills": [
+        "pii-hunter",
+        "evidence-hygiene"
+      ],
+      "updated_at": "2026-12-15T20:40:29.165831+00:00"
+    },
+    {
+      "attack_class": "mcp-server-abuse",
+      "surface": "program-wide",
+      "auth_state": "any",
+      "operation": "any",
+      "status": "UNKNOWN",
+      "hypotheses": [],
+      "assigned_agents": [],
+      "tests_executed": 0,
+      "evidence": [],
+      "negative_evidence": [],
+      "confidence": null,
+      "next_action": "assess applicability (§39.3)",
+      "primary_skills": [
+        "mcp-server-audit",
+        "hunt-llm-ai"
+      ],
+      "updated_at": "2026-12-15T20:40:29.165831+00:00"
+    },
+    {
+      "attack_class": "metrics-exposure",
+      "surface": "program-wide",
+      "auth_state": "any",
+      "operation": "any",
+      "status": "UNKNOWN",
+      "hypotheses": [],
+      "assigned_agents": [],
+      "tests_executed": 0,
+      "evidence": [],
+      "negative_evidence": [],
+      "confidence": null,
+      "next_action": "assess applicability (§39.3)",
+      "primary_skills": [
+        "hunt-source-leak"
+      ],
+      "updated_at": "2026-12-15T20:40:29.165831+00:00"
+    },
+    {
+      "attack_class": "mfa-otp",
+      "surface": "program-wide",
+      "auth_state": "any",
+      "operation": "any",
+      "status": "UNKNOWN",
+      "hypotheses": [],
+      "assigned_agents": [],
+      "tests_executed": 0,
+      "evidence": [],
+      "negative_evidence": [],
+      "confidence": null,
+      "next_action": "assess applicability (§39.3)",
+      "primary_skills": [
+        "hunt-mfa-bypass"
+      ],
+      "updated_at": "2026-12-15T20:40:29.165831+00:00"
+    },
+    {
+      "attack_class": "negative-quantity",
+      "surface": "program-wide",
+      "auth_state": "any",
+      "operation": "any",
+      "status": "UNKNOWN",
+      "hypotheses": [],
+      "assigned_agents": [],
+      "tests_executed": 0,
+      "evidence": [],
+      "negative_evidence": [],
+      "confidence": null,
+      "next_action": "assess applicability (§39.3)",
+      "primary_skills": [
+        "hunt-business-logic"
+      ],
+      "updated_at": "2026-12-15T20:40:29.165831+00:00"
+    },
+    {
+      "attack_class": "nextjs-authz",
+      "surface": "program-wide",
+      "auth_state": "any",
+      "operation": "any",
+      "status": "UNKNOWN",
+      "hypotheses": [],
+      "assigned_agents": [],
+      "tests_executed": 0,
+      "evidence": [],
+      "negative_evidence": [],
+      "confidence": null,
+      "next_action": "assess applicability (§39.3)",
+      "primary_skills": [
+        "hunt-nextjs"
+      ],
+      "updated_at": "2026-12-15T20:40:29.165831+00:00"
+    },
+    {
+      "attack_class": "nodejs-prototype-pollution",
+      "surface": "program-wide",
+      "auth_state": "any",
+      "operation": "any",
+      "status": "UNKNOWN",
+      "hypotheses": [],
+      "assigned_agents": [],
+      "tests_executed": 0,
+      "evidence": [],
+      "negative_evidence": [],
+      "confidence": null,
+      "next_action": "assess applicability (§39.3)",
+      "primary_skills": [
+        "hunt-nodejs"
+      ],
+      "updated_at": "2026-12-15T20:40:29.165831+00:00"
+    },
+    {
+      "attack_class": "nosql-injection",
+      "surface": "program-wide",
+      "auth_state": "any",
+      "operation": "any",
+      "status": "UNKNOWN",
+      "hypotheses": [],
+      "assigned_agents": [],
+      "tests_executed": 0,
+      "evidence": [],
+      "negative_evidence": [],
+      "confidence": null,
+      "next_action": "assess applicability (§39.3)",
+      "primary_skills": [
+        "hunt-nosqli"
+      ],
+      "updated_at": "2026-12-15T20:40:29.165831+00:00"
+    },
+    {
+      "attack_class": "ntlm-information-disclosure",
+      "surface": "program-wide",
+      "auth_state": "any",
+      "operation": "any",
+      "status": "UNKNOWN",
+      "hypotheses": [],
+      "assigned_agents": [],
+      "tests_executed": 0,
+      "evidence": [],
+      "negative_evidence": [],
+      "confidence": null,
+      "next_action": "assess applicability (§39.3)",
+      "primary_skills": [
+        "hunt-ntlm-info"
+      ],
+      "updated_at": "2026-12-15T20:40:29.165831+00:00"
+    },
+    {
+      "attack_class": "oauth-saml",
+      "surface": "program-wide",
+      "auth_state": "any",
+      "operation": "any",
+      "status": "UNKNOWN",
+      "hypotheses": [],
+      "assigned_agents": [],
+      "tests_executed": 0,
+      "evidence": [],
+      "negative_evidence": [],
+      "confidence": null,
+      "next_action": "assess applicability (§39.3)",
+      "primary_skills": [
+        "hunt-oauth",
+        "hunt-saml"
+      ],
+      "updated_at": "2026-12-15T20:40:29.165831+00:00"
+    },
+    {
+      "attack_class": "okta-authentication",
+      "surface": "program-wide",
+      "auth_state": "any",
+      "operation": "any",
+      "status": "UNKNOWN",
+      "hypotheses": [],
+      "assigned_agents": [],
+      "tests_executed": 0,
+      "evidence": [],
+      "negative_evidence": [],
+      "confidence": null,
+      "next_action": "assess applicability (§39.3)",
+      "primary_skills": [
+        "okta-attack"
+      ],
+      "updated_at": "2026-12-15T20:40:29.165831+00:00"
+    },
+    {
+      "attack_class": "open-redirect",
+      "surface": "program-wide",
+      "auth_state": "any",
+      "operation": "any",
+      "status": "UNKNOWN",
+      "hypotheses": [],
+      "assigned_agents": [],
+      "tests_executed": 0,
+      "evidence": [],
+      "negative_evidence": [],
+      "confidence": null,
+      "next_action": "assess applicability (§39.3)",
+      "primary_skills": [
+        "hunt-open-redirect"
+      ],
+      "updated_at": "2026-12-15T20:40:29.165831+00:00"
+    },
+    {
+      "attack_class": "password-reset",
+      "surface": "program-wide",
+      "auth_state": "any",
+      "operation": "any",
+      "status": "UNKNOWN",
+      "hypotheses": [],
+      "assigned_agents": [],
+      "tests_executed": 0,
+      "evidence": [],
+      "negative_evidence": [],
+      "confidence": null,
+      "next_action": "assess applicability (§39.3)",
+      "primary_skills": [
+        "hunt-forgot-password"
+      ],
+      "updated_at": "2026-12-15T20:40:29.165831+00:00"
+    },
+    {
+      "attack_class": "path-traversal",
+      "surface": "program-wide",
+      "auth_state": "any",
+      "operation": "any",
+      "status": "UNKNOWN",
+      "hypotheses": [],
+      "assigned_agents": [],
+      "tests_executed": 0,
+      "evidence": [],
+      "negative_evidence": [],
+      "confidence": null,
+      "next_action": "assess applicability (§39.3)",
+      "primary_skills": [
+        "hunt-lfi"
+      ],
+      "updated_at": "2026-12-15T20:40:29.165831+00:00"
+    },
+    {
+      "attack_class": "payment-bypass",
+      "surface": "program-wide",
+      "auth_state": "any",
+      "operation": "any",
+      "status": "UNKNOWN",
+      "hypotheses": [],
+      "assigned_agents": [],
+      "tests_executed": 0,
+      "evidence": [],
+      "negative_evidence": [],
+      "confidence": null,
+      "next_action": "assess applicability (§39.3)",
+      "primary_skills": [
+        "hunt-business-logic"
+      ],
+      "updated_at": "2026-12-15T20:40:29.165831+00:00"
+    },
+    {
+      "attack_class": "priv-esc",
+      "surface": "program-wide",
+      "auth_state": "any",
+      "operation": "any",
+      "status": "UNKNOWN",
+      "hypotheses": [],
+      "assigned_agents": [],
+      "tests_executed": 0,
+      "evidence": [],
+      "negative_evidence": [],
+      "confidence": null,
+      "next_action": "assess applicability (§39.3)",
+      "primary_skills": [
+        "hunt-auth-bypass"
+      ],
+      "updated_at": "2026-12-15T20:40:29.165831+00:00"
+    },
+    {
+      "attack_class": "race-condition",
+      "surface": "program-wide",
+      "auth_state": "any",
+      "operation": "any",
+      "status": "UNKNOWN",
+      "hypotheses": [],
+      "assigned_agents": [],
+      "tests_executed": 0,
+      "evidence": [],
+      "negative_evidence": [],
+      "confidence": null,
+      "next_action": "assess applicability (§39.3)",
+      "primary_skills": [
+        "hunt-race-condition"
+      ],
+      "updated_at": "2026-12-15T20:40:29.165831+00:00"
+    },
+    {
+      "attack_class": "rag-tenant-isolation",
+      "surface": "program-wide",
+      "auth_state": "any",
+      "operation": "any",
+      "status": "UNKNOWN",
+      "hypotheses": [],
+      "assigned_agents": [],
+      "tests_executed": 0,
+      "evidence": [],
+      "negative_evidence": [],
+      "confidence": null,
+      "next_action": "assess applicability (§39.3)",
+      "primary_skills": [
+        "hunt-rag-vector"
+      ],
+      "updated_at": "2026-12-15T20:40:29.165831+00:00"
+    },
+    {
+      "attack_class": "rate-limiting",
+      "surface": "program-wide",
+      "auth_state": "any",
+      "operation": "any",
+      "status": "UNKNOWN",
+      "hypotheses": [],
+      "assigned_agents": [],
+      "tests_executed": 0,
+      "evidence": [],
+      "negative_evidence": [],
+      "confidence": null,
+      "next_action": "assess applicability (§39.3)",
+      "primary_skills": [
+        "hunt-brute-force"
+      ],
+      "updated_at": "2026-12-15T20:40:29.165831+00:00"
+    },
+    {
+      "attack_class": "rce",
+      "surface": "program-wide",
+      "auth_state": "any",
+      "operation": "any",
+      "status": "UNKNOWN",
+      "hypotheses": [],
+      "assigned_agents": [],
+      "tests_executed": 0,
+      "evidence": [],
+      "negative_evidence": [],
+      "confidence": null,
+      "next_action": "assess applicability (§39.3)",
+      "primary_skills": [
+        "hunt-rce"
+      ],
+      "updated_at": "2026-12-15T20:40:29.165831+00:00"
+    },
+    {
+      "attack_class": "registration-abuse",
+      "surface": "program-wide",
+      "auth_state": "any",
+      "operation": "any",
+      "status": "UNKNOWN",
+      "hypotheses": [],
+      "assigned_agents": [],
+      "tests_executed": 0,
+      "evidence": [],
+      "negative_evidence": [],
+      "confidence": null,
+      "next_action": "assess applicability (§39.3)",
+      "primary_skills": [
+        "hunt-ato"
+      ],
+      "updated_at": "2026-12-15T20:40:29.165831+00:00"
+    },
+    {
+      "attack_class": "request-smuggling",
+      "surface": "program-wide",
+      "auth_state": "any",
+      "operation": "any",
+      "status": "UNKNOWN",
+      "hypotheses": [],
+      "assigned_agents": [],
+      "tests_executed": 0,
+      "evidence": [],
+      "negative_evidence": [],
+      "confidence": null,
+      "next_action": "assess applicability (§39.3)",
+      "primary_skills": [
+        "hunt-http-smuggling"
+      ],
+      "updated_at": "2026-12-15T20:40:29.165831+00:00"
+    },
+    {
+      "attack_class": "resource-exhaustion",
+      "surface": "program-wide",
+      "auth_state": "any",
+      "operation": "any",
+      "status": "UNKNOWN",
+      "hypotheses": [],
+      "assigned_agents": [],
+      "tests_executed": 0,
+      "evidence": [],
+      "negative_evidence": [],
+      "confidence": null,
+      "next_action": "assess applicability (§39.3)",
+      "primary_skills": [
+        "saikorag-resource-exhaustion"
+      ],
+      "updated_at": "2026-12-15T20:40:29.165831+00:00"
+    },
+    {
+      "attack_class": "secrets-exposure",
+      "surface": "program-wide",
+      "auth_state": "any",
+      "operation": "any",
+      "status": "UNKNOWN",
+      "hypotheses": [],
+      "assigned_agents": [],
+      "tests_executed": 0,
+      "evidence": [],
+      "negative_evidence": [],
+      "confidence": null,
+      "next_action": "assess applicability (§39.3)",
+      "primary_skills": [
+        "hunt-source-leak"
+      ],
+      "updated_at": "2026-12-15T20:40:29.165831+00:00"
+    },
+    {
+      "attack_class": "session-invalidation",
+      "surface": "program-wide",
+      "auth_state": "any",
+      "operation": "any",
+      "status": "UNKNOWN",
+      "hypotheses": [],
+      "assigned_agents": [],
+      "tests_executed": 0,
+      "evidence": [],
+      "negative_evidence": [],
+      "confidence": null,
+      "next_action": "assess applicability (§39.3)",
+      "primary_skills": [
+        "hunt-session"
+      ],
+      "updated_at": "2026-12-15T20:40:29.165831+00:00"
+    },
+    {
+      "attack_class": "session-management",
+      "surface": "program-wide",
+      "auth_state": "any",
+      "operation": "any",
+      "status": "UNKNOWN",
+      "hypotheses": [],
+      "assigned_agents": [],
+      "tests_executed": 0,
+      "evidence": [],
+      "negative_evidence": [],
+      "confidence": null,
+      "next_action": "assess applicability (§39.3)",
+      "primary_skills": [
+        "hunt-session"
+      ],
+      "updated_at": "2026-12-15T20:40:29.165831+00:00"
+    },
+    {
+      "attack_class": "shadow-api",
+      "surface": "program-wide",
+      "auth_state": "any",
+      "operation": "any",
+      "status": "UNKNOWN",
+      "hypotheses": [],
+      "assigned_agents": [],
+      "tests_executed": 0,
+      "evidence": [],
+      "negative_evidence": [],
+      "confidence": null,
+      "next_action": "assess applicability (§39.3)",
+      "primary_skills": [
+        "hunt-shadow-api"
+      ],
+      "updated_at": "2026-12-15T20:40:29.165831+00:00"
+    },
+    {
+      "attack_class": "sharepoint-exposure",
+      "surface": "program-wide",
+      "auth_state": "any",
+      "operation": "any",
+      "status": "UNKNOWN",
+      "hypotheses": [],
+      "assigned_agents": [],
+      "tests_executed": 0,
+      "evidence": [],
+      "negative_evidence": [],
+      "confidence": null,
+      "next_action": "assess applicability (§39.3)",
+      "primary_skills": [
+        "hunt-sharepoint"
+      ],
+      "updated_at": "2026-12-15T20:40:29.165831+00:00"
+    },
+    {
+      "attack_class": "spa-api-authorization",
+      "surface": "program-wide",
+      "auth_state": "any",
+      "operation": "any",
+      "status": "UNKNOWN",
+      "hypotheses": [],
+      "assigned_agents": [],
+      "tests_executed": 0,
+      "evidence": [],
+      "negative_evidence": [],
+      "confidence": null,
+      "next_action": "assess applicability (§39.3)",
+      "primary_skills": [
+        "hunt-spa-api"
+      ],
+      "updated_at": "2026-12-15T20:40:29.165831+00:00"
+    },
+    {
+      "attack_class": "springboot-actuator-exposure",
+      "surface": "program-wide",
+      "auth_state": "any",
+      "operation": "any",
+      "status": "UNKNOWN",
+      "hypotheses": [],
+      "assigned_agents": [],
+      "tests_executed": 0,
+      "evidence": [],
+      "negative_evidence": [],
+      "confidence": null,
+      "next_action": "assess applicability (§39.3)",
+      "primary_skills": [
+        "hunt-springboot"
+      ],
+      "updated_at": "2026-12-15T20:40:29.165831+00:00"
+    },
+    {
+      "attack_class": "sql-injection",
+      "surface": "program-wide",
+      "auth_state": "any",
+      "operation": "any",
+      "status": "UNKNOWN",
+      "hypotheses": [],
+      "assigned_agents": [],
+      "tests_executed": 0,
+      "evidence": [],
+      "negative_evidence": [],
+      "confidence": null,
+      "next_action": "assess applicability (§39.3)",
+      "primary_skills": [
+        "hunt-sqli"
+      ],
+      "updated_at": "2026-12-15T20:40:29.165831+00:00"
+    },
+    {
+      "attack_class": "ssrf",
+      "surface": "program-wide",
+      "auth_state": "any",
+      "operation": "any",
+      "status": "UNKNOWN",
+      "hypotheses": [],
+      "assigned_agents": [],
+      "tests_executed": 0,
+      "evidence": [],
+      "negative_evidence": [],
+      "confidence": null,
+      "next_action": "assess applicability (§39.3)",
+      "primary_skills": [
+        "hunt-ssrf"
+      ],
+      "updated_at": "2026-12-15T20:40:29.165831+00:00"
+    },
+    {
+      "attack_class": "ssti",
+      "surface": "program-wide",
+      "auth_state": "any",
+      "operation": "any",
+      "status": "UNKNOWN",
+      "hypotheses": [],
+      "assigned_agents": [],
+      "tests_executed": 0,
+      "evidence": [],
+      "negative_evidence": [],
+      "confidence": null,
+      "next_action": "assess applicability (§39.3)",
+      "primary_skills": [
+        "hunt-ssti"
+      ],
+      "updated_at": "2026-12-15T20:40:29.165831+00:00"
+    },
+    {
+      "attack_class": "subdomain-takeover",
+      "surface": "program-wide",
+      "auth_state": "any",
+      "operation": "any",
+      "status": "UNKNOWN",
+      "hypotheses": [],
+      "assigned_agents": [],
+      "tests_executed": 0,
+      "evidence": [],
+      "negative_evidence": [],
+      "confidence": null,
+      "next_action": "assess applicability (§39.3)",
+      "primary_skills": [
+        "hunt-subdomain"
+      ],
+      "updated_at": "2026-12-15T20:40:29.165831+00:00"
+    },
+    {
+      "attack_class": "tenant-isolation",
+      "surface": "program-wide",
+      "auth_state": "any",
+      "operation": "any",
+      "status": "UNKNOWN",
+      "hypotheses": [],
+      "assigned_agents": [],
+      "tests_executed": 0,
+      "evidence": [],
+      "negative_evidence": [],
+      "confidence": null,
+      "next_action": "assess applicability (§39.3)",
+      "primary_skills": [
+        "saikorag-access-control",
+        "hunt-idor"
+      ],
+      "updated_at": "2026-12-15T20:40:29.165831+00:00"
+    },
+    {
+      "attack_class": "tls-dns",
+      "surface": "program-wide",
+      "auth_state": "any",
+      "operation": "any",
+      "status": "UNKNOWN",
+      "hypotheses": [],
+      "assigned_agents": [],
+      "tests_executed": 0,
+      "evidence": [],
+      "negative_evidence": [],
+      "confidence": null,
+      "next_action": "assess applicability (§39.3)",
+      "primary_skills": [
+        "hunt-tls-network"
+      ],
+      "updated_at": "2026-12-15T20:40:29.165831+00:00"
+    },
+    {
+      "attack_class": "token-economic-control",
+      "surface": "program-wide",
+      "auth_state": "any",
+      "operation": "any",
+      "status": "UNKNOWN",
+      "hypotheses": [],
+      "assigned_agents": [],
+      "tests_executed": 0,
+      "evidence": [],
+      "negative_evidence": [],
+      "confidence": null,
+      "next_action": "assess applicability (§39.3)",
+      "primary_skills": [
+        "meme-coin-audit"
+      ],
+      "updated_at": "2026-12-15T20:40:29.165831+00:00"
+    },
+    {
+      "attack_class": "ui-backend-authorization",
+      "surface": "program-wide",
+      "auth_state": "any",
+      "operation": "any",
+      "status": "UNKNOWN",
+      "hypotheses": [],
+      "assigned_agents": [],
+      "tests_executed": 0,
+      "evidence": [],
+      "negative_evidence": [],
+      "confidence": null,
+      "next_action": "assess applicability (§39.3)",
+      "primary_skills": [
+        "hunt-spa-api"
+      ],
+      "updated_at": "2026-12-15T20:40:29.165831+00:00"
+    },
+    {
+      "attack_class": "user-enumeration",
+      "surface": "program-wide",
+      "auth_state": "any",
+      "operation": "any",
+      "status": "UNKNOWN",
+      "hypotheses": [],
+      "assigned_agents": [],
+      "tests_executed": 0,
+      "evidence": [],
+      "negative_evidence": [],
+      "confidence": null,
+      "next_action": "assess applicability (§39.3)",
+      "primary_skills": [
+        "hunt-forgot-password"
+      ],
+      "updated_at": "2026-12-15T20:40:29.165831+00:00"
+    },
+    {
+      "attack_class": "vcenter-exposure",
+      "surface": "program-wide",
+      "auth_state": "any",
+      "operation": "any",
+      "status": "UNKNOWN",
+      "hypotheses": [],
+      "assigned_agents": [],
+      "tests_executed": 0,
+      "evidence": [],
+      "negative_evidence": [],
+      "confidence": null,
+      "next_action": "assess applicability (§39.3)",
+      "primary_skills": [
+        "vmware-vcenter-attack"
+      ],
+      "updated_at": "2026-12-15T20:40:29.165831+00:00"
+    },
+    {
+      "attack_class": "vpn-appliance-exposure",
+      "surface": "program-wide",
+      "auth_state": "any",
+      "operation": "any",
+      "status": "UNKNOWN",
+      "hypotheses": [],
+      "assigned_agents": [],
+      "tests_executed": 0,
+      "evidence": [],
+      "negative_evidence": [],
+      "confidence": null,
+      "next_action": "assess applicability (§39.3)",
+      "primary_skills": [
+        "enterprise-vpn-attack"
+      ],
+      "updated_at": "2026-12-15T20:40:29.165831+00:00"
+    },
+    {
+      "attack_class": "vulnerability-chaining",
+      "surface": "program-wide",
+      "auth_state": "any",
+      "operation": "any",
+      "status": "UNKNOWN",
+      "hypotheses": [],
+      "assigned_agents": [],
+      "tests_executed": 0,
+      "evidence": [],
+      "negative_evidence": [],
+      "confidence": null,
+      "next_action": "assess applicability (§39.3)",
+      "primary_skills": [
+        "hunt-chaining"
+      ],
+      "updated_at": "2026-12-15T20:40:29.165831+00:00"
+    },
+    {
+      "attack_class": "weak-password",
+      "surface": "program-wide",
+      "auth_state": "any",
+      "operation": "any",
+      "status": "UNKNOWN",
+      "hypotheses": [],
+      "assigned_agents": [],
+      "tests_executed": 0,
+      "evidence": [],
+      "negative_evidence": [],
+      "confidence": null,
+      "next_action": "assess applicability (§39.3)",
+      "primary_skills": [
+        "hunt-brute-force",
+        "hunt-auth-bypass"
+      ],
+      "updated_at": "2026-12-15T20:40:29.165831+00:00"
+    },
+    {
+      "attack_class": "web3-contract-security",
+      "surface": "program-wide",
+      "auth_state": "any",
+      "operation": "any",
+      "status": "UNKNOWN",
+      "hypotheses": [],
+      "assigned_agents": [],
+      "tests_executed": 0,
+      "evidence": [],
+      "negative_evidence": [],
+      "confidence": null,
+      "next_action": "assess applicability (§39.3)",
+      "primary_skills": [
+        "web3-audit"
+      ],
+      "updated_at": "2026-12-15T20:40:29.165831+00:00"
+    },
+    {
+      "attack_class": "webhook-integrity",
+      "surface": "program-wide",
+      "auth_state": "any",
+      "operation": "any",
+      "status": "UNKNOWN",
+      "hypotheses": [],
+      "assigned_agents": [],
+      "tests_executed": 0,
+      "evidence": [],
+      "negative_evidence": [],
+      "confidence": null,
+      "next_action": "assess applicability (§39.3)",
+      "primary_skills": [
+        "hunt-ssrf"
+      ],
+      "updated_at": "2026-12-15T20:40:29.165831+00:00"
+    },
+    {
+      "attack_class": "websocket",
+      "surface": "program-wide",
+      "auth_state": "any",
+      "operation": "any",
+      "status": "UNKNOWN",
+      "hypotheses": [],
+      "assigned_agents": [],
+      "tests_executed": 0,
+      "evidence": [],
+      "negative_evidence": [],
+      "confidence": null,
+      "next_action": "assess applicability (§39.3)",
+      "primary_skills": [
+        "hunt-websocket"
+      ],
+      "updated_at": "2026-12-15T20:40:29.165831+00:00"
+    },
+    {
+      "attack_class": "xss-dom",
+      "surface": "program-wide",
+      "auth_state": "any",
+      "operation": "any",
+      "status": "UNKNOWN",
+      "hypotheses": [],
+      "assigned_agents": [],
+      "tests_executed": 0,
+      "evidence": [],
+      "negative_evidence": [],
+      "confidence": null,
+      "next_action": "assess applicability (§39.3)",
+      "primary_skills": [
+        "hunt-dom"
+      ],
+      "updated_at": "2026-12-15T20:40:29.165831+00:00"
+    },
+    {
+      "attack_class": "xss-reflected",
+      "surface": "program-wide",
+      "auth_state": "any",
+      "operation": "any",
+      "status": "UNKNOWN",
+      "hypotheses": [],
+      "assigned_agents": [],
+      "tests_executed": 0,
+      "evidence": [],
+      "negative_evidence": [],
+      "confidence": null,
+      "next_action": "assess applicability (§39.3)",
+      "primary_skills": [
+        "hunt-xss"
+      ],
+      "updated_at": "2026-12-15T20:40:29.165831+00:00"
+    },
+    {
+      "attack_class": "xss-stored",
+      "surface": "program-wide",
+      "auth_state": "any",
+      "operation": "any",
+      "status": "UNKNOWN",
+      "hypotheses": [],
+      "assigned_agents": [],
+      "tests_executed": 0,
+      "evidence": [],
+      "negative_evidence": [],
+      "confidence": null,
+      "next_action": "assess applicability (§39.3)",
+      "primary_skills": [
+        "hunt-xss"
+      ],
+      "updated_at": "2026-12-15T20:40:29.165831+00:00"
+    },
+    {
+      "attack_class": "xxe",
+      "surface": "program-wide",
+      "auth_state": "any",
+      "operation": "any",
+      "status": "UNKNOWN",
+      "hypotheses": [],
+      "assigned_agents": [],
+      "tests_executed": 0,
+      "evidence": [],
+      "negative_evidence": [],
+      "confidence": null,
+      "next_action": "assess applicability (§39.3)",
+      "primary_skills": [
+        "hunt-xxe"
+      ],
+      "updated_at": "2026-12-15T20:40:29.165831+00:00"
+    }
+  ]
+}

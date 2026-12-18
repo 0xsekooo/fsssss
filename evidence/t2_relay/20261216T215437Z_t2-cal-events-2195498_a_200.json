@@ -1,0 +1,63 @@
+{
+ "ts": "20261216T215437Z",
+ "who": "a",
+ "tag": "t2-cal-events-2195498",
+ "http_status": 200,
+ "request": {
+  "operationName": "useInvokeExtensionRelayMutation",
+  "variables": {
+   "input": {
+    "contextIds": [
+     "ari:cloud:confluence:9476e477-625b-48ff-97cb-8ab376cb4575:workspace/725b1575-72db-4d46-bc69-1fc64dcc4b05"
+    ],
+    "extensionId": "ari:cloud:ecosystem::extension/940ba09e-2961-4460-b5d2-92bc1d4754e8/a4748ec2-e494-4e79-8df6-4bef5e1e06a3/static/conf-wrapper-space",
+    "payload": {
+     "call": {
+      "functionKey": "rpc",
+      "payload": {
+       "type": "query",
+       "path": "calendar.confluence.events.get",
+       "input": {
+        "calendarId": 2195498,
+        "limit": 100,
+        "offset": 0,
+        "startDate": 1797350000000,
+        "endDate": 1797550000000
+       },
+       "isBatchCall": false
+      }
+     },
+     "context": {
+      "cloudId": "9476e477-625b-48ff-97cb-8ab376cb4575",
+      "localId": "ari-cloud-ecosystem--extension-940ba09e-2961-4460-b5d2-92bc1d4754e8-a4748ec2-e494-4e79-8df6-4bef5e1e06a3-static-conf-wrapper-space",
+      "environmentId": "a4748ec2-e494-4e79-8df6-4bef5e1e06a3",
+      "environmentType": "PRODUCTION",
+      "moduleKey": "conf-wrapper-space",
+      "siteUrl": "https://gogle0points.atlassian.net",
+      "appVersion": "14.7.0",
+      "extension": {
+       "type": "confluence:spacePage",
+       "space": {
+        "key": "BHTEST",
+        "id": "1277954"
+       }
+      }
+     },
+     "contextToken": "eyJhbGciOiJS...<redacted>"
+    },
+    "entryPoint": "resolver"
+   }
+  }
+ },
+ "response_redacted": {
+  "error": {
+   "message": "Resource Not Found",
+   "code": -32603,
+   "data": {
+    "code": "INTERNAL_SERVER_ERROR",
+    "httpStatus": 500,
+    "path": "calendar.confluence.events.get"
+   }
+  }
+ }
+}

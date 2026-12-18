@@ -1,0 +1,216 @@
+{
+ "ts": "20261217T223416Z",
+ "who": "a",
+ "tag": "apprreset-node4",
+ "http_status": 200,
+ "request": {
+  "operationName": "useInvokeExtensionRelayMutation",
+  "variables": {
+   "input": {
+    "contextIds": [
+     "ari:cloud:confluence:e55b5a6d-274f-4b15-a4c1-35d3e335d6a4:workspace/33a43f51-7a15-4f7c-8e10-9e0c903d75f9"
+    ],
+    "extensionId": "ari:cloud:ecosystem::extension/940ba09e-2961-4460-b5d2-92bc1d4754e8/a4748ec2-e494-4e79-8df6-4bef5e1e06a3/static/conf-wrapper-space",
+    "payload": {
+     "call": {
+      "functionKey": "rpc",
+      "payload": {
+       "type": "query",
+       "path": "accessor.confluence.node.get",
+       "input": {
+        "nodeId": "page-9240667",
+        "type": "approval.content",
+        "version": 0
+       },
+       "isBatchCall": false
+      }
+     },
+     "context": {
+      "cloudId": "e55b5a6d-274f-4b15-a4c1-35d3e335d6a4",
+      "localId": "ari-cloud-ecosystem--extension-940ba09e-2961-4460-b5d2-92bc1d4754e8-a4748ec2-e494-4e79-8df6-4bef5e1e06a3-static-conf-wrapper-space",
+      "accountId": "712020:465bf50e-43bb-4c6d-a62d-daf05100c5c6",
+      "environmentId": "a4748ec2-e494-4e79-8df6-4bef5e1e06a3",
+      "environmentType": "PRODUCTION",
+      "moduleKey": "conf-wrapper-space",
+      "siteUrl": "https://numfusa.atlassian.net",
+      "appVersion": "14.9.0",
+      "extension": {
+       "space": {
+        "id": "819204",
+        "key": "SD"
+       },
+       "type": "confluence:spacePage"
+      },
+      "spaceKey": "SD",
+      "space": {
+       "id": "819204",
+       "key": "SD"
+      },
+      "type": "confluence:spacePage"
+     },
+     "contextToken": "eyJhbGciOiJS...<redacted>"
+    },
+    "entryPoint": "resolver"
+   }
+  }
+ },
+ "response_redacted": {
+  "data": {
+   "invokeExtension": {
+    "success": true,
+    "response": {
+     "body": {
+      "result": {
+       "data": {
+        "results": [
+         {
+          "key": "node.9240667.page-9240667.approval.content.2",
+          "value": {
+           "nodeId": "page-9240667",
+           "version": 2,
+           "type": "approval.content",
+           "containerId": "9240667",
+           "data": {
+            "createdAt": 1797546853000,
+            "createdBy": "712020:465bf50e-43bb-4c6d-a62d-daf05100c5c6",
+            "events": [
+             {
+              "accountId": "712020:465bf50e-43bb-4c6d-a62d-daf05100c5c6",
+              "createdAt": 1797546853000,
+              "createdBy": "712020:465bf50e-43bb-4c6d-a62d-daf05100c5c6",
+              "status": 0
+             }
+            ],
+            "options": {
+             "minimumApprovers": 1,
+             "minimumRejections": 1,
+             "publishOnApproval": false
+            },
+            "state": 1,
+            "status": 0,
+            "statusAt": 1797546853000,
+            "users": [
+             {
+              "accountId": "712020:465bf50e-43bb-4c6d-a62d-daf05100c5c6",
+              "createdAt": 1797546853000,
+              "createdBy": "712020:465bf50e-43bb-4c6d-a62d-daf05100c5c6",
+              "status": 0
+             }
+            ]
+           },
+           "createdBy": "712020:465bf50e-43bb-4c6d-a62d-daf05100c5c6",
+           "createdAt": 1797546853000
+          }
+         },
+         {
+          "key": "node.9240667.page-9240667.approval.content.1",
+          "value": {
+           "nodeId": "page-9240667",
+           "version": 1,
+           "type": "approval.content",
+           "containerId": "9240667",
+           "data": {
+            "createdAt": 1797546833000,
+            "createdBy": "712020:465bf50e-43bb-4c6d-a62d-daf05100c5c6",
+            "events": [
+             {
+              "accountId": "712020:465bf50e-43bb-4c6d-a62d-daf05100c5c6",
+              "createdAt": 1797546833000,
+              "createdBy": "712020:465bf50e-43bb-4c6d-a62d-daf05100c5c6",
+              "status": 4
+             },
+             {
+              "accountId": "712020:465bf50e-43bb-4c6d-a62d-daf05100c5c6",
+              "authTokenUsed": false,
+              "createdAt": 1797546844000,
+              "createdBy": "712020:465bf50e-43bb-4c6d-a62d-daf05100c5c6",
+              "status": 1
+             },
+             {
+              "accountId": "system",
+              "comment": "Approval State Changed",
+              "createdAt": 1797546844000,
+              "createdBy": "system",
+              "status": 1
+             }
+            ],
+            "options": {
+             "minimumApprovers": 1,
+             "minimumRejections": 1,
+             "publishOnApproval": false
+            },
+            "state": 0,
+            "status": 1,
+            "statusAt": 1797546844000,
+            "users": [
+             {
+              "accountId": "712020:465bf50e-43bb-4c6d-a62d-daf05100c5c6",
+              "createdAt": 1797546833000,
+              "createdBy": "712020:465bf50e-43bb-4c6d-a62d-daf05100c5c6",
+              "respondedAt": 1797546844000,
+              "status": 1
+             }
+            ]
+           },
+           "createdBy": "712020:465bf50e-43bb-4c6d-a62d-daf05100c5c6",
+           "createdAt": 1797546844000
+          }
+         },
+         {
+          "key": "node.9240667.page-9240667.approval.content.0",
+          "value": {
+           "nodeId": "page-9240667",
+           "version": 0,
+           "type": "approval.content",
+           "containerId": "9240667",
+           "data": {
+            "createdAt": 1797546853000,
+            "createdBy": "712020:465bf50e-43bb-4c6d-a62d-daf05100c5c6",
+            "events": [
+             {
+              "accountId": "712020:465bf50e-43bb-4c6d-a62d-daf05100c5c6",
+              "createdAt": 1797546853000,
+              "createdBy": "712020:465bf50e-43bb-4c6d-a62d-daf05100c5c6",
+              "status": 0
+             }
+            ],
+            "options": {
+             "minimumApprovers": 1,
+             "minimumRejections": 1,
+             "publishOnApproval": false
+            },
+            "state": 1,
+            "status": 0,
+            "statusAt": 1797546853000,
+            "users": [
+             {
+              "accountId": "712020:465bf50e-43bb-4c6d-a62d-daf05100c5c6",
+              "createdAt": 1797546853000,
+              "createdBy": "712020:465bf50e-43bb-4c6d-a62d-daf05100c5c6",
+              "status": 0
+             }
+            ]
+           },
+           "createdBy": "712020:465bf50e-43bb-4c6d-a62d-daf05100c5c6",
+           "createdAt": 1797546853000
+          }
+         }
+        ]
+       }
+      }
+     }
+    },
+    "contextToken": {
+     "jwt": "eyJhbGciOiJS...<redacted>",
+     "expiresAt": "1797546948000"
+    },
+    "rateLimitProperties": {
+     "rateLimitRemaining": 99,
+     "rateLimitReset": 1797546855,
+     "rateLimitValue": 300
+    },
+    "errors": null
+   }
+  }
+ }
+}

@@ -1,0 +1,10 @@
+{
+ "ts": "20261217T222058Z",
+ "who": "a",
+ "method": "GET",
+ "path": "/v1/url/meta?url=https%3A//example.com/",
+ "status": 400,
+ "request_body": "<raw>",
+ "response_content_type": null,
+ "response_text": "{\"error\":\"Invalid URL\"}"
+}

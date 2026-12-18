@@ -1,0 +1,11 @@
+{
+ "ts": "20261217T204448Z",
+ "who": "b",
+ "site": "gogle0points",
+ "method": "GET",
+ "path": "/wiki/rest/api/space/BHREST214432",
+ "request_body": "<raw>",
+ "status": 404,
+ "content_type": "application/json",
+ "response_text": "{\"statusCode\":404,\"message\":\"org.springframework.web.server.ResponseStatusException: 404 NOT_FOUND \\\"No space found with key : BHREST214432\\\"\"}"
+}

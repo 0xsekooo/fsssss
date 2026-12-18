@@ -1,0 +1,15 @@
+{
+ "ts": "20261217T001435Z",
+ "who": "a",
+ "method": "POST",
+ "path": "/v1/diagram/tikz",
+ "status": 400,
+ "request_body": {
+  "diagram_source": "\\documentclass{standalone}\n\\usepackage{tikz}\n\\begin{document}\n\\immediate\\write18{echo BH_RCE_MARKER}\n\\begin{tikzpicture}\\draw (0,0) circle (1);\\end{tikzpicture}\n\\end{document}",
+  "diagram_type": "tikz",
+  "engine_version": "",
+  "dark_mode": false
+ },
+ "response_content_type": null,
+ "response_text": "{\"message\":\"TIKZ diagrams cannot use file I/O commands (\\\\input, \\\\lstinputlisting, \\\\openin, etc.) for security reasons\"}"
+}

@@ -1,0 +1,12 @@
+Source: Capable for Confluence suite 14.9.0 client bundle (local capture: js149/chunks/15233.aeaa9ab1.js)
+Retrieved: 2026-12-18T01:16:08Z
+---
+In-product collaborator permissions panel strings:
+"rights":{"title":"What collaborators can do","description":"Applies to everyone listed above. Save to apply.","groups":{"content":"Content and publishing","access":"Who can view the site","advanced":"Code, domains and AI"},"viewOnly":"Collaborators need the \"{{permission}}\" permission to change this. Ask a Confluence admin.","roleNoneGranted":"You're a collaborator on this site, but a Confluence admin hasn't given collaborators any permissions yet.","roleGranted":"You're a collaborator on this site. You can {{abilities}}. Confluence admins manage everything else."}
+"permissions":{"edit":{"label":"Edit the site","ability":"edit the site","description":"Site name, appearance, header links, footer, navigation, redirects, excluded labels and image alt text."},"publish":{"label":"Publish","ability":"publish","description":"Update the preview, publish it to the live site, discard a preview and cancel a publish."}, ... "takeOffline":{"label":"Take the site offline", ...}}
+
+Overview deployment action label:
+"overview.deployment.action.export" renders the Export button in the Deployment card next to Update.
+
+Client permission observability:
+listMyEditableSiteIds returned the site id for B while all 11 collaborator permissions were false (evidence/t2_relay/20261218T003715Z_zp2-b-editable-ids_b_200.json).

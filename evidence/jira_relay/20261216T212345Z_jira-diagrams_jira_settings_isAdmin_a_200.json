@@ -1,0 +1,52 @@
+{
+ "ts": "20261216T212345Z",
+ "who": "a",
+ "tag": "jira-diagrams_jira_settings_isAdmin",
+ "http_status": 200,
+ "template_path": "ai.available,accessor.shared.jwt.regular",
+ "request": {
+  "call": {
+   "functionKey": "rpc",
+   "payload": {
+    "type": "query",
+    "path": "diagrams.jira.settings.isAdmin",
+    "input": null,
+    "isBatchCall": false
+   }
+  },
+  "context": {
+   "cloudId": "e55b5a6d-274f-4b15-a4c1-35d3e335d6a4",
+   "localId": "ari:cloud:ecosystem::extension/47a4b2c7-0f3b-46d1-880b-f7289c76966c/ea6c9a04-c7d0-4946-bce2-3b6f98c6083d/static/jira-issue-markdown-7e4a1e58-1797381615340",
+   "environmentId": "ea6c9a04-c7d0-4946-bce2-3b6f98c6083d",
+   "environmentType": "PRODUCTION",
+   "moduleKey": "jira-issue-markdown",
+   "siteUrl": "https://numfusa.atlassian.net",
+   "appVersion": "4.7.0",
+   "extension": {
+    "issue": {
+     "key": "CRM-7",
+     "id": "10033",
+     "type": "Task",
+     "typeId": "10008"
+    },
+    "project": {
+     "id": "10001",
+     "key": "CRM",
+     "type": "software"
+    },
+    "type": "jira:issuePanel",
+    "jira": {
+     "isNewNavigation": true
+    }
+   }
+  },
+  "extensionId": "ari:cloud:ecosystem::extension/47a4b2c7-0f3b-46d1-880b-f7289c76966c/ea6c9a04-c7d0-4946-bce2-3b6f98c6083d/static/jira-issue-markdown"
+ },
+ "response_redacted": {
+  "result": {
+   "data": {
+    "isAdmin": false
+   }
+  }
+ }
+}

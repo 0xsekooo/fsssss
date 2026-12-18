@@ -1,0 +1,14 @@
+{
+ "ts": "20261217T001400Z",
+ "who": "a",
+ "method": "POST",
+ "path": "/v1/diagram/plantuml",
+ "status": 400,
+ "request_body": {
+  "source": "Alice -> Bob: hi",
+  "engineVersion": "",
+  "darkMode": false
+ },
+ "response_content_type": null,
+ "response_text": "{\"message\":\"diagram_source and diagram_type are required\"}"
+}

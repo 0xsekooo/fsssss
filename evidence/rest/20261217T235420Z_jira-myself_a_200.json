@@ -1,0 +1,8 @@
+{
+ "ts": "20261217T235420Z",
+ "who": "a",
+ "method": "GET",
+ "path": "/rest/api/3/myself",
+ "status": 200,
+ "response_text": "{\"self\":\"https://numfusa.atlassian.net/rest/api/3/user?accountId=712020:465bf50e-43bb-4c6d-a62d-daf05100c5c6\",\"accountId\":\"712020:465bf50e-43bb-4c6d-a62d-daf05100c5c6\",\"accountType\":\"atlassian\",\"emailAddress\":\"gogle0points@gmail.com\",\"avatarUrls\":{\"48x48\":\"https://secure.gravatar.com/avatar/f0b9e0b28bff3e610415c356d7b59ce1?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FGP-6.png\",\"24x24\":\"https://secure.gravatar.com/avatar/f0b9e0b28bff3e610415c356d7b59ce1?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FGP-6.png\",\"16x16\":\"https://secure.gravatar.com/avatar/f0b9e0b28bff3e610415c356d7b59ce1?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FGP-6.png\",\"32x32\":\"https://secure.gravatar.com/avatar/f0b9e0b28bff3e610415c356d7b59ce1?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FGP-6.png\"},\"displayName\":\"Google Points\",\"active\":true,\"timeZone\":\"Africa/Cairo\",\"locale\":\"en_US\",\"groups\":{\"size\":3,\"items\":[]},\"applicationRoles\":{\"size\":1,\"items\":[]},\"expand\":\"groups,applicationRoles\"}"
+}

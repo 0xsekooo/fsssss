@@ -1,0 +1,105 @@
+{
+ "gen_self_status": 200,
+ "gen_self_keys": [
+  "qrCodeUrl",
+  "secret",
+  "setupCompleted"
+ ],
+ "secret_charset_ok": true,
+ "otpauth_params": {
+  "issuer": "Capable Approval",
+  "secret": "<redacted>",
+  "algorithm": "SHA1",
+  "digits": "6",
+  "period": "30"
+ },
+ "url_secret_equals_returned": true,
+ "verify_no_acct": [
+  {
+   "off": -3,
+   "http": 200,
+   "valid": null,
+   "err": "Failed to verify TOTP token"
+  },
+  {
+   "off": -2,
+   "http": 200,
+   "valid": null,
+   "err": "Failed to verify TOTP token"
+  },
+  {
+   "off": -1,
+   "http": 200,
+   "valid": null,
+   "err": "Failed to verify TOTP token"
+  },
+  {
+   "off": 0,
+   "http": 200,
+   "valid": null,
+   "err": "Failed to verify TOTP token"
+  },
+  {
+   "off": 1,
+   "http": 200,
+   "valid": null,
+   "err": "Failed to verify TOTP token"
+  },
+  {
+   "off": 2,
+   "http": 200,
+   "valid": null,
+   "err": "Failed to verify TOTP token"
+  },
+  {
+   "off": 3,
+   "http": 200,
+   "valid": null,
+   "err": "Failed to verify TOTP token"
+  }
+ ],
+ "status_a_after": {
+  "result": {
+   "data": {
+    "setupCompleted": false,
+    "setupAt": null
+   }
+  }
+ },
+ "verify_with_acct": [
+  {
+   "off": -1,
+   "http": 200,
+   "valid": null,
+   "err": "Failed to verify TOTP token"
+  },
+  {
+   "off": 0,
+   "http": 200,
+   "valid": null,
+   "err": "Failed to verify TOTP token"
+  },
+  {
+   "off": 1,
+   "http": 200,
+   "valid": null,
+   "err": "Failed to verify TOTP token"
+  }
+ ],
+ "delete_A_by_B": {
+  "result": {
+   "data": {
+    "success": true,
+    "message": "TOTP secret deleted successfully"
+   }
+  }
+ },
+ "status_a_after_cleanup": {
+  "result": {
+   "data": {
+    "setupCompleted": false,
+    "setupAt": null
+   }
+  }
+ }
+}

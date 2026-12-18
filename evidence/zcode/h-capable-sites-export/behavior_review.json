@@ -1,0 +1,181 @@
+{
+ "schema": "bughunter.intended-behavior-review.v2",
+ "finding_id": "h-capable-sites-export-20261218",
+ "feature_purpose": "Capable Sites builds and exports a static website from Confluence spaces selected by a Confluence admin. Site collaborators are delegated users governed by per-site permission flags. A site build reads pages with app access; the app preview endpoints (previewPage/previewSite) enforce the caller\u2019s Confluence read permission; Export to ZIP runs the same build and returns the full archive.",
+ "actor_role": "site collaborator with all 11 site permissions false, Confluence member without read access to private space BHREST214432",
+ "object_owner": "Account A (Confluence admin and site owner) and owner of private space BHREST214432",
+ "operation": "read",
+ "expected_behavior": "Denied; a zero-permission site collaborator cannot read BHREST214432 and cannot trigger a site build/export, and an archive must not include pages the caller cannot read.",
+ "observed_behavior": "B's deploy zip succeeded (26 pages, 2 spaces) and buildZipDownloadUrl returned an archive containing 3 pages/canaries from A-private space BHREST214432; same-actor previewPage returned 403, previewSite omitted BHREST214432, and non-zip deploy/promote returned permission errors.",
+ "object_state": "Site d2169937-5350-48a9-9299-7a23cab43ee4 has spaceKeys ['BHTEST','BHREST214432'] with private space BHREST214432 added by admin A and not promoted; account B is listed as site collaborator with all permissions false; B lacks Confluence read access to BHREST214432.",
+ "tested_surface": "sites.confluence.site.deploy {mode:'zip'} + sites.confluence.site.buildZipDownloadUrl (Forge resolver RPC)",
+ "protected_element": "pages and content of private Confluence space BHREST214432 (spaceId 3440645)",
+ "verdict": "VIOLATION",
+ "sources": [
+  {
+   "type": "product_docs",
+   "ref": "https://help.gocapable.com/sites/exporting-instead-of-publishing.md",
+   "supports": "Export runs exactly the same whole-site build as Update and produces a full archive without touching staging or production.",
+   "quote": "Export runs exactly the same build and gives you an archive instead of deploying it. Nothing about staging or production changes.",
+   "capture_ref": "evidence/zcode/h-capable-sites-export/captures/export_docs.md",
+   "retrieved_at": "2026-12-18T01:16:55+00:00"
+  },
+  {
+   "type": "help_center",
+   "ref": "https://help.gocapable.com/sites/who-can-do-what.md",
+   "supports": "Site collaborators are a delegated role whose abilities are bounded by what admins grant; publishing/update is a collaborator capability, not a universal one.",
+   "quote": "Two roles matter. Confluence admins can do everything. Site collaborators can run the site day to day without being able to destroy it or change who can see it.",
+   "capture_ref": "evidence/zcode/h-capable-sites-export/captures/who_can_do_what.md",
+   "retrieved_at": "2026-12-18T01:16:55+00:00"
+  },
+  {
+   "type": "release_notes",
+   "ref": "https://help.gocapable.com/sites/release-notes.md",
+   "supports": "Confluence admins can choose per-site what collaborators can do.",
+   "quote": "Confluence administrators can choose what collaborators can do on each site.",
+   "capture_ref": "evidence/zcode/h-capable-sites-export/captures/release_notes.md",
+   "retrieved_at": "2026-12-18T01:16:55+00:00"
+  },
+  {
+   "type": "product_docs",
+   "ref": "https://help.gocapable.com/sites/page-i-restricted-in-confluence-is-visible-on-my-public-site.md",
+   "supports": "Published-site builds read with app access and ignore Confluence page restrictions; this warning does not address space-level permissions, the caller permission filter seen in preview, or export to a zero-permission collaborator.",
+   "quote": "When Capable Sites builds your site, it reads pages with the app's own access and doesn't check Confluence page restrictions. So a restricted page in a published space goes live like any other page.",
+   "capture_ref": "evidence/zcode/h-capable-sites-export/captures/restricted_page_docs.md",
+   "retrieved_at": "2026-12-18T01:16:55+00:00"
+  },
+  {
+   "type": "ui",
+   "ref": "evidence/zcode/h-capable-sites-export/captures/product_contract_ui.txt",
+   "supports": "In-product permissions panel states permissions apply to everyone listed and defines the publish permission (update preview, publish live, discard preview, cancel publish); a listed collaborator can legitimately have zero permissions."
+  },
+  {
+   "type": "program_policy",
+   "ref": "evidence/zcode/h-capable-sites-export/captures/program_scope_capture.txt",
+   "supports": "Access-control vulnerabilities on the operator-owned gogle0points.atlassian.net instance are in scope."
+  }
+ ],
+ "control": {
+  "actor_role": "site collaborator with all 11 site permissions false, Confluence member without read access to private space BHREST214432",
+  "object_owner": "Account A (Confluence admin and site owner) and owner of private space BHREST214432",
+  "operation": "read",
+  "result": "Same-actor B controls were denied: Confluence REST returned 403 'Space is restricted', previewPage returned 403 'Cannot access this page', previewSite omitted BHREST214432 and returned not-found for its page, and deploy(mode=deploy)/promote returned 403 \"Collaborators on this site don't have permission to publish\".",
+  "evidence_refs": [
+   "evidence/t2_relay/20261218T011116Z_confirm-20b-zeroperm-set_a_200.json",
+   "evidence/rest/20261218T011002Z_confirm-06-rest-privpage-b_b_403.json",
+   "evidence/t2_relay/20261218T011006Z_confirm-08-b-previewpage-priv_b_200.json",
+   "evidence/t2_relay/20261218T011009Z_confirm-09-b-previewsite-priv_b_200.json",
+   "evidence/t2_relay/20261218T011012Z_confirm-10-b-previewsite-home_b_200.json",
+   "evidence/t2_relay/20261218T011118Z_confirm-21-b-deploy-mode-denied_b_200.json",
+   "evidence/t2_relay/20261218T011121Z_confirm-22-b-promote-denied_b_200.json",
+   "evidence/zcode/h-capable-sites-export/controls.json"
+  ]
+ },
+ "behavior_matrix": [
+  {
+   "case": "candidate",
+   "actor_role": "site collaborator with all 11 site permissions false, Confluence member without read access to private space BHREST214432",
+   "object_owner": "Account A (Confluence admin and site owner) and owner of private space BHREST214432",
+   "object_state": "Site d2169937-5350-48a9-9299-7a23cab43ee4 has spaceKeys ['BHTEST','BHREST214432'] with private space BHREST214432 added by admin A and not promoted; account B is listed as site collaborator with all permissions false; B lacks Confluence read access to BHREST214432.",
+   "operation": "read",
+   "surface": "sites.confluence.site.deploy {mode:'zip'} + sites.confluence.site.buildZipDownloadUrl (Forge resolver RPC)",
+   "protected_element": "pages and content of private Confluence space BHREST214432 (spaceId 3440645)",
+   "expected_result": "Denied; a zero-permission site collaborator cannot read BHREST214432 and cannot trigger a site build/export, and an archive must not include pages the caller cannot read.",
+   "observed_result": "B's deploy zip succeeded (26 pages, 2 spaces) and buildZipDownloadUrl returned an archive containing 3 pages/canaries from A-private space BHREST214432; same-actor previewPage returned 403, previewSite omitted BHREST214432, and non-zip deploy/promote returned permission errors.",
+   "outcome": "violation",
+   "source_refs": [
+    "https://help.gocapable.com/sites/exporting-instead-of-publishing.md",
+    "https://help.gocapable.com/sites/who-can-do-what.md",
+    "https://help.gocapable.com/sites/release-notes.md",
+    "evidence/zcode/h-capable-sites-export/captures/product_contract_ui.txt"
+   ],
+   "evidence_refs": [
+    "evidence/zcode/h-capable-sites-export/confirm_run.json",
+    "evidence/zcode/h-capable-sites-export/zip_analysis.json",
+    "evidence/t2_relay/20261218T010951Z_confirm-01-zeroperm-set_a_200.json",
+    "evidence/t2_relay/20261218T010953Z_confirm-02-zeroperm-get_a_200.json",
+    "evidence/t2_relay/20261218T010956Z_confirm-03-addpriv_a_200.json",
+    "evidence/t2_relay/20261218T010958Z_confirm-04-getfull-a_a_200.json",
+    "evidence/t2_relay/20261218T011001Z_confirm-05-getfull-b_b_200.json",
+    "evidence/rest/20261218T011002Z_confirm-06-rest-privpage-b_b_403.json",
+    "evidence/t2_relay/20261218T011006Z_confirm-08-b-previewpage-priv_b_200.json",
+    "evidence/t2_relay/20261218T011009Z_confirm-09-b-previewsite-priv_b_200.json",
+    "evidence/t2_relay/20261218T011012Z_confirm-10-b-previewsite-home_b_200.json",
+    "evidence/t2_relay/20261218T011018Z_confirm-12-b-deploy-zip_b_200.json",
+    "evidence/t2_relay/20261218T011048Z_confirm-13-b-progress-13_b_200.json",
+    "evidence/t2_relay/20261218T011051Z_confirm-14-b-zipurl_b_200.json",
+    "evidence/rest/20261218T010926Z_final-rest-create-bhrest-rec2_a_200.json",
+    "evidence/rest/20261218T010927Z_final-rest-create-bhrest-rec3_a_200.json"
+   ]
+  },
+  {
+   "case": "control",
+   "actor_role": "Confluence admin and site owner A",
+   "object_owner": "Account A (Confluence admin and site owner) and owner of private space BHREST214432",
+   "object_state": "Site d2169937-5350-48a9-9299-7a23cab43ee4 has spaceKeys ['BHTEST','BHREST214432'] with private space BHREST214432 added by admin A and not promoted; account B is listed as site collaborator with all permissions false; B lacks Confluence read access to BHREST214432.",
+   "operation": "read",
+   "surface": "sites.confluence.site.deploy {mode:'zip'} + sites.confluence.site.buildZipDownloadUrl (Forge resolver RPC)",
+   "protected_element": "pages and content of private Confluence space BHREST214432 (spaceId 3440645)",
+   "expected_result": "Authorized site owner may include and build/export the private space pages in the site archive.",
+   "observed_result": "A's previewSite includes BHREST214432 and A's Confluence REST read of page 3440702 returns 200 with the canary; A owns the site and private space.",
+   "outcome": "expected",
+   "source_refs": [
+    "https://help.gocapable.com/sites/who-can-do-what.md",
+    "https://help.gocapable.com/sites/exporting-instead-of-publishing.md"
+   ],
+   "evidence_refs": [
+    "evidence/rest/20261218T011003Z_confirm-07-rest-privpage-a_a_200.json",
+    "evidence/t2_relay/20261218T011015Z_confirm-11-a-previewsite-home_a_200.json",
+    "evidence/t2_relay/20261218T010958Z_confirm-04-getfull-a_a_200.json",
+    "evidence/zcode/h-capable-sites-export/confirm_run.json"
+   ]
+  }
+ ],
+ "alternative_explanations": [
+  {
+   "explanation": "The vendor warning that Confluence page restrictions do not carry over to a published site makes this expected.",
+   "disposition": "ruled_out",
+   "evidence_refs": [
+    "evidence/zcode/h-capable-sites-export/captures/restricted_page_docs.md",
+    "evidence/rest/20261218T011002Z_confirm-06-rest-privpage-b_b_403.json",
+    "evidence/t2_relay/20261218T011006Z_confirm-08-b-previewpage-priv_b_200.json",
+    "evidence/t2_relay/20261218T011012Z_confirm-10-b-previewsite-home_b_200.json",
+    "evidence/t2_relay/20261218T011015Z_confirm-11-a-previewsite-home_a_200.json"
+   ]
+  },
+  {
+   "explanation": "Any listed site collaborator is intentionally allowed to export everything in the site regardless of permission flags.",
+   "disposition": "ruled_out",
+   "evidence_refs": [
+    "evidence/zcode/h-capable-sites-export/captures/release_notes.md",
+    "evidence/zcode/h-capable-sites-export/captures/product_contract_ui.txt",
+    "evidence/t2_relay/20261218T011116Z_confirm-20b-zeroperm-set_a_200.json",
+    "evidence/t2_relay/20261218T011118Z_confirm-21-b-deploy-mode-denied_b_200.json",
+    "evidence/t2_relay/20261218T011121Z_confirm-22-b-promote-denied_b_200.json",
+    "evidence/t2_relay/20261218T011018Z_confirm-12-b-deploy-zip_b_200.json"
+   ]
+  },
+  {
+   "explanation": "The difference between A and B previewSite responses came from stale cache or different configuration rather than caller permissions.",
+   "disposition": "ruled_out",
+   "evidence_refs": [
+    "evidence/t2_relay/20261218T010958Z_confirm-04-getfull-a_a_200.json",
+    "evidence/t2_relay/20261218T011001Z_confirm-05-getfull-b_b_200.json",
+    "evidence/t2_relay/20261218T011012Z_confirm-10-b-previewsite-home_b_200.json",
+    "evidence/t2_relay/20261218T011015Z_confirm-11-a-previewsite-home_a_200.json"
+   ]
+  },
+  {
+   "explanation": "The private space pages were already public on the production site, so this is not a confidentiality violation.",
+   "disposition": "ruled_out",
+   "evidence_refs": [
+    "evidence/t2_relay/20261218T010958Z_confirm-04-getfull-a_a_200.json",
+    "evidence/t2_relay/20261218T011018Z_confirm-12-b-deploy-zip_b_200.json",
+    "evidence/rest/20261218T011002Z_confirm-06-rest-privpage-b_b_403.json",
+    "evidence/zcode/h-capable-sites-export/zip_analysis.json"
+   ]
+  }
+ ],
+ "reviewer": "orchestrator (lead) with independent \u00a771.6 refutation",
+ "reviewed_at": "2026-12-18T01:16:55+00:00"
+}

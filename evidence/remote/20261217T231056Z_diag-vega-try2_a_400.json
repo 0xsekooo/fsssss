@@ -1,0 +1,15 @@
+{
+ "ts": "20261217T231056Z",
+ "who": "a",
+ "method": "POST",
+ "path": "/v1/diagram/vegalite",
+ "status": 400,
+ "request_body": {
+  "diagram_source": "{\"$schema\": \"https://vega.github.io/schema/vega/v5.json\", \"width\": 120, \"height\": 40, \"marks\": [{\"type\": \"text\", \"encode\": {\"enter\": {\"text\": {\"value\": \"BH_VEGA_OK\"}}}}]}",
+  "diagram_type": "vegalite",
+  "engine_version": "",
+  "dark_mode": false
+ },
+ "response_content_type": null,
+ "response_text": "Error 400: Error: Invalid specification {\"$schema\":\"https://vega.github.io/schema/vega/v5.json\",\"height\":40,\"marks\":[{\"encode\":{\"enter\":{\"text\":{\"value\":\"BH_VEGA_OK\"}}},\"type\":\"text\"}],\"width\":120}. Make sure the specification includes at least one of the following properties: \"mark\", \"layer\", \"facet\", \"hconcat\", \"vconcat\", \"concat\", or \"repeat\". (exit code 1)"
+}

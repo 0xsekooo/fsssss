@@ -1,0 +1,11 @@
+{
+ "ts": "20261217T204445Z",
+ "who": "a",
+ "site": "gogle0points",
+ "method": "GET",
+ "path": "/wiki/rest/api/space/BHREST214432",
+ "request_body": "<raw>",
+ "status": 200,
+ "content_type": "application/json",
+ "response_text": "{\"id\":3440645,\"ari\":\"ari:cloud:confluence:9476e477-625b-48ff-97cb-8ab376cb4575:space/3440645\",\"key\":\"BHREST214432\",\"alias\":\"BHREST214432\",\"name\":\"BH Restricted Space BHREST214432\",\"type\":\"global\",\"status\":\"current\",\"_expandable\":{\"settings\":\"/rest/api/space/BHREST214432/settings\",\"metadata\":\"\",\"identifiers\":\"\",\"roles\":\"\",\"icon\":\"\",\"typeSettings\":\"\",\"description\":\"\",\"history\":\"\",\"operations\":\"\",\"lookAndFeel\":\"/rest/api/settings/lookandfeel?spaceKey=BHREST214432\",\"permissions\":\"\",\"theme\":\"/rest/api/space/BHREST214432/theme\",\"homepage\":\"/rest/api/content/3440702\"},\"_links\":{\"context\":\"/wiki\",\"self\":\"https://gogle0points.atlassian.net/wiki/rest/api/space/BHREST214432\",\"collection\":\"/rest/api/space\",\"webui\":\"/spaces/BHREST214432\",\"base\":\"https://gogle0points.atlassian.net/wiki\"}}"
+}

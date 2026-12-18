@@ -1,0 +1,109 @@
+{
+ "htmljs": {
+  "title": "BH ADF HTML JS 215423 - BH Cross Instance Test - Confluence",
+  "frames": [
+   {
+    "i": 0,
+    "url": "https://gogle0points.atlassian.net/wiki/spaces/BHTEST/pages/3538964/BH+ADF+HTML+JS+215423",
+    "sandbox": null,
+    "title": "BH ADF HTML JS 215423 - BH Cross Instance Test - Confluence",
+    "body_attrs": "id=com-atlassian-confluence;class=theme-default dashboard aui-layout aui-theme-default;data-aui-version=7.10.6",
+    "bodytxt": "Skip to:\nTop Bar\nSidebar\nMain Content\nCollapse sidebar\nSwitch sites or apps\nConfluence\nCreate\n7 Notifications\n7\nHelp\nnumfusa@gmail.com\nFor you\nRecent\nStarred\nSpaces\nApps\nBH Cross Instance Test\nMore ac"
+   },
+   {
+    "i": 1,
+    "url": "https://1e5zvpg-2duuij3rn7-2ooo1dwy07--152s8m6-g4ldd5gwi-1l6t13hjoo.cdn.prod.atlassian-dev.net/940ba09e-2961-4460-b5d2-92bc1d4754e8/a4748ec2-e494-4e79-8df6-4bef",
+    "sandbox": "allow-downloads allow-forms allow-modals allow-pointer-lock allow-same-origin allow-scripts",
+    "title": "Confluence Suite Client",
+    "body_attrs": "style=background-color: transparent; height: auto; overflow-y: hidden;",
+    "bodytxt": ""
+   },
+   {
+    "i": 2,
+    "url": "about:srcdoc",
+    "sandbox": "allow-scripts",
+    "title": "BH_JS_EXEC",
+    "body_attrs": "data-bhjs=1",
+    "bodytxt": "ADF_JS_CANARY_215423"
+   }
+  ],
+  "dom_attrs": {
+   "bhjs": null,
+   "bhxss": null,
+   "bhscript": null,
+   "bodybhjs": null
+  },
+  "canary_dom": {
+   "md": false,
+   "bh": false,
+   "js": false,
+   "xss": false
+  }
+ },
+ "md": {
+  "title": "BH ADF Markdown 215528 - BH Cross Instance Test - Confluence",
+  "frames": [
+   {
+    "i": 0,
+    "url": "https://gogle0points.atlassian.net/wiki/spaces/BHTEST/pages/3571717/BH+ADF+Markdown+215528",
+    "sandbox": null,
+    "title": "BH ADF Markdown 215528 - BH Cross Instance Test - Confluence",
+    "body_attrs": "id=com-atlassian-confluence;class=theme-default dashboard aui-layout aui-theme-default;data-aui-version=7.10.6",
+    "bodytxt": "Skip to:\nTop Bar\nSidebar\nMain Content\nCollapse sidebar\nSwitch sites or apps\nConfluence\nCreate\n7 Notifications\n7\nHelp\nnumfusa@gmail.com\nFor you\nRecent\nStarred\nSpaces\nApps\nBH Cross Instance Test\nMore ac"
+   },
+   {
+    "i": 1,
+    "url": "https://1e5zvpg-2duuij3rn7-2ooo1dwy07--152s8m6-g4ldd5gwi-1l6t13hjoo.cdn.prod.atlassian-dev.net/940ba09e-2961-4460-b5d2-92bc1d4754e8/a4748ec2-e494-4e79-8df6-4bef",
+    "sandbox": "allow-downloads allow-forms allow-modals allow-pointer-lock allow-same-origin allow-scripts",
+    "title": "Confluence Suite Client",
+    "body_attrs": "style=background-color: transparent; height: auto; overflow-y: hidden;",
+    "bodytxt": "Empty markdown document\n\nChoose from a URL, blank document, or a pre-designed template\n\nSelect source"
+   }
+  ],
+  "dom_attrs": {
+   "bhjs": null,
+   "bhxss": null,
+   "bhscript": null,
+   "bodybhjs": null
+  },
+  "canary_dom": {
+   "md": false,
+   "bh": false,
+   "js": false,
+   "xss": false
+  }
+ },
+ "html": {
+  "title": "BH ADF HTML Macro 215404 - BH Cross Instance Test - Confluence",
+  "frames": [
+   {
+    "i": 0,
+    "url": "https://gogle0points.atlassian.net/wiki/spaces/BHTEST/pages/3178525/BH+ADF+HTML+Macro+215404",
+    "sandbox": null,
+    "title": "BH ADF HTML Macro 215404 - BH Cross Instance Test - Confluence",
+    "body_attrs": "id=com-atlassian-confluence;class=theme-default dashboard aui-layout aui-theme-default;data-aui-version=7.10.6",
+    "bodytxt": "Skip to:\nTop Bar\nSidebar\nMain Content\nCollapse sidebar\nSwitch sites or apps\nConfluence\nCreate\n7 Notifications\n7\nHelp\nnumfusa@gmail.com\nFor you\nRecent\nStarred\nSpaces\nApps\nBH Cross Instance Test\nMore ac"
+   },
+   {
+    "i": 1,
+    "url": "https://1e5zvpg-2duuij3rn7-2ooo1dwy07--152s8m6-g4ldd5gwi-1l6t13hjoo.cdn.prod.atlassian-dev.net/940ba09e-2961-4460-b5d2-92bc1d4754e8/a4748ec2-e494-4e79-8df6-4bef",
+    "sandbox": "allow-downloads allow-forms allow-modals allow-pointer-lock allow-same-origin allow-scripts",
+    "title": "Confluence Suite Client",
+    "body_attrs": "style=background-color: transparent; height: auto; overflow-y: hidden;",
+    "bodytxt": ""
+   }
+  ],
+  "dom_attrs": {
+   "bhjs": null,
+   "bhxss": null,
+   "bhscript": null,
+   "bodybhjs": null
+  },
+  "canary_dom": {
+   "md": false,
+   "bh": true,
+   "js": false,
+   "xss": false
+  }
+ }
+}

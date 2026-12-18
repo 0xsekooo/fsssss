@@ -1,0 +1,11 @@
+{
+ "ts": "20261218T004737Z",
+ "who": "a",
+ "site": "numfusa",
+ "method": "GET",
+ "path": "/wiki/rest/api/content/9633794?expand=body.storage,restrictions",
+ "request_body": "<raw>",
+ "status": 200,
+ "content_type": "application/json",
+ "response_text": "{\"id\":\"9633794\",\"type\":\"page\",\"ari\":\"ari:cloud:confluence:e55b5a6d-274f-4b15-a4c1-35d3e335d6a4:page/9633794\",\"base64EncodedAri\":\"YXJpOmNsb3VkOmNvbmZsdWVuY2U6ZTU1YjVhNmQtMjc0Zi00YjE1LWE0YzEtMzVkM2UzMzVkNmE0OmNvbnRlbnQvOTYzMzc5NA==\",\"status\":\"current\",\"title\":\"BH SD ReadOnly 550754\",\"macroRenderedOutput\":{},\"body\":{\"storage\":{\"value\":\"<p>RO_EDIT_CANARY_550754</p>\",\"representation\":\"storage\",\"embeddedContent\":[],\"_expandable\":{\"content\":\"/rest/api/content/9633794\"}},\"_expandable\":{\"editor\":\"\",\"atlas_doc_format\":\"\",\"view\":\"\",\"export_view\":\"\",\"styled_view\":\"\",\"markdown\":\"\",\"dynamic\":\"\",\"editor2\":\"\",\"anonymous_export_view\":\"\"}},\"extensions\":{\"position\":11999},\"restrictions\":{\"_expandable\":{\"read\":\"\",\"update\":\"\"},\"_links\":{\"self\":\"https://numfusa.atlassian.net/wiki/rest/api/content/9633794/restriction/byOperation\"}},\"_expandable\":{\"container\":\"/rest/api/space/SD\",\"metadata\":\"\",\"history\":\"/rest/api/content/9633794/history\",\"version\":\"\",\"descendants\":\"/rest/api/content/9633794/descendant\",\"space\":\"/rest/api/space/SD\",\"childTypes\":\"\",\"schedulePublishInfo\":\"\",\"operations\":\"\",\"schedulePublishDate\":\"\",\"children\":\"/rest/api/content/9633794/child\",\"ancestors\":\"\",\"draftVersion\":\"\"},\"_links\":{\"editui\":\"/spaces/SD/pages/edit-v2/9633794\",\"webui\":\"/spaces/SD/pages/9633794/BH+SD+ReadOnly+550754\",\"edituiv2\":\"/spaces/SD/pages/edit-v2/9633794\",\"context\":\"/wiki\",\"self\":\"https://numfusa.atlassian.net/wiki/rest/api/content/9633794\",\"tinyui\":\"/x/AgCT\",\"collection\":\"/rest/api/content\",\"base\":\"https://numfusa.atlassian.net/wiki\"}}"
+}

@@ -1,0 +1,2 @@
+Error 400: Unable to load data from an URL: Kroki does not load external resources in Vega and Vega-Lite diagrams.
+Please include your data set as 'values'. (exit code 13)

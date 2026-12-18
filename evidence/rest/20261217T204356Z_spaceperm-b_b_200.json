@@ -1,0 +1,11 @@
+{
+ "ts": "20261217T204356Z",
+ "who": "b",
+ "site": "gogle0points",
+ "method": "GET",
+ "path": "/wiki/rest/api/space/BHP60822",
+ "request_body": "<raw>",
+ "status": 200,
+ "content_type": "application/json",
+ "response_text": "{\"id\":1540375,\"ari\":\"ari:cloud:confluence:9476e477-625b-48ff-97cb-8ab376cb4575:space/1540375\",\"key\":\"BHP60822\",\"alias\":\"BHP60822\",\"name\":\"BH Private Space BHP60822\",\"type\":\"global\",\"status\":\"current\",\"_expandable\":{\"settings\":\"/rest/api/space/BHP60822/settings\",\"metadata\":\"\",\"identifiers\":\"\",\"roles\":\"\",\"icon\":\"\",\"typeSettings\":\"\",\"description\":\"\",\"history\":\"\",\"operations\":\"\",\"lookAndFeel\":\"/rest/api/settings/lookandfeel?spaceKey=BHP60822\",\"permissions\":\"\",\"theme\":\"/rest/api/space/BHP60822/theme\",\"homepage\":\"/rest/api/content/1540614\"},\"_links\":{\"context\":\"/wiki\",\"self\":\"https://gogle0points.atlassian.net/wiki/rest/api/space/BHP60822\",\"collection\":\"/rest/api/space\",\"webui\":\"/spaces/BHP60822\",\"base\":\"https://gogle0points.atlassian.net/wiki\"}}"
+}

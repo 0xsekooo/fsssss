@@ -1,0 +1,11 @@
+{
+ "ts": "20261217T212230Z",
+ "who": "b",
+ "site": "gogle0points",
+ "method": "GET",
+ "path": "/wiki/rest/api/space/BHBPRIV222216",
+ "request_body": "<raw>",
+ "status": 200,
+ "content_type": "application/json",
+ "response_text": "{\"id\":3309580,\"ari\":\"ari:cloud:confluence:9476e477-625b-48ff-97cb-8ab376cb4575:space/3309580\",\"key\":\"BHBPRIV222216\",\"alias\":\"BHBPRIV222216\",\"name\":\"BH B Private BHBPRIV222216\",\"type\":\"global\",\"status\":\"current\",\"_expandable\":{\"settings\":\"/rest/api/space/BHBPRIV222216/settings\",\"metadata\":\"\",\"identifiers\":\"\",\"roles\":\"\",\"icon\":\"\",\"typeSettings\":\"\",\"description\":\"\",\"history\":\"\",\"operations\":\"\",\"lookAndFeel\":\"/rest/api/settings/lookandfeel?spaceKey=BHBPRIV222216\",\"permissions\":\"\",\"theme\":\"/rest/api/space/BHBPRIV222216/theme\",\"homepage\":\"/rest/api/content/3309771\"},\"_links\":{\"context\":\"/wiki\",\"self\":\"https://gogle0points.atlassian.net/wiki/rest/api/space/BHBPRIV222216\",\"collection\":\"/rest/api/space\",\"webui\":\"/spaces/BHBPRIV222216\",\"base\":\"https://gogle0points.atlassian.net/wiki\"}}"
+}

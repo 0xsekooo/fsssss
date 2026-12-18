@@ -1,0 +1,32 @@
+request_id: cap-zip-progress-1
+method: POST
+url: https://gogle0points.atlassian.net/gateway/api/graphql/pq/17357ad13472c97d7073c2a1eb4b600d98011b17893ba0a316e9e5de283bfc82?operation=useInvokeExtensionRelayMutation
+identity_context: B — site collaborator on gogle0points.atlassian.net, all 11 site permissions false (Confluence member; no read access to BHREST214432)
+request_description: sites.confluence.site.deployProgress {siteId:"d2169937-5350-48a9-9299-7a23cab43ee4", processId:"589912e1-7b62-4c2c-88c3-03b2266bc74c"} with B
+response_status: 200
+--- response body (redacted) ---
+{
+ "result": {
+  "data": {
+   "processId": "589912e1-7b62-4c2c-88c3-03b2266bc74c",
+   "siteId": "d2169937-5350-48a9-9299-7a23cab43ee4",
+   "status": "success",
+   "mode": "zip",
+   "totalPages": 26,
+   "processedPages": 26,
+   "completedSpaces": 2,
+   "totalSpaces": 2,
+   "errors": [],
+   "downloadUrl": "<signed S3 URL redacted; path sites/bhsite460148/_builds/589912e1-7b62-4c2c-88c3-03b2266bc74c.zip>",
+   "startedAt": "2026-12-18T01:10:17.973Z",
+   "updatedAt": "2026-12-18T01:10:46.892Z",
+   "finishedAt": "2026-12-18T01:10:46.892Z",
+   "items": {
+    "total": 2,
+    "processed": 2,
+    "success": 2,
+    "failed": 0
+   }
+  }
+ }
+}

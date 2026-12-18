@@ -1,0 +1,76 @@
+{
+ "ts": "20261215T235807Z",
+ "who": "a",
+ "tag": "ga-a-authz-resolve",
+ "http_status": 200,
+ "request": {
+  "operationName": "useInvokeExtensionRelayMutation",
+  "variables": {
+   "input": {
+    "contextIds": [
+     "ari:cloud:confluence:e55b5a6d-274f-4b15-a4c1-35d3e335d6a4:workspace/33a43f51-7a15-4f7c-8e10-9e0c903d75f9"
+    ],
+    "extensionId": "ari:cloud:ecosystem::extension/185e4c1e-9a04-4fcb-8bff-db50509b5e65/755b5111-87f4-42df-9fc6-655212556f3b/static/conf-ga-reports",
+    "payload": {
+     "call": {
+      "functionKey": "rpc",
+      "payload": {
+       "type": "mutation",
+       "path": "analytics.confluence.secrets.resolve",
+       "input": {
+        "secretName": "BH_TEST_SECRET"
+       },
+       "isBatchCall": false
+      }
+     },
+     "context": {
+      "appVersion": "6.0.0",
+      "environmentId": "755b5111-87f4-42df-9fc6-655212556f3b",
+      "environmentType": "PRODUCTION",
+      "siteUrl": "https://numfusa.atlassian.net",
+      "extension": {
+       "type": "confluence:globalPage"
+      },
+      "localId": "ari-cloud-ecosystem--extension-185e4c1e-9a04-4fcb-8bff-db50509b5e65-755b5111-87f4-42df-9fc6-655212556f3b-static-conf-ga-reports",
+      "moduleKey": "conf-ga-reports",
+      "type": "confluence:globalPage",
+      "macro": null,
+      "accountId": "712020:465bf50e-43bb-4c6d-a62d-daf05100c5c6"
+     },
+     "contextToken": "eyJhbGciOiJS...<redacted>"
+    },
+    "entryPoint": "resolver"
+   }
+  }
+ },
+ "response_redacted": {
+  "data": {
+   "invokeExtension": {
+    "success": true,
+    "response": {
+     "body": {
+      "error": {
+       "message": "Confluence admin permissions required",
+       "code": -32003,
+       "data": {
+        "code": "FORBIDDEN",
+        "httpStatus": 403,
+        "path": "analytics.confluence.secrets.resolve"
+       }
+      }
+     }
+    },
+    "contextToken": {
+     "jwt": "eyJhbGciOiJS...<redacted>",
+     "expiresAt": "1797379589000"
+    },
+    "rateLimitProperties": {
+     "rateLimitRemaining": 99,
+     "rateLimitReset": 1797379086,
+     "rateLimitValue": 300
+    },
+    "errors": null
+   }
+  }
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "ts": "20261218T000304Z",
+ "siteId": "d2169937-5350-48a9-9299-7a23cab43ee4",
+ "actor": "B (site collaborator edit+publish, NOT a member of BHREST214432)",
+ "canary": "BH_PRIVATE_CANARY_7c41d9",
+ "space": "BHREST214432",
+ "page": "3440702",
+ "previewSite_has_canary": false,
+ "previewPage_status": null,
+ "zip_bytes": 200374,
+ "zip_sha256": "69595e95320159de369d750954b61525ece49a50dcc79bee6cac86b6b557e5e2",
+ "zip_file_count": 92,
+ "zip_canary_count": 2,
+ "zip_related_files": [
+  "bh-cross-instance-test/bh-restricted-t2-1797460722.html",
+  "bh-cross-instance-test/bh-restricted-t2-1797460722.md",
+  "bh-cross-instance-test/bh-t2-restricted-probe-213913.html",
+  "bh-cross-instance-test/bh-t2-restricted-probe-213913.md",
+  "bh-restricted-space-bhrest214432.html",
+  "bh-restricted-space-bhrest214432/index.html",
+  "bh-restricted-space-bhrest214432/index.md",
+  "bh-restricted-space-bhrest214432/sitemap.xml",
+  "images/space-BHREST214432.png",
+  "resources/bh-cross-instance-test/bh-restricted-t2-1797460722.json",
+  "resources/bh-cross-instance-test/bh-t2-restricted-probe-213913.json",
+  "resources/bh-restricted-space-bhrest214432/index.json"
+ ],
+ "processId": "208c6c57-7871-4bd9-a2b2-13c086aa8705"
+}

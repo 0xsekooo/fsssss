@@ -1,0 +1,16 @@
+{
+  "schema_version": "bughunter.workspace.v1",
+  "hunt_id": "hunt-20261215",
+  "program": "capable",
+  "root": "/root/bughunt/capable/hunts/hunt-20261215",
+  "scope_fingerprint": "ef5a0220a058ce261664b11fffea3d7f46953432879328572f86507f940c7cab",
+  "status": "suspended",
+  "objective": {
+    "kind": "p1p2p3-until-found",
+    "status": "OPEN"
+  },
+  "next_action": "Continue hunt for a new P1/P2/P3 per standing objective; candidate confirmed P3 is recorded as h-capable-sites-export-20261218; no further work on this finding unless report draft/submission or platform feedback.",
+  "created_at": "2026-12-15T20:40:42+00:00",
+  "writer": "hunt_workspace.py",
+  "last_checkpoint": "session-20261218-confirmed"
+}

@@ -1,0 +1,15 @@
+{
+ "ts": "20261217T001436Z",
+ "who": "a",
+ "method": "POST",
+ "path": "/v1/diagram/tikz",
+ "status": 400,
+ "request_body": {
+  "diagram_source": "\\documentclass{standalone}\n\\usepackage{tikz}\n\\begin{document}\n\\csname write18\\endcsname{echo BH_RCE_MARKER}\n\\begin{tikzpicture}\\draw (0,0) circle (1);\\end{tikzpicture}\n\\end{document}",
+  "diagram_type": "tikz",
+  "engine_version": "",
+  "dark_mode": false
+ },
+ "response_content_type": null,
+ "response_text": "Error 400: ! Missing $ inserted.\n<inserted text> \n                $\nl.4 \\csname write18\\endcsname{echo BH_\n\nlatex: Not reading from /dev/null.tex (openin_any = p; no extended check).\n\nlatex: Not reading from /dev/null.tex (openin_any = p; no extended check).\n\nlatex: Not reading from /dev/null.tex (openin_any = p; no extended check). (exit code 1)"
+}

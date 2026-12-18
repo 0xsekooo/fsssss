@@ -1,0 +1,16 @@
+{
+  "schema": "bughunter.authz-matrix.v1",
+  "program": "capable",
+  "generated_at": "2026-12-15T20:40:29.489951+00:00",
+  "summary": {
+    "object_endpoints": 0,
+    "cells": 0,
+    "tested": 0,
+    "confirmed": 0,
+    "not_tested": 0,
+    "two_identity_tests": 0
+  },
+  "two_identity_tests": [],
+  "rows": [],
+  "gaps": []
+}

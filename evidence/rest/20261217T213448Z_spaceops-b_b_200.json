@@ -1,0 +1,11 @@
+{
+ "ts": "20261217T213448Z",
+ "who": "b",
+ "site": "gogle0points",
+ "method": "GET",
+ "path": "/wiki/api/v2/spaces/3309580/operations",
+ "request_body": "<raw>",
+ "status": 200,
+ "content_type": "application/json",
+ "response_text": "{\"operations\":[{\"operation\":\"read\",\"targetType\":\"space\"},{\"operation\":\"update\",\"targetType\":\"space\"},{\"operation\":\"delete\",\"targetType\":\"space\"},{\"operation\":\"archive\",\"targetType\":\"space\"},{\"operation\":\"export\",\"targetType\":\"space\"},{\"operation\":\"administer\",\"targetType\":\"space\"},{\"operation\":\"manage_look_and_feel\",\"targetType\":\"space\"},{\"operation\":\"manage_templates\",\"targetType\":\"space\"},{\"operation\":\"manage_users\",\"targetType\":\"space\"},{\"operation\":\"manage_nonlicensed_users\",\"targetType\":\"space\"},{\"operation\":\"manage_guest_users\",\"targetType\":\"space\"},{\"operation\":\"manage_public_links\",\"targetType\":\"space\"},{\"operation\":\"manage_content\",\"targetType\":\"space\"},{\"operation\":\"copy\",\"targetType\":\"space\"},{\"operation\":\"view_analytics\",\"targetType\":\"space\"},{\"operation\":\"create\",\"targetType\":\"page\"},{\"operation\":\"export_content\",\"targetType\":\"page\"},{\"operation\":\"create\",\"targetType\":\"blogpost\"},{\"operation\":\"create\",\"targetType\":\"comment\"},{\"operation\":\"create\",\"targetType\":\"attachment\"}]}"
+}

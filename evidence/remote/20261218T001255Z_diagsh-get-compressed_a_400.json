@@ -1,0 +1,10 @@
+{
+ "ts": "20261218T001255Z",
+ "who": "a",
+ "method": "GET",
+ "path": "/v1/diagram/plantuml/svg/eJxzKC5JLCopzc3hcszJTE5V0LVTcMpPslLIyORySM1LAUoAAMp6C10?token=<redacted>",
+ "status": 400,
+ "request_body": null,
+ "response_content_type": null,
+ "response_text": ""
+}

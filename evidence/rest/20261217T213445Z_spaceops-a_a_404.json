@@ -1,0 +1,11 @@
+{
+ "ts": "20261217T213445Z",
+ "who": "a",
+ "site": "gogle0points",
+ "method": "GET",
+ "path": "/wiki/api/v2/spaces/3309580/operations",
+ "request_body": "<raw>",
+ "status": 404,
+ "content_type": "application/json",
+ "response_text": "{\"errors\":[{\"status\":404,\"code\":\"NOT_FOUND\",\"title\":\"Cannot find entity with id:[3309580] and type:[space]\",\"detail\":null}]}"
+}

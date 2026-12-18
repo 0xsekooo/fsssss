@@ -1,0 +1,11 @@
+{
+ "ts": "20261217T205340Z",
+ "who": "b",
+ "site": "gogle0points",
+ "method": "GET",
+ "path": "/wiki/rest/api/search?limit=10&cql=text%20~%20%22BH_MARKDOWN%22",
+ "request_body": "<raw>",
+ "status": 200,
+ "content_type": "application/json",
+ "response_text": "{\"results\":[],\"start\":0,\"limit\":10,\"size\":0,\"totalSize\":0,\"cqlQuery\":\"text ~ \\\"BH_MARKDOWN\\\"\",\"searchDuration\":108,\"archivedResultCount\":0,\"_links\":{\"base\":\"https://gogle0points.atlassian.net/wiki\",\"context\":\"/wiki\",\"self\":\"https://gogle0points.atlassian.net/wiki/rest/api/search?cql=text%20~%20%22BH_MARKDOWN%22\"}}"
+}

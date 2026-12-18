@@ -1,0 +1,15 @@
+{
+ "ts": "20261216T005046Z",
+ "who": "a",
+ "method": "POST",
+ "path": "/url/sign",
+ "status": 404,
+ "request_body": {
+  "purpose": "img",
+  "urls": [
+   "aHR0cHM6Ly9udW1mdXNhLmF0bGFzc2lhbi5uZXQvd2lraS9kb3dubG9hZC9hdHRhY2htZW50cy8yMTk1NDc4L2NhcGZpeHR1cmUucG5n"
+  ]
+ },
+ "response_content_type": null,
+ "response_text": "{\"message\":\"Not Found\"}"
+}

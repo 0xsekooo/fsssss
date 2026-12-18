@@ -1,0 +1,87 @@
+{
+ "ts": "20261217T204747Z",
+ "who": "a",
+ "tag": "xinst-node-t2-page-approvalspace",
+ "http_status": 200,
+ "request": {
+  "operationName": "useInvokeExtensionRelayMutation",
+  "variables": {
+   "input": {
+    "contextIds": [
+     "ari:cloud:confluence:e55b5a6d-274f-4b15-a4c1-35d3e335d6a4:workspace/33a43f51-7a15-4f7c-8e10-9e0c903d75f9"
+    ],
+    "extensionId": "ari:cloud:ecosystem::extension/940ba09e-2961-4460-b5d2-92bc1d4754e8/a4748ec2-e494-4e79-8df6-4bef5e1e06a3/static/conf-wrapper-space",
+    "payload": {
+     "call": {
+      "functionKey": "rpc",
+      "payload": {
+       "type": "query",
+       "path": "accessor.confluence.node.get",
+       "input": {
+        "nodeId": "space-1277954",
+        "type": "approval.space",
+        "version": 0
+       },
+       "isBatchCall": false
+      }
+     },
+     "context": {
+      "cloudId": "9476e477-625b-48ff-97cb-8ab376cb4575",
+      "localId": "ari-cloud-ecosystem--extension-940ba09e-2961-4460-b5d2-92bc1d4754e8-a4748ec2-e494-4e79-8df6-4bef5e1e06a3-static-conf-wrapper-space",
+      "accountId": "712020:465bf50e-43bb-4c6d-a62d-daf05100c5c6",
+      "environmentId": "a4748ec2-e494-4e79-8df6-4bef5e1e06a3",
+      "environmentType": "PRODUCTION",
+      "moduleKey": "conf-wrapper-space",
+      "siteUrl": "https://gogle0points.atlassian.net",
+      "appVersion": "14.6.0",
+      "extension": {
+       "type": "confluence:spacePage",
+       "space": {
+        "id": "1277954",
+        "key": "BHTEST"
+       }
+      },
+      "spaceKey": "BHTEST",
+      "space": {
+       "id": "1277954",
+       "key": "BHTEST"
+      },
+      "type": "confluence:spacePage"
+     },
+     "contextToken": "eyJhbGciOiJS...<redacted>"
+    },
+    "entryPoint": "resolver"
+   }
+  }
+ },
+ "response_redacted": {
+  "data": {
+   "invokeExtension": {
+    "success": true,
+    "response": {
+     "body": {
+      "error": {
+       "message": "User does not have access to this node",
+       "code": -32003,
+       "data": {
+        "code": "FORBIDDEN",
+        "httpStatus": 403,
+        "path": "accessor.confluence.node.get"
+       }
+      }
+     }
+    },
+    "contextToken": {
+     "jwt": "eyJhbGciOiJS...<redacted>",
+     "expiresAt": "1797540490000"
+    },
+    "rateLimitProperties": {
+     "rateLimitRemaining": 74,
+     "rateLimitReset": 1797540466,
+     "rateLimitValue": 300
+    },
+    "errors": null
+   }
+  }
+ }
+}

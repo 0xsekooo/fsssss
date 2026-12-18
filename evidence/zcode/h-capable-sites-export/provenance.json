@@ -1,0 +1,220 @@
+{
+  "schema": "bughunter.evidence-provenance.v1",
+  "program": "capable",
+  "created_at": "2026-12-18T01:19:28.299963+00:00",
+  "scope_sha256": "ef5a0220a058ce261664b11fffea3d7f46953432879328572f86507f940c7cab",
+  "identity_context": {
+    "alias": "acct-b-zero-perm",
+    "role": "site collaborator (zero permissions)"
+  },
+  "target_version": {
+    "value": "Capable for Confluence (All-in-One) 14.9.0",
+    "unknown_reason": null
+  },
+  "evidence_refs": [
+    "evidence/rest/20261218T011002Z_confirm-06-rest-privpage-b_b_403.json",
+    "evidence/rest/20261218T011003Z_confirm-07-rest-privpage-a_a_200.json",
+    "evidence/rest/20261218T011124Z_confirm-24-rest-list-after-cleanup_a_200.json",
+    "evidence/t2_relay/20261218T010951Z_confirm-01-zeroperm-set_a_200.json",
+    "evidence/t2_relay/20261218T010953Z_confirm-02-zeroperm-get_a_200.json",
+    "evidence/t2_relay/20261218T010956Z_confirm-03-addpriv_a_200.json",
+    "evidence/t2_relay/20261218T010958Z_confirm-04-getfull-a_a_200.json",
+    "evidence/t2_relay/20261218T011001Z_confirm-05-getfull-b_b_200.json",
+    "evidence/t2_relay/20261218T011006Z_confirm-08-b-previewpage-priv_b_200.json",
+    "evidence/t2_relay/20261218T011009Z_confirm-09-b-previewsite-priv_b_200.json",
+    "evidence/t2_relay/20261218T011012Z_confirm-10-b-previewsite-home_b_200.json",
+    "evidence/t2_relay/20261218T011015Z_confirm-11-a-previewsite-home_a_200.json",
+    "evidence/t2_relay/20261218T011018Z_confirm-12-b-deploy-zip_b_200.json",
+    "evidence/t2_relay/20261218T011048Z_confirm-13-b-progress-13_b_200.json",
+    "evidence/t2_relay/20261218T011051Z_confirm-14-b-zipurl_b_200.json",
+    "evidence/t2_relay/20261218T011054Z_confirm-15-restore-spacekeys_a_200.json",
+    "evidence/t2_relay/20261218T011056Z_confirm-16-restore-collab_a_200.json",
+    "evidence/t2_relay/20261218T011059Z_confirm-17-final-getfull_a_200.json",
+    "evidence/t2_relay/20261218T011101Z_confirm-18-final-collab_a_200.json",
+    "evidence/t2_relay/20261218T011116Z_confirm-20b-zeroperm-set_a_200.json",
+    "evidence/t2_relay/20261218T011118Z_confirm-21-b-deploy-mode-denied_b_200.json",
+    "evidence/t2_relay/20261218T011121Z_confirm-22-b-promote-denied_b_200.json",
+    "evidence/zcode/h-capable-sites-export/confirm_run.json",
+    "evidence/zcode/h-capable-sites-export/controls.json",
+    "evidence/zcode/h-capable-sites-export/pairs/export_deploy_pair.txt",
+    "evidence/zcode/h-capable-sites-export/pairs/export_progress_pair.txt",
+    "evidence/zcode/h-capable-sites-export/pairs/export_ziparchive_pair.txt",
+    "evidence/zcode/h-capable-sites-export/pairs/export_zipurl_pair.txt",
+    "evidence/zcode/h-capable-sites-export/redacted_sample.txt",
+    "evidence/zcode/h-capable-sites-export/restricted_pages.json",
+    "evidence/zcode/h-capable-sites-export/restricted_pages.out",
+    "evidence/zcode/h-capable-sites-export/zip_analysis.json"
+  ],
+  "control_ref": "evidence/zcode/h-capable-sites-export/pairs/control_previewpage_denied.txt",
+  "artifacts": [
+    {
+      "ref": "evidence/rest/20261218T011002Z_confirm-06-rest-privpage-b_b_403.json",
+      "sha256": "ba48a301fd8a4337a2c2f071b62edcf3112b85411e09939abbcae12422ab0550"
+    },
+    {
+      "ref": "evidence/rest/20261218T011003Z_confirm-07-rest-privpage-a_a_200.json",
+      "sha256": "df9d5ddebbc9bbc9bb6b61f61bd488f2610cb2ba66aa1cd0aae27084865e38e6"
+    },
+    {
+      "ref": "evidence/rest/20261218T011124Z_confirm-24-rest-list-after-cleanup_a_200.json",
+      "sha256": "f7f7d59f5c904b231236a4719eeb5620e7c737c9eecf92b7c2ef4b06ebcf0dc6"
+    },
+    {
+      "ref": "evidence/t2_relay/20261218T010951Z_confirm-01-zeroperm-set_a_200.json",
+      "sha256": "4334e3c38804e201014a81522dffa5bd6623ac5ca0e8c0cf4662f76472e7ab6e"
+    },
+    {
+      "ref": "evidence/t2_relay/20261218T010953Z_confirm-02-zeroperm-get_a_200.json",
+      "sha256": "4cdb0f093388783e1bb9f7559eca9df4ebea029b157e50b62a350202a3594d28"
+    },
+    {
+      "ref": "evidence/t2_relay/20261218T010956Z_confirm-03-addpriv_a_200.json",
+      "sha256": "f5a8e5c0fe7e8db8a8de5bce649a43c13a0d646d990b814ea48f61b733a85cf2"
+    },
+    {
+      "ref": "evidence/t2_relay/20261218T010958Z_confirm-04-getfull-a_a_200.json",
+      "sha256": "72a911b416ed65b27189d083899fccb37cca256ca5700e76cf45ffe67cd2264d"
+    },
+    {
+      "ref": "evidence/t2_relay/20261218T011001Z_confirm-05-getfull-b_b_200.json",
+      "sha256": "d8c15782647e1b7b5284598cd18128361d6c3687973194afb86498b06b0fb6e4"
+    },
+    {
+      "ref": "evidence/t2_relay/20261218T011006Z_confirm-08-b-previewpage-priv_b_200.json",
+      "sha256": "01c9ab661c71a8958d60f836e6617715c561f8774a36bce8486f359dcc620d12"
+    },
+    {
+      "ref": "evidence/t2_relay/20261218T011009Z_confirm-09-b-previewsite-priv_b_200.json",
+      "sha256": "3d0441c24172af3c34e5d8c58368b8ba33bbcad92d782bfb6f4a1281d62cbb55"
+    },
+    {
+      "ref": "evidence/t2_relay/20261218T011012Z_confirm-10-b-previewsite-home_b_200.json",
+      "sha256": "05a8fec7d9cf2a4843c7d2ccdb3d123c0d855522e89901b119bd2d8ccbaaa7ea"
+    },
+    {
+      "ref": "evidence/t2_relay/20261218T011015Z_confirm-11-a-previewsite-home_a_200.json",
+      "sha256": "555eb33781269637e0ff54c1e7fa80dfb95c32f20de3de90a128cc35368d9ce9"
+    },
+    {
+      "ref": "evidence/t2_relay/20261218T011018Z_confirm-12-b-deploy-zip_b_200.json",
+      "sha256": "ca3e347d42c0509fd3688ee543cc3bc06c8007061ae9ae83a706995c56d515a8"
+    },
+    {
+      "ref": "evidence/t2_relay/20261218T011048Z_confirm-13-b-progress-13_b_200.json",
+      "sha256": "1e7b8726bd0c494c32c6011f253ccc325256ef410d9e996ebfbc2340db520499"
+    },
+    {
+      "ref": "evidence/t2_relay/20261218T011051Z_confirm-14-b-zipurl_b_200.json",
+      "sha256": "38e521d11c936cd7877a073335e6aa137ce387fd65ef855fe27bfa4e11e9de44"
+    },
+    {
+      "ref": "evidence/t2_relay/20261218T011054Z_confirm-15-restore-spacekeys_a_200.json",
+      "sha256": "79b3a404466cd9341fc4db7ffa1d31996767e3a81d108f9d57500dc687606213"
+    },
+    {
+      "ref": "evidence/t2_relay/20261218T011056Z_confirm-16-restore-collab_a_200.json",
+      "sha256": "3b691958d6c73bd2c9813e8275b5c7e8b769353cf71d6b17bc6e80ece8d4bab4"
+    },
+    {
+      "ref": "evidence/t2_relay/20261218T011059Z_confirm-17-final-getfull_a_200.json",
+      "sha256": "8e740aec864cddea9ff5b9061ec3714082c7f45bddf61fc5c6d9249d834941e0"
+    },
+    {
+      "ref": "evidence/t2_relay/20261218T011101Z_confirm-18-final-collab_a_200.json",
+      "sha256": "c437266596bfef21dce08e2d9f60aaa9ddab7b3cb524296f64a2173a16a9f930"
+    },
+    {
+      "ref": "evidence/t2_relay/20261218T011116Z_confirm-20b-zeroperm-set_a_200.json",
+      "sha256": "4b7cea0f96768294a0dfc45d846371e0c50f456ec2afeef960d3450e901a3e76"
+    },
+    {
+      "ref": "evidence/t2_relay/20261218T011118Z_confirm-21-b-deploy-mode-denied_b_200.json",
+      "sha256": "ad02e1fb03e4dadae47ba2360daa9252f019137279088702f2b5be3e74d3ba3d"
+    },
+    {
+      "ref": "evidence/t2_relay/20261218T011121Z_confirm-22-b-promote-denied_b_200.json",
+      "sha256": "d42dd18ec7fb43b551a8d24f3b506f7eb278d70848ed9b17c59a3459a25a9ae5"
+    },
+    {
+      "ref": "evidence/zcode/h-capable-sites-export/confirm_run.json",
+      "sha256": "15d53e6119f8e180fab07ac2b328f12fcfd37cecddd6e3423dd229e4630892ea"
+    },
+    {
+      "ref": "evidence/zcode/h-capable-sites-export/controls.json",
+      "sha256": "89c5987364f6d18a875f47cf7841f0546e4003fd31019064057d2cb8a1cee080"
+    },
+    {
+      "ref": "evidence/zcode/h-capable-sites-export/pairs/control_previewpage_denied.txt",
+      "sha256": "0af03c6015dfc69bcefe9095417ca8e7cbbf46eef394df977eb9a6f72eba4571"
+    },
+    {
+      "ref": "evidence/zcode/h-capable-sites-export/pairs/export_deploy_pair.txt",
+      "sha256": "e495c7efc975dcfb2e88b75dece359c6d7faf054bcb70f0c41ef1b36bbd92780"
+    },
+    {
+      "ref": "evidence/zcode/h-capable-sites-export/pairs/export_progress_pair.txt",
+      "sha256": "e88e87469d0d042c700267ca68b63de6aef029e85629f796f73f07dbd22b933e"
+    },
+    {
+      "ref": "evidence/zcode/h-capable-sites-export/pairs/export_ziparchive_pair.txt",
+      "sha256": "7020a61ca1fae91e48f69c2e3531113dbc240fe386a7980f1ffbb7434fda7057"
+    },
+    {
+      "ref": "evidence/zcode/h-capable-sites-export/pairs/export_zipurl_pair.txt",
+      "sha256": "eda7d7cca636474c3dd531af8d004f5baa9134aba819fee12237394751137b99"
+    },
+    {
+      "ref": "evidence/zcode/h-capable-sites-export/redacted_sample.txt",
+      "sha256": "ab204c3ee8255c027205c65055d71d5d3102c4101109d432326a54b9192dd506"
+    },
+    {
+      "ref": "evidence/zcode/h-capable-sites-export/restricted_pages.json",
+      "sha256": "751c9d83439b94ff949ee4e37a8c3187915d44834a9bc359b9d7829100e31ffb"
+    },
+    {
+      "ref": "evidence/zcode/h-capable-sites-export/restricted_pages.out",
+      "sha256": "1121cfccd5913f0a63fec40a6ffd44ea64f9dc135c66634ba001d10bcf4302a2"
+    },
+    {
+      "ref": "evidence/zcode/h-capable-sites-export/zip_analysis.json",
+      "sha256": "848435b94fb4550889e5c2e99d0ca93e1d4b2ec0bfb9d8d0077ab049b4b25f4a"
+    }
+  ],
+  "trace_links": [
+    {
+      "kind": "http",
+      "trace_ref": "evidence/zcode/h-capable-sites-export/trace.jsonl",
+      "event_id": "cap-zip-deploy-1",
+      "row_sha256": "0438fec065da783bdb9f576edd16cd05794a51ecaf72037ba722c6f0cb4f8435",
+      "role": "proof"
+    },
+    {
+      "kind": "http",
+      "trace_ref": "evidence/zcode/h-capable-sites-export/trace.jsonl",
+      "event_id": "cap-zip-progress-1",
+      "row_sha256": "f41e0b2e6ea6ba7893a8661e7cf172191de2a8236c07eae1acb05b133452ffed",
+      "role": "proof"
+    },
+    {
+      "kind": "http",
+      "trace_ref": "evidence/zcode/h-capable-sites-export/trace.jsonl",
+      "event_id": "cap-zip-url-1",
+      "row_sha256": "d81216f37873949a8ed6d5546705b04f3f4a53cff6596606bb1a4313a561126e",
+      "role": "proof"
+    },
+    {
+      "kind": "http",
+      "trace_ref": "evidence/zcode/h-capable-sites-export/trace.jsonl",
+      "event_id": "cap-zip-download-1",
+      "row_sha256": "42cac0f09b5015503e8fc08794d3f7c7ba2beb4fb4d25b0a84006a7388f42bf6",
+      "role": "proof"
+    },
+    {
+      "kind": "http",
+      "trace_ref": "evidence/zcode/h-capable-sites-export/trace.jsonl",
+      "event_id": "cap-previewpage-denied-1",
+      "row_sha256": "be8c88d80624c861a7b06dc3e63361952a824094e4a45430896d7ca008c8338e",
+      "role": "control"
+    }
+  ]
+}

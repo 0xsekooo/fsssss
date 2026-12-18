@@ -1,0 +1,14 @@
+{
+  "name": "session-20261217-sweep3",
+  "agent": "orchestrator",
+  "note": "Search macro asUser-filtered (no leak); banner/card generate unimplemented; separate Publishing v6.9.0 space config enforced for A, page config broken for A and B (inconclusive), bulk.summary space-gated, bulk.publish fail-closed on restric",
+  "ts": "2026-12-17T20:26:06+00:00",
+  "next_action": "Adjudicate HTML-macro JS sandbox claim by locating the iframe renderer path (macro-editor-created config; formatting app macro client chunk; check htmlMacroJavascriptEnabled read scope). Then AI/RAG authorization: studio/search-studio and index.page asApp content fetch with viewer context (T1 Standard AI available, builtinAvailable false). Then T2 Advanced sites collaborator/AI paths with B as non-admin if possible.",
+  "slice_status": "CHECKPOINTED",
+  "objective": {
+    "kind": "p1p2p3-until-found",
+    "status": "OPEN"
+  },
+  "event_count": 13,
+  "state_sha256": "9fa3c4ef5e9089d0"
+}

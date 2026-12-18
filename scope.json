@@ -1,0 +1,247 @@
+{
+ "program": "capable",
+ "program_name": "Capable for Confluence (Capable Works Limited)",
+ "platform": "bugcrowd",
+ "engagement": "https://bugcrowd.com/engagements/capableforconfluence-market",
+ "brief_version": "ac33c17c-caf5-45b5-b9ee-a57266e1c7b3",
+ "fetched_at": "2026-12-15T20:40:16.062371+00:00",
+ "targets": [
+  {
+   "asset": "https://marketplace.atlassian.com/apps/1234376?hosting=cloud&tab=overview",
+   "app_id": "1234376",
+   "name": "Capable for Confluence (All-in-One)",
+   "app_key": "com.gocapable.confluence.suite",
+   "type": "web",
+   "hosting": [
+    "cloud"
+   ],
+   "in_scope": true,
+   "notes": "Marketplace listing URL is the target identifier only; test the Capable app runtime on operator-owned Atlassian Cloud tenants. Listing page itself is not an attack target."
+  },
+  {
+   "asset": "https://marketplace.atlassian.com/apps/1235439?hosting=cloud&tab=overview",
+   "app_id": "1235439",
+   "name": "Capable Diagrams for Confluence (Draw, PlantUML, Mermaid)",
+   "app_key": "com.gocapable.confluence.sa.diagrams",
+   "type": "web",
+   "hosting": [
+    "cloud"
+   ],
+   "in_scope": true,
+   "notes": "Marketplace listing URL is the target identifier only; test the Capable app runtime on operator-owned Atlassian Cloud tenants. Listing page itself is not an attack target."
+  },
+  {
+   "asset": "https://marketplace.atlassian.com/apps/1235440?hosting=cloud&tab=overview",
+   "app_id": "1235440",
+   "name": "Capable Calendar for Confluence (Team Calendars, Schedule)",
+   "app_key": "com.gocapable.confluence.calendar",
+   "type": "web",
+   "hosting": [
+    "cloud"
+   ],
+   "in_scope": true,
+   "notes": "Marketplace listing URL is the target identifier only; test the Capable app runtime on operator-owned Atlassian Cloud tenants. Listing page itself is not an attack target."
+  },
+  {
+   "asset": "https://marketplace.atlassian.com/apps/1234761?hosting=cloud&tab=overview",
+   "app_id": "1234761",
+   "name": "Capable Approval for Confluence (Document Review, Workflow)",
+   "app_key": "com.gocapable.confluence.approval",
+   "type": "web",
+   "hosting": [
+    "cloud"
+   ],
+   "in_scope": true,
+   "notes": "Marketplace listing URL is the target identifier only; test the Capable app runtime on operator-owned Atlassian Cloud tenants. Listing page itself is not an attack target."
+  },
+  {
+   "asset": "https://marketplace.atlassian.com/apps/1235690?hosting=cloud&tab=overview",
+   "app_id": "1235690",
+   "name": "Capable Images for Confluence (Image Asset Library, Gallery)",
+   "app_key": "com.gocapable.confluence.images",
+   "type": "web",
+   "hosting": [
+    "cloud"
+   ],
+   "in_scope": true,
+   "notes": "Marketplace listing URL is the target identifier only; test the Capable app runtime on operator-owned Atlassian Cloud tenants. Listing page itself is not an attack target."
+  },
+  {
+   "asset": "https://marketplace.atlassian.com/apps/1235441?hosting=cloud&tab=overview",
+   "app_id": "1235441",
+   "name": "Capable Formatting for Confluence (Macros, HTML, Buttons)",
+   "app_key": "com.gocapable.confluence.formatting",
+   "type": "web",
+   "hosting": [
+    "cloud"
+   ],
+   "in_scope": true,
+   "notes": "Marketplace listing URL is the target identifier only; test the Capable app runtime on operator-owned Atlassian Cloud tenants. Listing page itself is not an attack target."
+  },
+  {
+   "asset": "https://marketplace.atlassian.com/apps/1235438?hosting=cloud&tab=overview",
+   "app_id": "1235438",
+   "name": "Capable Markdown for Confluence (Markdown Macro, GitHub)",
+   "app_key": "com.gocapable.confluence.sa.markdown",
+   "type": "web",
+   "hosting": [
+    "cloud"
+   ],
+   "in_scope": true,
+   "notes": "Marketplace listing URL is the target identifier only; test the Capable app runtime on operator-owned Atlassian Cloud tenants. Listing page itself is not an attack target."
+  },
+  {
+   "asset": "https://marketplace.atlassian.com/apps/2029014394?hosting=cloud&tab=overview",
+   "app_id": "2029014394",
+   "name": "Capable Markdown for Jira (Specs, README, Documentation)",
+   "app_key": "com.gocapable.jira.markdown",
+   "type": "web",
+   "hosting": [
+    "cloud"
+   ],
+   "in_scope": true,
+   "notes": "Marketplace listing URL is the target identifier only; test the Capable app runtime on operator-owned Atlassian Cloud tenants. Listing page itself is not an attack target."
+  },
+  {
+   "asset": "https://marketplace.atlassian.com/apps/1192022879?hosting=cloud&tab=overview",
+   "app_id": "1192022879",
+   "name": "Capable Diagrams for Jira (Draw, PlantUML, Mermaid)",
+   "app_key": "com.gocapable.jira.diagrams",
+   "type": "web",
+   "hosting": [
+    "cloud"
+   ],
+   "in_scope": true,
+   "notes": "Marketplace listing URL is the target identifier only; test the Capable app runtime on operator-owned Atlassian Cloud tenants. Listing page itself is not an attack target."
+  },
+  {
+   "asset": "https://marketplace.atlassian.com/apps/1238214?hosting=cloud&tab=overview",
+   "app_id": "1238214",
+   "name": "Capable Publishing for Confluence (Space Sync, Copy Space)",
+   "app_key": "com.gocapable.confluence.publish",
+   "type": "web",
+   "hosting": [
+    "cloud"
+   ],
+   "in_scope": true,
+   "notes": "Marketplace listing URL is the target identifier only; test the Capable app runtime on operator-owned Atlassian Cloud tenants. Listing page itself is not an attack target."
+  },
+  {
+   "asset": "https://marketplace.atlassian.com/apps/1216514/google-analytics-for-confluence-page-view-tracker-reports",
+   "app_id": "1216514",
+   "name": "Google Analytics for Confluence (Page View Tracker, Reports)",
+   "app_key": "de.resolution.cloud.analytics.google",
+   "type": "web",
+   "hosting": [
+    "cloud"
+   ],
+   "in_scope": true,
+   "notes": "Marketplace listing URL is the target identifier only; test the Capable app runtime on operator-owned Atlassian Cloud tenants. Listing page itself is not an attack target."
+  },
+  {
+   "asset": "https://marketplace.atlassian.com/apps/1225465/pdf-for-confluence-import-embed-documents?hosting=cloud&tab=overview",
+   "app_id": "1225465",
+   "name": "PDF for Confluence (PDF Viewer & Embed)",
+   "app_key": "de.resolution.integration.pdf-for-confluence",
+   "type": "web",
+   "hosting": [
+    "cloud"
+   ],
+   "in_scope": true,
+   "notes": "Marketplace listing URL is the target identifier only; test the Capable app runtime on operator-owned Atlassian Cloud tenants. Listing page itself is not an attack target."
+  },
+  {
+   "asset": "https://marketplace.atlassian.com/apps/1224602/smartsheet-for-confluence-tables-gantt-sheets-roadmap?hosting=cloud&tab=overview",
+   "app_id": "1224602",
+   "name": "Smartsheet for Confluence (Tables, Gantt, Sheets & Roadmap)",
+   "app_key": "de.resolution.integration.smartsheet-for-confluence",
+   "type": "web",
+   "hosting": [
+    "cloud"
+   ],
+   "in_scope": true,
+   "notes": "Marketplace listing URL is the target identifier only; test the Capable app runtime on operator-owned Atlassian Cloud tenants. Listing page itself is not an attack target."
+  },
+  {
+   "asset": "https://marketplace.atlassian.com/apps/1224156/miro-whiteboard-for-confluence-draw-miro-boards?hosting=cloud&tab=overview",
+   "app_id": "1224156",
+   "name": "Miro Whiteboard for Confluence (Embed Miro Boards)",
+   "app_key": "de.resolution.integration.miro-for-confluence",
+   "type": "web",
+   "hosting": [
+    "cloud"
+   ],
+   "in_scope": true,
+   "notes": "Marketplace listing URL is the target identifier only; test the Capable app runtime on operator-owned Atlassian Cloud tenants. Listing page itself is not an attack target."
+  },
+  {
+   "asset": "https://marketplace.atlassian.com/apps/1224606/microsoft-power-bi-embed-for-confluence-reporting?hosting=cloud&tab=overview",
+   "app_id": "1224606",
+   "name": "Microsoft Power BI Embed for Confluence (Reporting)",
+   "app_key": "de.resolution.integration.microsoft-powerbi-for-confluence",
+   "type": "web",
+   "hosting": [
+    "cloud"
+   ],
+   "in_scope": true,
+   "notes": "Marketplace listing URL is the target identifier only; test the Capable app runtime on operator-owned Atlassian Cloud tenants. Listing page itself is not an attack target."
+  },
+  {
+   "asset": "https://gogle0points.atlassian.net",
+   "type": "web",
+   "in_scope": true,
+   "notes": "Operator-owned Confluence/Jira Cloud site A. Account A (gogle0points@gmail.com) owner/admin; account B (numfusa@gmail.com) member/other-user."
+  },
+  {
+   "asset": "https://numfusa.atlassian.net",
+   "type": "web",
+   "in_scope": true,
+   "notes": "Operator-owned Confluence/Jira Cloud site B. Account B (numfusa@gmail.com) admin/owner; account A member. Used for cross-instance checks between sites we own."
+  }
+ ],
+ "oos": [
+  "Anything not explicitly declared as a target or in scope above should be considered out of scope.",
+  "Any Capable Works Limited website is out of scope unless directly accessible from one of the targets or any associated services attached to the instance.",
+  "Out of Scope groups: Atlassian MBB Targets; Atlassian Built Apps; Capable/Marketing Websites; Published Capable Sites; AWS API.",
+  "Customer cloud instances and data are explicitly out of scope.",
+  "Pivoting or post-exploitation attacks (i.e. using a vulnerability to find another vulnerability).",
+  "Automated scanners of any kind.",
+  "Denial of DoS/DDoS/Network DoS, rate limiting, email bombing/flooding.",
+  "Denial of Wallet \u2014 issues causing financial loss without an underlying security vulnerability.",
+  "Upload/download malicious files to the platform.",
+  "Blind XSS must not return any user data that you do not have access to; least invasive test only.",
+  "Third-Party Software Bugs \u2014 vulnerabilities in third-party code, including Atlassian services or products.",
+  "Non-Security Impacting Data Manipulation via APIs or Atlassian Functionality.",
+  "Best Practice Violations Without Demonstrable Impact (missing headers, cookie flags, etc.).",
+  "Low-Risk Vulnerabilities \u2014 clickjacking on non-sensitive pages, verbose error messages without sensitive information, disclosure of public data.",
+  "User Enumeration.",
+  "Phishing or Social Engineering Techniques.",
+  "Automated Scanning Reports without manual verification.",
+  "Spam or Brute-Force Attacks without valid security exploits.",
+  "Lack of Rate Limiting unless exploitation leads to demonstrable security risk.",
+  "Self-XSS / self-exploitation requiring significant user interaction.",
+  "Outdated or Unsupported Versions.",
+  "Issues Without Security Impact \u2014 functional bugs, UI/UX issues.",
+  "Privacy Concerns Without Security Vulnerabilities.",
+  "Malicious User-Defined Content.",
+  "Vulnerabilities that a privileged user can only exploit against their own tenant, with no impact beyond it.",
+  "Information disclosure of non-sensitive data (IDs, timestamps, configuration).",
+  "Theoretical vulnerabilities without a working exploit.",
+  "External diagram rendering.",
+  "CSRF on forms available to anonymous users; Clickjacking/clickjacking-only; Username/email enumeration.",
+  "Cache-Control and Pragma issues; Local-access-required XSS unless off-path MitM; Known library vulnerabilities unless proven exploitable.",
+  "Source code disclosure; Non-confidential information disclosure.",
+  "Submissions that duplicate the same issue for a different app.",
+  "P5 vulnerabilities.",
+  "N-day bugs only eligible after 30 days public."
+ ],
+ "oos_verbatim": "Out-of-Scope\n\nAnything not explicitly declared as a target or in scope above should be considered out of scope for the purposes of this bug bounty. This engagement is strictly for Capable Works Limited Atlassian Marketplace. If the target affected is not in scope, please report it to the according bug bounty engagement.\n\nAny Capable Works Limited website is out of scope for this engagement unless it is directly accessible from one of the targets or any associated services attached to the instance.\n\nOut of Scope\n\nAtlassian MBB Targets\n\nAtlassian Built Apps\n\nCapable/Marketing Websites\n\nPublished Capable Sites\n\nAWS API\n\nFocus Areas\n\nBelow is a list of some of the vulnerability classes that we are seeking reports for:\n\nCross Instance Data Leakage/Access (Unauthorized data access between instances)\n\nServer-side Remote Code Execution (RCE)\n\nServer-Side Request Forgery (SSRF)\n\nStored/Reflected Cross-site Scripting (XSS)\n\nCross-site Request Forgery (CSRF)\n\nSQL Injection (SQLi)\n\nXML External Entity Attacks (XXE)\n\nAccess Control Vulnerabilities (Insecure Direct Object Reference issues, etc)\n\nPath/Directory Traversal Issues\n\nGuide and Creating Your Instance\n\nNote: Researchers should use the \nbugbounty-test-<bugcrowd-name>.atlassian.net\n namespace provided in the instructions below. Please do not create additional instances outside of this namespace for testing. To get started with JIRA and Confluence, follow these steps to set up your cloud or on-premises instance(s):\n\nNavigate to the signup page and complete the sign-up process using the format bugbounty-test-<bugcrowd-username> (replace <bugcrowd-username> with your Bugcrowd username).\n\nFollow the on-screen instructions and click \"Start now.\"\n\nInstall the respective application from the Atlassian Marketplace and follow the installation instructions if needed.\n\nAccessing the Instance\n\nTo access the instance and start your testing (after you've read and understood the scope and exclusions listed below, of course) you can follow the below steps:\n\nNavigate to the site on the URL you chose in the previous step\n\nOpen the relevant host product (e.g. \n/wiki\n for Confluence)\n\nCapable is available from Confluence page or the Apps menu\n\nExcluded Submission Types\n\nP5 vulnerabilities\n\nClickjacking or issues exploitable only through clickjacking.\n\nCSRF on forms available to anonymous users (e.g., contact forms).\n\nUsername/email enumeration.\n\nCache-Control and Pragma issues.\n\nLocal access-required XSS (e.g., User-Agent Header injection), unless demonstrably exploitable through off-path MitM attacks.\n\nKnown library vulnerabilities or outdated third-party library reports, unless proven exploitable.\n\nSource code disclosure.\n\nNon-confidential information disclosure (e.g., issue/project IDs, commit hashes).\n\nSubmissions that duplicate the same issue for a different app\n\nN-day/Third party 0-day Policy\n\nWhen N-Day bugs are released to the public, we will consider these as in scope after 30 days has gone by\n\nExample: N-day released on 01/01/2025, we would consider it in-scope on 01/31/2025\n\nOut of Scope\n\nVolumetric attacks e.g.:\n\nDoS/DDoS/Network DoS\n\nRate limiting\n\nEmail bombing/flooding\n\netc.\n\nUpload/download malicious files to the platform\n\nBlind XSS must not return any user data that you do not have access to (e.g. Screenshots, cookies that aren't owned by you, etc).\n\nPlease use the least invasive test possible (e.g. calling 1x1 image or nonexistent page on your web server, etc).\n\nIf injecting on any form that may be publicly visible such as forums, etc. Before injection, please make sure your payload can be removed from the site. If it cannot be easily removed, please check with Bugcrowd Support before performing the testing.\n\nPivoting or post-exploitation attacks (i.e. using a vulnerability to find another vulnerability)\n\nCustomer cloud instances and data are explicitly out of scope.\n\nAutomated scanners of any kind\n\nDenial of Wallet - Issues causing financial loss without an underlying security vulnerability.\n\nThird-Party Software Bugs - Vulnerabilities in third-party code, including Atlassian services or products.\n\nNon-Security Impacting Data Manipulation via APIs or Atlassian Functionality - Issues related to API use or platform functionality that do not present a security risk.\n\nBest Practice Violations Without Demonstrable Impact - Reports on missing headers, cookie flags, or other best practices without proven security impact.\n\nLow-Risk Vulnerabilities - Clickjacking on non-sensitive pages, verbose error messages without sensitive information, or disclosure of public data.\n\nUser Enumeration - Ability to detect if a user or email address exists.\n\nPhishing or Social Engineering Techniques - Attempts to deceive employees, users, or infrastructure.\n\nAutomated Scanning Reports - Issues identified purely through automated tools without manual verification.\n\nSpam or Brute-Force Attacks - Issues related to spam or brute-force attacks without valid security exploits.\n\nLack of Rate Limiting - Reports about missing rate limits unless exploitation leads to a demonstrable security risk.\n\nSelf-Exploitation (Self-XSS) - Cross-site scripting attacks requiring significant user interaction or self-inflicted scenarios.\n\nOutdated or Unsupported Versions - Vulnerabilities in unsupported or patched versions of our app.\n\nIssues Without Security Impact - Functional bugs, UI/UX issues, or defects without security implications.\n\nPrivacy Concerns Without Security Vulnerabilities - Reports focused on privacy concerns without an underlying security risk.\n\nMalicious User-Defined Content - Vulnerabilities arising from users creating or uploading malicious content.\n\nVulnerabilities that a privileged user can only exploit against their own tenant, with no impact beyond it.\n\nInformation disclosure of non-sensitive data (IDs, timestamps, configuration)\n\nBest practice violations (missing headers, cookie flags, etc.)\n\nTheoretical vulnerabilities without a working exploit\n\nExternal diagram rendering\n\nLeaked Credentials\n\nIf you happen to identify vulnerabilities involving data that has been exposed or leaked such as dark web forums or leaked credential sites, you can report it to this engagement, however, be aware that it is only eligible for points-based compensation. This policy helps maintain the highest standard of operational confidentiality, integrity, and compliance.\n\nRules\n\nYou must ensure that customer data is not affected in any way as a result of your testing. Please ensure you're being non-destructive whilst testing and are only testing on instances that you own.\n\nIn addition to the above, customer instances are not to be accessed in any way (i.e. no customer data is accessed, and customer credentials are not to be used or \"verified\")\n\nIf you believe you have found sensitive customer data (e.g., login credentials, API keys, etc) or a way to access customer data (i.e. through a vulnerability) report it, but do not attempt to successfully validate if/that it works.\n\nReports need to be submitted in plain text (associated pictures/videos are fine as long as they're in standard formats). Non-plain text reports (e.g. PDF, DOCX) will be asked to be resubmitted in plain text.\n\nGrants/awards are at the discretion of Capable Works Limited and we withhold the right to grant, modify or deny grants. But we'll be fair about it.\n\nTax implications of any payouts are the sole responsibility of the reporter.\n\nDo NOT conduct non-technical attacks such as social engineering, phishing or unauthorized access to infrastructure.\n\nDo NOT test the physical security of Capable Works Limited offices, employees, equipment, etc.\n\nThis bounty follows Bugcrowd\u2019s standard disclosure terms.\n\nTesting is only authorized on the targets listed as in scope. Any domain/property of Capable Works Limited not listed in the targets section is out of scope. This includes any/all subdomains not listed above. If you happen to identify a security vulnerability on a target that is not in scope, but demonstrably belongs to Capable Works Limited you can report it to this program. However, be aware that it is ineligible for rewards or points-based compensation.\n\nPublic Disclosure\n\nBefore disclosing an issue publicly we require that you first request permission from us. Capable Works Limited will process requests for public disclosure on a per-report basis. Requests to publicly disclose an issue that has not yet been fixed for customers will be rejected. Any researcher found publicly disclosing reported vulnerabilities without Capable Works Limited written consent is subject to program removal and/or platform removal. Additional actions may be taken by the Capable Works Limited team.\n\nSafe Harbor\n\nWhen conducting vulnerability research according to this policy, we consider this research to be:\n\nAuthorized in accordance with the Computer Fraud and Abuse Act (CFAA) (and/or similar state laws), and we will not initiate or support legal action against you for accidental, good faith violations of this policy;\n\nExempt from the Digital Millennium Copyright Act (DMCA), and we will not bring a claim against you for circumvention of technology controls;\n\nExempt from restrictions in our Terms & Conditions that would interfere with conducting security research, and we waive those restrictions on a limited basis for work done under this policy; and\n\nLawful, helpful to the overall security of the Internet, and conducted in good faith.\n\nYou are expected, as always, to comply with all applicable laws.\n\nIf at any time you have concerns or are uncertain whether your security research is consistent with this policy, please \ncreate a ticket with Bugcrowd Support\n for clarification before proceeding.",
+ "rate_limits": "No published rate limit. Non-destructive manual testing only; automated scanners of any kind prohibited. Operational default 1 request/second, concurrency 1, low volume.",
+ "account_rules": "Operator-owned accounts only: gogle0points@gmail.com (A) and numfusa@gmail.com (B). Operator-directed tenants: gogle0points.atlassian.net and numfusa.atlassian.net. Never access customer instances/data, do not validate suspected customer-data exposure. Bugcrowd brief asks for bugbounty-test-<bugcrowd-name>.atlassian.net namespace; operator-directed accounts are the deviation.",
+ "special_notes": "App runtime only on operator-owned Confluence Cloud instances; marketplace.atlassian.com listing pages are read-only identifiers. Only latest version eligible. No pivoting/post-exploitation from a finding to find another issue. Restore state after state-changing tests. Capable owns both com.gocapable.* (Forge/Connect TBD) and acquired de.resolution.* apps.",
+ "automation_allowed": false,
+ "automation_policy_evidence": "Out of Scope: Automated scanners of any kind; Automated Scanning Reports - Issues identified purely through automated tools without manual verification.",
+ "automation_tools": [],
+ "automation_max_rps": 1,
+ "automation_max_concurrency": 1
+}

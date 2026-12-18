@@ -1,0 +1,11 @@
+{
+ "ts": "20261217T205856Z",
+ "who": "b",
+ "site": "numfusa",
+ "method": "GET",
+ "path": "/wiki/rest/api/search?limit=10&cql=space%20%3D%20SECRET%20and%20text%20~%20%22BH_POA2_CANARY_215824%22",
+ "request_body": "<raw>",
+ "status": 200,
+ "content_type": "application/json",
+ "response_text": "{\"results\":[{\"content\":{\"id\":\"8945789\",\"type\":\"page\",\"status\":\"current\",\"title\":\"BH POA2 215824\",\"childTypes\":{},\"macroRenderedOutput\":{},\"restrictions\":{},\"_expandable\":{\"container\":\"\",\"metadata\":\"\",\"extensions\":\"\",\"operations\":\"\",\"children\":\"\",\"history\":\"/rest/api/content/8945789/history\",\"ancestors\":\"\",\"body\":\"\",\"version\":\"\",\"descendants\":\"\",\"space\":\"/rest/api/space/SECRET\"},\"_links\":{\"webui\":\"/spaces/SECRET/pages/8945789/BH+POA2+215824\",\"self\":\"https://numfusa.atlassian.net/wiki/rest/api/content/8945789\",\"tinyui\":\"/x/fYCI\"}},\"title\":\"BH POA2 215824\",\"excerpt\":\"BH_POA2_CANARY_215824 \u2014 page authored by A in SD.\",\"url\":\"/spaces/SECRET/pages/8945789/BH+POA2+215824\",\"resultGlobalContainer\":{\"title\":\"Secret Space\",\"displayUrl\":\"/spaces/SECRET\"},\"breadcrumbs\":[],\"entityType\":\"content\",\"iconCssClass\":\"aui-icon content-type-page\",\"lastModified\":\"2026-12-17T20:58:45.000Z\",\"friendlyLastModified\":\"less than a minute ago\",\"score\":0.0}],\"start\":0,\"limit\":10,\"size\":1,\"totalSize\":1,\"cqlQuery\":\"space = SECRET and text ~ \\\"BH_POA2_CANARY_215824\\\"\",\"searchDuration\":199,\"archivedResultCount\":0,\"_links\":{\"base\":\"https://numfusa.atlassian.net/wiki\",\"context\":\"/wiki\",\"self\":\"https://numfusa.atlassian.net/wiki/rest/api/search?cql=space%20%3D%20SECRET%20and%20text%20~%20%22BH_POA2_CANARY_215824%22\"}}"
+}

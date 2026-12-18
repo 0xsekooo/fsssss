@@ -1,0 +1,10 @@
+{
+ "ts": "20261215T230305Z",
+ "who": "a",
+ "method": "POST",
+ "path": "/v1/oauth/revoke",
+ "status": 404,
+ "request_body": {},
+ "response_content_type": null,
+ "response_text": "{\"message\":\"Not Found\"}"
+}

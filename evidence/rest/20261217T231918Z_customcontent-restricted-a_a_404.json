@@ -1,0 +1,11 @@
+{
+ "ts": "20261217T231918Z",
+ "who": "a",
+ "site": "numfusa",
+ "method": "GET",
+ "path": "/wiki/api/v2/pages/8945682/custom-content",
+ "request_body": "<raw>",
+ "status": 404,
+ "content_type": "application/json",
+ "response_text": "{\"errors\":[{\"status\":404,\"code\":\"NOT_FOUND\",\"title\":\"Could not find page with id {8945682}\",\"detail\":null}]}"
+}

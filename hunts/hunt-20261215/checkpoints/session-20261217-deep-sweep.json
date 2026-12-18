@@ -1,0 +1,14 @@
+{
+  "name": "session-20261217-deep-sweep",
+  "agent": "orchestrator",
+  "note": "Deep sweep on capable (T1 numfusa + T2 gogle0points). No confirmed P1/P2/P3. Key results: attachment URL path traversal (user-scoped only); poll scoping solid; TikZ sandbox holds; approval 2FA/restrict/allowUserUpdates server-enforced; site",
+  "ts": "2026-12-17T03:09:58+00:00",
+  "next_action": "Continue on capable: (a) test Node prototype pollution via object-accepting RPCs (sites.update theme, approval/publish configuration, member options); (b) formatting macro renderers with content-context tokens (swagger/rss/url macros) for SSRF/XXE; (c) business logic in publish approvers/publishOnApproval; (d) consider requesting a paid-edition test tenant from operator to unblock restricted-content tests; (e) record negatives through ledger gate chain and refresh coverage.",
+  "slice_status": "SUSPENDED",
+  "objective": {
+    "kind": "p1p2p3-until-found",
+    "status": "OPEN"
+  },
+  "event_count": 6,
+  "state_sha256": "e933bee56c645709"
+}

@@ -1,0 +1,127 @@
+{
+ "ts": "20261217T225907Z",
+ "who": "b",
+ "tag": "calx-b-get-after-move",
+ "http_status": 200,
+ "request": {
+  "operationName": "useInvokeExtensionRelayMutation",
+  "variables": {
+   "input": {
+    "contextIds": [
+     "ari:cloud:confluence:e55b5a6d-274f-4b15-a4c1-35d3e335d6a4:workspace/33a43f51-7a15-4f7c-8e10-9e0c903d75f9"
+    ],
+    "extensionId": "ari:cloud:ecosystem::extension/940ba09e-2961-4460-b5d2-92bc1d4754e8/a4748ec2-e494-4e79-8df6-4bef5e1e06a3/static/conf-wrapper-space",
+    "payload": {
+     "call": {
+      "functionKey": "rpc",
+      "payload": {
+       "type": "query",
+       "path": "calendar.confluence.events.get",
+       "input": {
+        "calendarId": 9175047,
+        "limit": 10,
+        "offset": 0,
+        "startDate": 1797000000000,
+        "endDate": 1798000000000
+       },
+       "isBatchCall": false
+      }
+     },
+     "context": {
+      "cloudId": "e55b5a6d-274f-4b15-a4c1-35d3e335d6a4",
+      "localId": "ari-cloud-ecosystem--extension-940ba09e-2961-4460-b5d2-92bc1d4754e8-a4748ec2-e494-4e79-8df6-4bef5e1e06a3-static-conf-wrapper-space",
+      "accountId": "712020:4a2ffddb-c6af-4bbb-ac6f-95f91d5bddea",
+      "environmentId": "a4748ec2-e494-4e79-8df6-4bef5e1e06a3",
+      "environmentType": "PRODUCTION",
+      "moduleKey": "conf-wrapper-space",
+      "siteUrl": "https://numfusa.atlassian.net",
+      "appVersion": "14.9.0",
+      "extension": {
+       "space": {
+        "id": "819204",
+        "key": "SD"
+       },
+       "type": "confluence:spacePage"
+      },
+      "spaceKey": "SD",
+      "space": {
+       "id": "819204",
+       "key": "SD"
+      },
+      "type": "confluence:spacePage"
+     },
+     "contextToken": "eyJhbGciOiJS...<redacted>"
+    },
+    "entryPoint": "resolver"
+   }
+  }
+ },
+ "response_redacted": {
+  "data": {
+   "invokeExtension": {
+    "success": true,
+    "response": {
+     "body": {
+      "result": {
+       "data": [
+        {
+         "event": {
+          "allDay": false,
+          "calendarId": 9175047,
+          "created": "2026-12-17T18:05:08.000Z",
+          "createdBy": "712020:4a2ffddb-c6af-4bbb-ac6f-95f91d5bddea",
+          "customType": null,
+          "description": "CONFIDENTIAL CALRESTR2-530707",
+          "endDate": "2026-12-18T11:00:00.000Z",
+          "externalLinks": {},
+          "id": 30002,
+          "locationId": null,
+          "metaData": {},
+          "name": "SECRET EVENT CALRESTR2-530707",
+          "nextReminderAt": null,
+          "occurrenceIndex": null,
+          "priority": "medium",
+          "recurringScheduleId": null,
+          "reminderChannels": [],
+          "reminderTimes": {
+           "one-week": false,
+           "two-days": false,
+           "one-day": false,
+           "one-hour": false,
+           "ten-minutes": false
+          },
+          "startDate": "2026-12-18T10:00:00.000Z",
+          "tags": [],
+          "text": "TOP SECRET CALRESTR2-530707",
+          "timezone": "UTC",
+          "type": "standard",
+          "updated": "2026-12-17T18:05:08.000Z",
+          "updatedBy": "712020:4a2ffddb-c6af-4bbb-ac6f-95f91d5bddea"
+         },
+         "participants": [],
+         "externalParticipants": [],
+         "linkedContents": [],
+         "errors": [],
+         "permissions": {
+          "edit": true,
+          "delete": true
+         }
+        }
+       ]
+      }
+     }
+    },
+    "contextToken": {
+     "jwt": "eyJhbGciOiJS...<redacted>",
+     "expiresAt": "1797549239000"
+    },
+    "rateLimitProperties": {
+     "rateLimitRemaining": 99,
+     "rateLimitReset": 1797548346,
+     "rateLimitValue": 300
+    },
+    "errors": null
+   }
+  }
+ }
+}

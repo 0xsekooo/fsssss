@@ -1,0 +1,213 @@
+{
+  "schema": "bughunter.evidence-manifest.v1",
+  "created_at": "2026-12-18T01:25:18+00:00",
+  "files": [
+    {
+      "path": "provenance.json",
+      "sha256": "30863ccbb1285da6e1e7b11ded7ed4761fc22d8e8d902dc91af1aeec4eeca63b",
+      "verification": {
+        "verified": true,
+        "method": "sha256",
+        "at": "2026-12-18T01:25:18+00:00"
+      }
+    },
+    {
+      "path": "redacted_sample.txt",
+      "sha256": "ab204c3ee8255c027205c65055d71d5d3102c4101109d432326a54b9192dd506",
+      "verification": {
+        "verified": true,
+        "method": "sha256",
+        "at": "2026-12-18T01:25:18+00:00"
+      }
+    },
+    {
+      "path": "restricted_pages.out",
+      "sha256": "1121cfccd5913f0a63fec40a6ffd44ea64f9dc135c66634ba001d10bcf4302a2",
+      "verification": {
+        "verified": true,
+        "method": "sha256",
+        "at": "2026-12-18T01:25:18+00:00"
+      }
+    },
+    {
+      "path": "controls.json",
+      "sha256": "89c5987364f6d18a875f47cf7841f0546e4003fd31019064057d2cb8a1cee080",
+      "verification": {
+        "verified": true,
+        "method": "sha256",
+        "at": "2026-12-18T01:25:18+00:00"
+      }
+    },
+    {
+      "path": "count_affected.sh",
+      "sha256": "02b0741f7179b591b72ce50dfb6994ff95a05a251fa352273b0dcffd2398e62c",
+      "verification": {
+        "verified": true,
+        "method": "sha256",
+        "at": "2026-12-18T01:25:18+00:00"
+      }
+    },
+    {
+      "path": "counter-evidence.json",
+      "sha256": "05ea427ec9a1a29e37bb336e42c4b6efd2456ccf2e51467bcaa48a90edd5aa24",
+      "verification": {
+        "verified": true,
+        "method": "sha256",
+        "at": "2026-12-18T01:25:18+00:00"
+      }
+    },
+    {
+      "path": "behavior_review.json",
+      "sha256": "9df03de94649290d5bb1a18d8fa21837f868fd9bb59e9c6186e92e1030c91f81",
+      "verification": {
+        "verified": true,
+        "method": "sha256",
+        "at": "2026-12-18T01:25:18+00:00"
+      }
+    },
+    {
+      "path": "trace.jsonl",
+      "sha256": "b8c51835e53297334b19a12e3431776d06363ce55dc44a26584774d2ca753663",
+      "verification": {
+        "verified": true,
+        "method": "sha256",
+        "at": "2026-12-18T01:25:18+00:00"
+      }
+    },
+    {
+      "path": "zip_analysis.json",
+      "sha256": "848435b94fb4550889e5c2e99d0ca93e1d4b2ec0bfb9d8d0077ab049b4b25f4a",
+      "verification": {
+        "verified": true,
+        "method": "sha256",
+        "at": "2026-12-18T01:25:18+00:00"
+      }
+    },
+    {
+      "path": "restricted_pages.json",
+      "sha256": "751c9d83439b94ff949ee4e37a8c3187915d44834a9bc359b9d7829100e31ffb",
+      "verification": {
+        "verified": true,
+        "method": "sha256",
+        "at": "2026-12-18T01:25:18+00:00"
+      }
+    },
+    {
+      "path": "confirm_run.json",
+      "sha256": "15d53e6119f8e180fab07ac2b328f12fcfd37cecddd6e3423dd229e4630892ea",
+      "verification": {
+        "verified": true,
+        "method": "sha256",
+        "at": "2026-12-18T01:25:18+00:00"
+      }
+    },
+    {
+      "path": "triage.md",
+      "sha256": "ac68351e2f4bab00050f3b2da3723f9ad53d99c4af3965b0ddea27ba1d36a649",
+      "verification": {
+        "verified": true,
+        "method": "sha256",
+        "at": "2026-12-18T01:25:18+00:00"
+      }
+    },
+    {
+      "path": "pairs/export_progress_pair.txt",
+      "sha256": "e88e87469d0d042c700267ca68b63de6aef029e85629f796f73f07dbd22b933e",
+      "verification": {
+        "verified": true,
+        "method": "sha256",
+        "at": "2026-12-18T01:25:18+00:00"
+      }
+    },
+    {
+      "path": "pairs/export_zipurl_pair.txt",
+      "sha256": "eda7d7cca636474c3dd531af8d004f5baa9134aba819fee12237394751137b99",
+      "verification": {
+        "verified": true,
+        "method": "sha256",
+        "at": "2026-12-18T01:25:18+00:00"
+      }
+    },
+    {
+      "path": "pairs/control_previewpage_denied.txt",
+      "sha256": "0af03c6015dfc69bcefe9095417ca8e7cbbf46eef394df977eb9a6f72eba4571",
+      "verification": {
+        "verified": true,
+        "method": "sha256",
+        "at": "2026-12-18T01:25:18+00:00"
+      }
+    },
+    {
+      "path": "pairs/export_ziparchive_pair.txt",
+      "sha256": "7020a61ca1fae91e48f69c2e3531113dbc240fe386a7980f1ffbb7434fda7057",
+      "verification": {
+        "verified": true,
+        "method": "sha256",
+        "at": "2026-12-18T01:25:18+00:00"
+      }
+    },
+    {
+      "path": "pairs/export_deploy_pair.txt",
+      "sha256": "e495c7efc975dcfb2e88b75dece359c6d7faf054bcb70f0c41ef1b36bbd92780",
+      "verification": {
+        "verified": true,
+        "method": "sha256",
+        "at": "2026-12-18T01:25:18+00:00"
+      }
+    },
+    {
+      "path": "captures/product_contract_ui.txt",
+      "sha256": "53f3db60f9c62947a1f64f14f7c76aaf4644fcdbd45493c9200a2417f73a96ba",
+      "verification": {
+        "verified": true,
+        "method": "sha256",
+        "at": "2026-12-18T01:25:18+00:00"
+      }
+    },
+    {
+      "path": "captures/who_can_do_what.md",
+      "sha256": "ed3228bf06b316fa05103513eba2e660dea83f8326594a45193d73e33d82d873",
+      "verification": {
+        "verified": true,
+        "method": "sha256",
+        "at": "2026-12-18T01:25:18+00:00"
+      }
+    },
+    {
+      "path": "captures/program_scope_capture.txt",
+      "sha256": "ce2367254af01199f6d6c6b04b79588600d05e21124fc7c532a0c5bb8bb709cf",
+      "verification": {
+        "verified": true,
+        "method": "sha256",
+        "at": "2026-12-18T01:25:18+00:00"
+      }
+    },
+    {
+      "path": "captures/export_docs.md",
+      "sha256": "0fc2a60db5a4fd9a28894f11a6bef58cd3b85564bc6412c1c9860f8e34adcf4f",
+      "verification": {
+        "verified": true,
+        "method": "sha256",
+        "at": "2026-12-18T01:25:18+00:00"
+      }
+    },
+    {
+      "path": "captures/restricted_page_docs.md",
+      "sha256": "a6e22bde5dc80a41f8b933b57e35f74ad191c05dba6e96a75ef3098dbef269b6",
+      "verification": {
+        "verified": true,
+        "method": "sha256",
+        "at": "2026-12-18T01:25:18+00:00"
+      }
+    },
+    {
+      "path": "captures/release_notes.md",
+      "sha256": "513c088918aa6b0d9cd2e347c7bd98656f476b2dce9331129df8da09ff151005",
+      "verification": {
+        "verified": true,
+        "method": "sha256",
+        "at": "2026-12-18T01:25:18+00:00"
+      }
+    }
+  ]
+}

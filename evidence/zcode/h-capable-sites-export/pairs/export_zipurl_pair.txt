@@ -1,0 +1,14 @@
+request_id: cap-zip-url-1
+method: POST
+url: https://gogle0points.atlassian.net/gateway/api/graphql/pq/17357ad13472c97d7073c2a1eb4b600d98011b17893ba0a316e9e5de283bfc82?operation=useInvokeExtensionRelayMutation
+identity_context: B — site collaborator on gogle0points.atlassian.net, all 11 site permissions false (Confluence member; no read access to BHREST214432)
+request_description: sites.confluence.site.buildZipDownloadUrl {siteId:"d2169937-5350-48a9-9299-7a23cab43ee4", processId:"589912e1-7b62-4c2c-88c3-03b2266bc74c"} with B (signed URL redacted)
+response_status: 200
+--- response body (redacted) ---
+{
+ "result": {
+  "data": {
+   "downloadUrl": "<signed S3 URL redacted; path sites/bhsite460148/_builds/589912e1-7b62-4c2c-88c3-03b2266bc74c.zip>"
+  }
+ }
+}

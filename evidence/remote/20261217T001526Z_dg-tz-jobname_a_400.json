@@ -1,0 +1,15 @@
+{
+ "ts": "20261217T001526Z",
+ "who": "a",
+ "method": "POST",
+ "path": "/v1/diagram/tikz",
+ "status": 400,
+ "request_body": {
+  "diagram_source": "\\documentclass{standalone}\n\\usepackage{tikz}\n\\begin{document}\n\\errmessage{JOBN=\\jobname}\n\\begin{tikzpicture}\\draw (0,0) circle (1);\\end{tikzpicture}\n\\end{document}",
+  "diagram_type": "tikz",
+  "engine_version": "",
+  "dark_mode": false
+ },
+ "response_content_type": null,
+ "response_text": "Error 400: ! JOBN=file.\nl.4 \\errmessage{JOBN=\\jobname}\n\nlatex: Not reading from /dev/null.tex (openin_any = p; no extended check).\n\nlatex: Not reading from /dev/null.tex (openin_any = p; no extended check).\n\nlatex: Not reading from /dev/null.tex (openin_any = p; no extended check). (exit code 1)"
+}

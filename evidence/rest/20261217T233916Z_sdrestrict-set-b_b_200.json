@@ -1,0 +1,44 @@
+{
+ "ts": "20261217T233916Z",
+ "who": "b",
+ "site": "numfusa",
+ "method": "PUT",
+ "path": "/wiki/rest/api/content/9437220/restriction",
+ "request_body": [
+  {
+   "operation": "read",
+   "restrictions": {
+    "user": {
+     "results": [
+      {
+       "type": "known",
+       "accountId": "712020:4a2ffddb-c6af-4bbb-ac6f-95f91d5bddea"
+      }
+     ]
+    },
+    "group": {
+     "results": []
+    }
+   }
+  },
+  {
+   "operation": "update",
+   "restrictions": {
+    "user": {
+     "results": [
+      {
+       "type": "known",
+       "accountId": "712020:4a2ffddb-c6af-4bbb-ac6f-95f91d5bddea"
+      }
+     ]
+    },
+    "group": {
+     "results": []
+    }
+   }
+  }
+ ],
+ "status": 200,
+ "content_type": "application/json",
+ "response_text": "{\"results\":[{\"operation\":\"read\",\"restrictions\":{\"user\":{\"results\":[{\"type\":\"known\",\"accountId\":\"712020:4a2ffddb-c6af-4bbb-ac6f-95f91d5bddea\",\"accountType\":\"atlassian\",\"email\":\"numfusa@gmail.com\",\"publicName\":\"Test\",\"profilePicture\":{\"path\":\"/wiki/aa-avatar/712020:4a2ffddb-c6af-4bbb-ac6f-95f91d5bddea\",\"width\":48,\"height\":48,\"isDefault\":false},\"displayName\":\"Test\",\"isExternalCollaborator\":false,\"isGuest\":false,\"locale\":\"en_US\",\"accountStatus\":\"active\",\"_expandable\":{\"operations\":\"\",\"personalSpace\":\"\"},\"_links\":{\"self\":\"https://numfusa.atlassian.net/wiki/rest/api/user?accountId=712020:4a2ffddb-c6af-4bbb-ac6f-95f91d5bddea\"}}],\"start\":0,\"limit\":200,\"size\":1},\"group\":{\"results\":[],\"start\":0,\"limit\":200,\"size\":0}},\"_expandable\":{\"content\":\"/rest/api/content/9437220\"},\"_links\":{\"self\":\"https://numfusa.atlassian.net/wiki/rest/api/content/9437220/restriction/byOperation/read\"}},{\"operation\":\"update\",\"restrictions\":{\"user\":{\"results\":[{\"type\":\"known\",\"accountId\":\"712020:4a2ffddb-c6af-4bbb-ac6f-95f91d5bddea\",\"accountType\":\"atlassian\",\"email\":\"numfusa@gmail.com\",\"publicName\":\"Test\",\"profilePicture\":{\"path\":\"/wiki/aa-avatar/712020:4a2ffddb-c6af-4bbb-ac6f-95f91d5bddea\",\"width\":48,\"height\":48,\"isDefault\":false},\"displayName\":\"Test\",\"isExternalCollaborator\":false,\"isGuest\":false,\"locale\":\"en_US\",\"accountStatus\":\"active\",\"_expandable\":{\"operations\":\"\",\"personalSpace\":\"\"},\"_links\":{\"self\":\"https://numfusa.atlassian.net/wiki/rest/api/user?accountId=712020:4a2ffddb-c6af-4bbb-ac6f-95f91d5bddea\"}}],\"start\":0,\"limit\":200,\"size\":1},\"group\":{\"results\":[],\"start\":0,\"limit\":200,\"size\":0}},\"_expandable\":{\"content\":\"/rest/api/content/9437220\"},\"_links\":{\"self\":\"https://numfusa.atlassian.net/wiki/rest/api/content/9437220/restriction/byOperation/update\"}}],\"start\":0,\"limit\":200,\"size\":2,\"restrictionsHash\":\"e81114070257f38b0c87767b4b3fe164ef377a921014c6603ba693bfe802ba0e\",\"_links\":{\"context\":\"/wiki\",\"base\":\"https://numfusa.atlassian.net/wiki\",\"byOperation\":\"https://numfusa.atlassian.net/wiki/rest/api/content/9437220/restriction/byOperation\"}}"
+}

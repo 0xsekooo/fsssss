@@ -1,0 +1,374 @@
+{
+ "ts": "20261217T213830Z",
+ "who": "a",
+ "tag": "ai-getusage-a",
+ "http_status": 200,
+ "request": {
+  "operationName": "useInvokeExtensionRelayMutation",
+  "variables": {
+   "input": {
+    "contextIds": [
+     "ari:cloud:confluence:9476e477-625b-48ff-97cb-8ab376cb4575:workspace/725b1575-72db-4d46-bc69-1fc64dcc4b05"
+    ],
+    "extensionId": "ari:cloud:ecosystem::extension/940ba09e-2961-4460-b5d2-92bc1d4754e8/a4748ec2-e494-4e79-8df6-4bef5e1e06a3/static/conf-wrapper-space",
+    "payload": {
+     "call": {
+      "functionKey": "rpc",
+      "payload": {
+       "type": "query",
+       "path": "accessor.confluence.ai.getUsage",
+       "input": {
+        "days": 30
+       },
+       "isBatchCall": false
+      }
+     },
+     "context": {
+      "localId": "ari-cloud-ecosystem--extension-940ba09e-2961-4460-b5d2-92bc1d4754e8-a4748ec2-e494-4e79-8df6-4bef5e1e06a3-static-conf-wrapper-space",
+      "environmentId": "a4748ec2-e494-4e79-8df6-4bef5e1e06a3",
+      "environmentType": "PRODUCTION",
+      "moduleKey": "conf-wrapper-space",
+      "siteUrl": "https://gogle0points.atlassian.net",
+      "appVersion": "14.9.0",
+      "extension": {
+       "space": {
+        "id": "1277954",
+        "key": "BHTEST"
+       },
+       "type": "confluence:spacePage"
+      },
+      "spaceKey": "BHTEST",
+      "space": {
+       "id": "1277954",
+       "key": "BHTEST"
+      },
+      "type": "confluence:spacePage",
+      "macro": null
+     },
+     "contextToken": "eyJhbGciOiJS...<redacted>"
+    },
+    "entryPoint": "resolver"
+   }
+  }
+ },
+ "response_redacted": {
+  "result": {
+   "data": {
+    "available": true,
+    "days": [
+     {
+      "day": "2026-11-18",
+      "builtinTokens": 0,
+      "builtinUsedPercent": 0,
+      "byokTokens": 0,
+      "inputTokens": 0,
+      "outputTokens": 0,
+      "requests": 0,
+      "byokCostUsd": 0
+     },
+     {
+      "day": "2026-11-19",
+      "builtinTokens": 0,
+      "builtinUsedPercent": 0,
+      "byokTokens": 0,
+      "inputTokens": 0,
+      "outputTokens": 0,
+      "requests": 0,
+      "byokCostUsd": 0
+     },
+     {
+      "day": "2026-11-20",
+      "builtinTokens": 0,
+      "builtinUsedPercent": 0,
+      "byokTokens": 0,
+      "inputTokens": 0,
+      "outputTokens": 0,
+      "requests": 0,
+      "byokCostUsd": 0
+     },
+     {
+      "day": "2026-11-21",
+      "builtinTokens": 0,
+      "builtinUsedPercent": 0,
+      "byokTokens": 0,
+      "inputTokens": 0,
+      "outputTokens": 0,
+      "requests": 0,
+      "byokCostUsd": 0
+     },
+     {
+      "day": "2026-11-22",
+      "builtinTokens": 0,
+      "builtinUsedPercent": 0,
+      "byokTokens": 0,
+      "inputTokens": 0,
+      "outputTokens": 0,
+      "requests": 0,
+      "byokCostUsd": 0
+     },
+     {
+      "day": "2026-11-23",
+      "builtinTokens": 0,
+      "builtinUsedPercent": 0,
+      "byokTokens": 0,
+      "inputTokens": 0,
+      "outputTokens": 0,
+      "requests": 0,
+      "byokCostUsd": 0
+     },
+     {
+      "day": "2026-11-24",
+      "builtinTokens": 0,
+      "builtinUsedPercent": 0,
+      "byokTokens": 0,
+      "inputTokens": 0,
+      "outputTokens": 0,
+      "requests": 0,
+      "byokCostUsd": 0
+     },
+     {
+      "day": "2026-11-25",
+      "builtinTokens": 0,
+      "builtinUsedPercent": 0,
+      "byokTokens": 0,
+      "inputTokens": 0,
+      "outputTokens": 0,
+      "requests": 0,
+      "byokCostUsd": 0
+     },
+     {
+      "day": "2026-11-26",
+      "builtinTokens": 0,
+      "builtinUsedPercent": 0,
+      "byokTokens": 0,
+      "inputTokens": 0,
+      "outputTokens": 0,
+      "requests": 0,
+      "byokCostUsd": 0
+     },
+     {
+      "day": "2026-11-27",
+      "builtinTokens": 0,
+      "builtinUsedPercent": 0,
+      "byokTokens": 0,
+      "inputTokens": 0,
+      "outputTokens": 0,
+      "requests": 0,
+      "byokCostUsd": 0
+     },
+     {
+      "day": "2026-11-28",
+      "builtinTokens": 0,
+      "builtinUsedPercent": 0,
+      "byokTokens": 0,
+      "inputTokens": 0,
+      "outputTokens": 0,
+      "requests": 0,
+      "byokCostUsd": 0
+     },
+     {
+      "day": "2026-11-29",
+      "builtinTokens": 0,
+      "builtinUsedPercent": 0,
+      "byokTokens": 0,
+      "inputTokens": 0,
+      "outputTokens": 0,
+      "requests": 0,
+      "byokCostUsd": 0
+     },
+     {
+      "day": "2026-11-30",
+      "builtinTokens": 0,
+      "builtinUsedPercent": 0,
+      "byokTokens": 0,
+      "inputTokens": 0,
+      "outputTokens": 0,
+      "requests": 0,
+      "byokCostUsd": 0
+     },
+     {
+      "day": "2026-12-01",
+      "builtinTokens": 0,
+      "builtinUsedPercent": 0,
+      "byokTokens": 0,
+      "inputTokens": 0,
+      "outputTokens": 0,
+      "requests": 0,
+      "byokCostUsd": 0
+     },
+     {
+      "day": "2026-12-02",
+      "builtinTokens": 0,
+      "builtinUsedPercent": 0,
+      "byokTokens": 0,
+      "inputTokens": 0,
+      "outputTokens": 0,
+      "requests": 0,
+      "byokCostUsd": 0
+     },
+     {
+      "day": "2026-12-03",
+      "builtinTokens": 0,
+      "builtinUsedPercent": 0,
+      "byokTokens": 0,
+      "inputTokens": 0,
+      "outputTokens": 0,
+      "requests": 0,
+      "byokCostUsd": 0
+     },
+     {
+      "day": "2026-12-04",
+      "builtinTokens": 0,
+      "builtinUsedPercent": 0,
+      "byokTokens": 0,
+      "inputTokens": 0,
+      "outputTokens": 0,
+      "requests": 0,
+      "byokCostUsd": 0
+     },
+     {
+      "day": "2026-12-05",
+      "builtinTokens": 0,
+      "builtinUsedPercent": 0,
+      "byokTokens": 0,
+      "inputTokens": 0,
+      "outputTokens": 0,
+      "requests": 0,
+      "byokCostUsd": 0
+     },
+     {
+      "day": "2026-12-06",
+      "builtinTokens": 0,
+      "builtinUsedPercent": 0,
+      "byokTokens": 0,
+      "inputTokens": 0,
+      "outputTokens": 0,
+      "requests": 0,
+      "byokCostUsd": 0
+     },
+     {
+      "day": "2026-12-07",
+      "builtinTokens": 0,
+      "builtinUsedPercent": 0,
+      "byokTokens": 0,
+      "inputTokens": 0,
+      "outputTokens": 0,
+      "requests": 0,
+      "byokCostUsd": 0
+     },
+     {
+      "day": "2026-12-08",
+      "builtinTokens": 0,
+      "builtinUsedPercent": 0,
+      "byokTokens": 0,
+      "inputTokens": 0,
+      "outputTokens": 0,
+      "requests": 0,
+      "byokCostUsd": 0
+     },
+     {
+      "day": "2026-12-09",
+      "builtinTokens": 0,
+      "builtinUsedPercent": 0,
+      "byokTokens": 0,
+      "inputTokens": 0,
+      "outputTokens": 0,
+      "requests": 0,
+      "byokCostUsd": 0
+     },
+     {
+      "day": "2026-12-10",
+      "builtinTokens": 0,
+      "builtinUsedPercent": 0,
+      "byokTokens": 0,
+      "inputTokens": 0,
+      "outputTokens": 0,
+      "requests": 0,
+      "byokCostUsd": 0
+     },
+     {
+      "day": "2026-12-11",
+      "builtinTokens": 0,
+      "builtinUsedPercent": 0,
+      "byokTokens": 0,
+      "inputTokens": 0,
+      "outputTokens": 0,
+      "requests": 0,
+      "byokCostUsd": 0
+     },
+     {
+      "day": "2026-12-12",
+      "builtinTokens": 0,
+      "builtinUsedPercent": 0,
+      "byokTokens": 0,
+      "inputTokens": 0,
+      "outputTokens": 0,
+      "requests": 0,
+      "byokCostUsd": 0
+     },
+     {
+      "day": "2026-12-13",
+      "builtinTokens": 0,
+      "builtinUsedPercent": 0,
+      "byokTokens": 0,
+      "inputTokens": 0,
+      "outputTokens": 0,
+      "requests": 0,
+      "byokCostUsd": 0
+     },
+     {
+      "day": "2026-12-14",
+      "builtinTokens": 0,
+      "builtinUsedPercent": 0,
+      "byokTokens": 0,
+      "inputTokens": 0,
+      "outputTokens": 0,
+      "requests": 0,
+      "byokCostUsd": 0
+     },
+     {
+      "day": "2026-12-15",
+      "builtinTokens": 0,
+      "builtinUsedPercent": 0,
+      "byokTokens": 0,
+      "inputTokens": 0,
+      "outputTokens": 0,
+      "requests": 0,
+      "byokCostUsd": 0
+     },
+     {
+      "day": "2026-12-16",
+      "builtinTokens": 0,
+      "builtinUsedPercent": 0,
+      "byokTokens": 0,
+      "inputTokens": 0,
+      "outputTokens": 0,
+      "requests": 0,
+      "byokCostUsd": 0
+     },
+     {
+      "day": "2026-12-17",
+      "builtinTokens": 0,
+      "builtinUsedPercent": 0,
+      "byokTokens": 0,
+      "inputTokens": 0,
+      "outputTokens": 0,
+      "requests": 0,
+      "byokCostUsd": 0
+     }
+    ],
+    "limits": {
+     "builtinUsedPercent": 0
+    },
+    "mode": "builtin",
+    "today": {
+     "builtinTokens": 0,
+     "byokTokens": 0,
+     "siteBuiltinTokens": 0
+    },
+    "byokCostUsd": 0,
+    "truncated": false
+   }
+  }
+ }
+}

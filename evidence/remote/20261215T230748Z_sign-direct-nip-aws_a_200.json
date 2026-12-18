@@ -1,0 +1,15 @@
+{
+ "ts": "20261215T230748Z",
+ "who": "a",
+ "method": "POST",
+ "path": "/v1/url/sign",
+ "status": 200,
+ "request_body": {
+  "purpose": "img",
+  "urls": [
+   "aHR0cHM6Ly8xNjkuMjU0LjE2OS4yNTQubmlwLmlvLw"
+  ]
+ },
+ "response_content_type": null,
+ "response_text": "{\"signed\":{\"https://169.254.169.254.nip.io/\":null}}"
+}

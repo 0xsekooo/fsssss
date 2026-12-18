@@ -1,0 +1,142 @@
+{
+ "ts": "20261217T181838Z",
+ "who": "a",
+ "tag": "pubsync-logs2-a",
+ "http_status": 200,
+ "request": {
+  "operationName": "useInvokeExtensionRelayMutation",
+  "variables": {
+   "input": {
+    "contextIds": [
+     "ari:cloud:confluence:e55b5a6d-274f-4b15-a4c1-35d3e335d6a4:workspace/33a43f51-7a15-4f7c-8e10-9e0c903d75f9"
+    ],
+    "extensionId": "ari:cloud:ecosystem::extension/940ba09e-2961-4460-b5d2-92bc1d4754e8/a4748ec2-e494-4e79-8df6-4bef5e1e06a3/static/conf-wrapper-space",
+    "payload": {
+     "call": {
+      "functionKey": "rpc",
+      "payload": {
+       "type": "query",
+       "path": "publish.confluence.process.logs",
+       "input": {
+        "processId": "c230046f-dcca-433c-ad7a-915bd17ee726",
+        "limit": 20,
+        "offset": 0
+       },
+       "isBatchCall": false
+      }
+     },
+     "context": {
+      "cloudId": "e55b5a6d-274f-4b15-a4c1-35d3e335d6a4",
+      "localId": "ari-cloud-ecosystem--extension-940ba09e-2961-4460-b5d2-92bc1d4754e8-a4748ec2-e494-4e79-8df6-4bef5e1e06a3-static-conf-wrapper-space",
+      "accountId": "712020:465bf50e-43bb-4c6d-a62d-daf05100c5c6",
+      "environmentId": "a4748ec2-e494-4e79-8df6-4bef5e1e06a3",
+      "environmentType": "PRODUCTION",
+      "moduleKey": "conf-wrapper-space",
+      "siteUrl": "https://numfusa.atlassian.net",
+      "appVersion": "14.6.0",
+      "extension": {
+       "space": {
+        "id": "819204",
+        "key": "SD"
+       },
+       "type": "confluence:spacePage"
+      },
+      "spaceKey": "SD",
+      "space": {
+       "id": "819204",
+       "key": "SD"
+      },
+      "type": "confluence:spacePage"
+     },
+     "contextToken": "eyJhbGciOiJS...<redacted>"
+    },
+    "entryPoint": "resolver"
+   }
+  }
+ },
+ "response_redacted": {
+  "data": {
+   "invokeExtension": {
+    "success": true,
+    "response": {
+     "body": {
+      "result": {
+       "data": {
+        "logs": [
+         {
+          "processLogId": "020b5bc5-53a3-41dc-bb08-076b3f03ccf3",
+          "processId": "c230046f-dcca-433c-ad7a-915bd17ee726",
+          "processItemId": null,
+          "level": "info",
+          "message": "Bulk Publish completed",
+          "createdAt": "2026-12-17T18:18:04.616Z"
+         },
+         {
+          "processLogId": "a6cb88f0-5789-4739-8ab9-9391382a96b4",
+          "processId": "c230046f-dcca-433c-ad7a-915bd17ee726",
+          "processItemId": "6f3db2e7-ebf6-43c8-ada8-abebc14f2cd0",
+          "level": "info",
+          "message": "Successfully published page 9404417",
+          "createdAt": "2026-12-17T18:18:04.557Z"
+         },
+         {
+          "processLogId": "79e70438-20c4-4f66-a8db-d7498a1d333d",
+          "processId": "c230046f-dcca-433c-ad7a-915bd17ee726",
+          "processItemId": null,
+          "level": "info",
+          "message": "Bulk Publish preparation done",
+          "createdAt": "2026-12-17T18:18:02.019Z"
+         },
+         {
+          "processLogId": "07e11be6-5aa1-4ad8-800a-c471ab319b5a",
+          "processId": "c230046f-dcca-433c-ad7a-915bd17ee726",
+          "processItemId": null,
+          "level": "debug",
+          "message": "Created 1 process items",
+          "createdAt": "2026-12-17T18:18:01.478Z"
+         },
+         {
+          "processLogId": "00befb81-dbf7-4a10-a363-06860a784aa1",
+          "processId": "c230046f-dcca-433c-ad7a-915bd17ee726",
+          "processItemId": null,
+          "level": "info",
+          "message": "Filtered 0 homepages, 1 items remaining",
+          "createdAt": "2026-12-17T18:18:01.017Z"
+         },
+         {
+          "processLogId": "bf3e70f6-22ca-48cb-a1c4-a5747ef5caa5",
+          "processId": "c230046f-dcca-433c-ad7a-915bd17ee726",
+          "processItemId": null,
+          "level": "info",
+          "message": "Preparing Bulk Publish for 1 items",
+          "createdAt": "2026-12-17T18:18:00.671Z"
+         },
+         {
+          "processLogId": "a631b667-be91-4f55-abbf-91eb0577a2ff",
+          "processId": "c230046f-dcca-433c-ad7a-915bd17ee726",
+          "processItemId": null,
+          "level": "info",
+          "message": "Filtering out homepages (publishHomepage is false)",
+          "createdAt": "2026-12-17T18:18:00.671Z"
+         }
+        ],
+        "total": 7,
+        "hasMore": false
+       }
+      }
+     }
+    },
+    "contextToken": {
+     "jwt": "eyJhbGciOiJS...<redacted>",
+     "expiresAt": "1797532048000"
+    },
+    "rateLimitProperties": {
+     "rateLimitRemaining": 49,
+     "rateLimitReset": 1797531517,
+     "rateLimitValue": 300
+    },
+    "errors": null
+   }
+  }
+ }
+}

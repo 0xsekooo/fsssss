@@ -1,0 +1,12 @@
+Error 400: ! I can't find file `/etc/hostname'.
+l.4 \@@input /etc/hostname
+! Emergency stop.
+l.4 
+
+latex: Not reading from /dev/null.tex (openin_any = p; no extended check).
+
+latex: Not reading from /dev/null.tex (openin_any = p; no extended check).
+
+latex: Not reading from /dev/null.tex (openin_any = p; no extended check).
+
+latex: Not reading from /etc/hostname (openin_any = p; no extended check). (exit code 1)

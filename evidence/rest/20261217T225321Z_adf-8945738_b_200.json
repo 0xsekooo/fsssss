@@ -1,0 +1,11 @@
+{
+ "ts": "20261217T225321Z",
+ "who": "b",
+ "site": "numfusa",
+ "method": "GET",
+ "path": "/wiki/api/v2/pages/8945738?body-format=atlas_doc_format",
+ "request_body": "<raw>",
+ "status": 200,
+ "content_type": "application/json",
+ "response_text": "{\"authorId\":\"712020:465bf50e-43bb-4c6d-a62d-daf05100c5c6\",\"parentType\":\"page\",\"spaceId\":\"819204\",\"parentId\":\"819413\",\"ownerId\":\"712020:465bf50e-43bb-4c6d-a62d-daf05100c5c6\",\"lastOwnerId\":null,\"createdAt\":\"2026-12-17T19:29:01.658Z\",\"position\":8760,\"version\":{\"number\":1,\"message\":\"\",\"minorEdit\":false,\"authorId\":\"712020:465bf50e-43bb-4c6d-a62d-daf05100c5c6\",\"createdAt\":\"2026-12-17T19:29:01.658Z\",\"ncsStepVersion\":\"1\"},\"body\":{\"atlas_doc_format\":{\"representation\":\"atlas_doc_format\",\"value\":\"{\\\"type\\\":\\\"doc\\\",\\\"content\\\":[{\\\"type\\\":\\\"paragraph\\\",\\\"content\\\":[{\\\"text\\\":\\\"fmt\\\",\\\"type\\\":\\\"text\\\"}]},{\\\"type\\\":\\\"extension\\\",\\\"attrs\\\":{\\\"extensionType\\\":\\\"com.atlassian.confluence.macro.core\\\",\\\"extensionKey\\\":\\\"ndunzd-cf-mc-html\\\",\\\"parameters\\\":{\\\"macroParams\\\":{\\\"guestParams\\\":{\\\"value\\\":\\\"{\\\\\\\"html\\\\\\\": \\\\\\\"<div id='bhx' style='padding:8px;background:#eef'>BH-XSS-FMT-CANARY</div>\\\\\\\", \\\\\\\"css\\\\\\\": \\\\\\\"\\\\\\\", \\\\\\\"javascript\\\\\\\": \\\\\\\"document.title='BH-FMT-MACRO-JS';try{parent.document.documentElement.setAttribute('data-bhfmt','1')}catch(e){}\\\\\\\"}\\\"}},\\\"macroMetadata\\\":{\\\"macroId\\\":{\\\"value\\\":\\\"22222222-3333-4444-5555-b1454560cba3\\\"},\\\"schemaVersion\\\":{\\\"value\\\":\\\"1\\\"},\\\"title\\\":\\\"ndunzd-cf-mc-html\\\"}}}}],\\\"version\\\":1}\"}},\"status\":\"current\",\"title\":\"BH HTMLJS FMT Test cc2e00\",\"id\":\"8945738\",\"_links\":{\"editui\":\"/spaces/SD/pages/edit-v2/8945738\",\"webui\":\"/spaces/SD/pages/8945738/BH+HTMLJS+FMT+Test+cc2e00\",\"edituiv2\":\"/spaces/SD/pages/edit-v2/8945738\",\"tinyui\":\"/x/SoCI\",\"base\":\"https://numfusa.atlassian.net/wiki\"}}"
+}

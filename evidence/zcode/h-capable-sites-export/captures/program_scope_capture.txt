@@ -1,0 +1,10 @@
+Source: /root/bughunt/capable/scope.txt (operator-loaded program scope)
+Retrieved: 2026-12-18T01:16:08Z
+---
+Focus: Capable for Confluence app (Capable Works Limited Atlassian Marketplace).
+Authorization: ONLY the 15 target apps listed below, tested on OPERATOR-OWNED Atlassian Cloud instances only.
+Operator-owned tenants: https://gogle0points.atlassian.net , https://numfusa.atlassian.net
+Focus Areas:
+Cross Instance Data Leakage/Access (Unauthorized data access between instances)
+Access Control Vulnerabilities (Insecure Direct Object Reference issues, etc)
+Each app runtime is tested on the operator-owned Atlassian Cloud tenants.

@@ -1,0 +1,14 @@
+{
+  "name": "session-20261217-sweep2",
+  "agent": "orchestrator",
+  "note": "See note: restricted-content battery fully enforced on T1 (suite + separate Approval/Formatting/Images/Publishing), calendar/team/AI/msteams/canReadPage/JWT/admin gates enforced, images external URL not fetched, Formatting poll content-keye",
+  "ts": "2026-12-17T19:37:00+00:00",
+  "next_action": "Resolve HTML-macro JS renderer path and test sandbox claim (nested srcdoc sandbox flags + parent __bridge access); then test untested Jira apps Markdown for Jira 4.6.0 / Diagrams for Jira 5.6.0 via scripts/jira_relay.py; then swagger/rss via separate Formatting app backend; refresh coverage matrix.",
+  "slice_status": "CHECKPOINTED",
+  "objective": {
+    "kind": "p1p2p3-until-found",
+    "status": "OPEN"
+  },
+  "event_count": 11,
+  "state_sha256": "2a5e42327de085b2"
+}

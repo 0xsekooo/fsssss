@@ -1,0 +1,80 @@
+{
+ "ts": "20261217T025308Z",
+ "who": "a",
+ "tag": "pipe-zip-prog-2",
+ "http_status": 200,
+ "request": {
+  "operationName": "useInvokeExtensionRelayMutation",
+  "variables": {
+   "input": {
+    "contextIds": [
+     "ari:cloud:confluence:9476e477-625b-48ff-97cb-8ab376cb4575:workspace/725b1575-72db-4d46-bc69-1fc64dcc4b05"
+    ],
+    "extensionId": "ari:cloud:ecosystem::extension/940ba09e-2961-4460-b5d2-92bc1d4754e8/a4748ec2-e494-4e79-8df6-4bef5e1e06a3/static/conf-wrapper-space",
+    "payload": {
+     "call": {
+      "functionKey": "rpc",
+      "payload": {
+       "type": "query",
+       "path": "sites.confluence.site.deployProgress",
+       "input": {
+        "siteId": "d2169937-5350-48a9-9299-7a23cab43ee4",
+        "processId": "3143db99-0b5a-442c-96af-aa6446e6724d"
+       },
+       "isBatchCall": false
+      }
+     },
+     "context": {
+      "localId": "ari-cloud-ecosystem--extension-940ba09e-2961-4460-b5d2-92bc1d4754e8-a4748ec2-e494-4e79-8df6-4bef5e1e06a3-static-conf-wrapper-space",
+      "environmentId": "a4748ec2-e494-4e79-8df6-4bef5e1e06a3",
+      "environmentType": "PRODUCTION",
+      "moduleKey": "conf-wrapper-space",
+      "siteUrl": "https://gogle0points.atlassian.net",
+      "appVersion": "14.7.0",
+      "extension": {
+       "space": {
+        "id": "1277954",
+        "key": "BHTEST"
+       },
+       "type": "confluence:spacePage"
+      },
+      "spaceKey": "BHTEST",
+      "space": {
+       "id": "1277954",
+       "key": "BHTEST"
+      },
+      "type": "confluence:spacePage",
+      "macro": null
+     },
+     "contextToken": "eyJhbGciOiJS...<redacted>"
+    },
+    "entryPoint": "resolver"
+   }
+  }
+ },
+ "response_redacted": {
+  "result": {
+   "data": {
+    "processId": "3143db99-0b5a-442c-96af-aa6446e6724d",
+    "siteId": "d2169937-5350-48a9-9299-7a23cab43ee4",
+    "status": "success",
+    "mode": "zip",
+    "totalPages": 4,
+    "processedPages": 4,
+    "completedSpaces": 1,
+    "totalSpaces": 1,
+    "errors": [],
+    "downloadUrl": "https://capable-sites-content-eu-production.s3.eu-central-1.amazonaws.com/sites/bhsite460148/_builds/3143db99-0b5a-442c-96af-aa6446e6724d.zip?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=ASIAUY6JPODWK6DCJAPE%2F20261217%2Feu-central-1%2Fs3%2Faws4_request&X-Amz-Date=20261217T025306Z&X-Amz-Expires=86400&X-Amz-Security-Token=IQoJb3JpZ2luX2VjEOP%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FwEaDGV1LWNlbnRyYWwtMSJIMEYCIQDuLkYGNV4N19t%2BPnKvdnJz%2FfUyMd%2BJJej%2FLxPAKCgRdgIhAMRStNR15sl%2FnJJI%2FaZqWA4b4lPr9sRjcT8uhetk3HXTKpMECKz%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FwEQABoMMzI4NDUwNjY2NzMyIgz%2FnW45LVxWMrkBBfgq5wPcClE8Od592lrsPvyIBYjFIwRmwV5kz9LUTk2qX3SVd11kYONzMQuW4Z%2FAvu3%2B%2F2oVd67DyHE49ARylY9eRZidxdrlfHpiaHbillCyWyuY9PFiL83qmCYE%2BHS4fG51TEUMvmCpvor65WS%2FBU36GK7IEhsTlzbTVbBVRI7l0409m5Dc7NNXBHJbjf61vRyCs10v4kd55IE%2B8DOtlb5V7oTK4n1fJ5%2F9GSp7wPqfF3qdZ29z7M7af8prR%2FmQKHB3foAa%2Bi7ElQQIedANYwx5uc8J9%2FLu9vp9hCV7ONtix%2FkYMeuyFV%2BObbBB4nYmQHpId2RfS5mhvrXNNa%2FdP%2FIRSTQ8%2BKAOrBGB3E8DvHnzRaDX67xb23NeC67PEpPpa%2F8sPnVuOkjU66P%2FLBLyKkmq1%2BbCcDCTst2hEVkexyNlYIDX8GMEwSwE8FJf%2BZ%2FaituAA9IGqpqYaBGYr%2FNIgmeeZj2FgxkHhAOb5KoI2nKxcJzjhQ%2B8tOm9SfRyeDMXXPV%2BnBJfO9X44b2EaEwFIvcQi2JjaGwTCMmf%2B0cx3mbPUyWeorOSqZQXx9wrTpUm00g2EW7PgqsCWi%2FAMxKYArsFnqbIFlh9C0VQvpTP2e8Bv2wbPSNHAHrfGj0fvjx9IsG0IDwHx4UH1a4tMOyZjdkGOo4BKcZPrzvrLxqOAMRCkoTvM6Pt8P5O2VzPRDUuD7RiL0UYfad4vmdTuR2EOP72S32wPgPz%2F4y%2BtIQOGKWmNXerSg80DiMO2fE1oPAIUr95dSm4uoyXJFBUgToXHu6CFSo7E96b4MfAvcK6Ygru014iUI7H1hq3H05F0Ffld2z0%2FvTlIpgJ0bS55zMd4iYWQA%3D%3D&X-Amz-Signature=957ac3783b89d05e335dbd405d3a61e0ce668ac2866bd29fbffa1487653c7006&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject",
+    "startedAt": "2026-12-17T02:52:57.130Z",
+    "updatedAt": "2026-12-17T02:53:07.546Z",
+    "finishedAt": "2026-12-17T02:53:07.546Z",
+    "items": {
+     "total": 1,
+     "processed": 1,
+     "success": 1,
+     "failed": 0
+    }
+   }
+  }
+ }
+}

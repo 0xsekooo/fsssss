@@ -1,0 +1,18 @@
+{
+ "set_zero": "/root/bughunt/capable/evidence/t2_relay/20261218T011116Z_confirm-20b-zeroperm-set_a_200.json",
+ "deploy_denied": {
+  "file": "/root/bughunt/capable/evidence/t2_relay/20261218T011118Z_confirm-21-b-deploy-mode-denied_b_200.json",
+  "brief": "ERR FORBIDDEN Collaborators on this site don't have permission to publish. Ask a Confluence admin to change this in the site's Collaborators settings."
+ },
+ "promote_denied": {
+  "file": "/root/bughunt/capable/evidence/t2_relay/20261218T011121Z_confirm-22-b-promote-denied_b_200.json",
+  "brief": "ERR FORBIDDEN Collaborators on this site don't have permission to publish. Ask a Confluence admin to change this in the site's Collaborators settings."
+ },
+ "restore": "/root/bughunt/capable/evidence/t2_relay/20261218T011123Z_confirm-23-restore-collab_a_200.json",
+ "bhrest_after": [
+  [
+   "3440702",
+   "BH Restricted Space BHREST214432 Home"
+  ]
+ ]
+}

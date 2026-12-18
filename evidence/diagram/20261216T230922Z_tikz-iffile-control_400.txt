@@ -1,0 +1,10 @@
+Error 400: ! FILE_MISSING.
+\reserved@a ->\errmessage {FILE_MISSING}
+                                        
+l.3 ...ge{FILE_EXISTS}}{\errmessage{FILE_MISSING}}
+
+latex: Not reading from /dev/null.tex (openin_any = p; no extended check).
+
+latex: Not reading from /dev/null.tex (openin_any = p; no extended check).
+
+latex: Not reading from /dev/null.tex (openin_any = p; no extended check). (exit code 1)

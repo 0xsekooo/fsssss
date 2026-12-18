@@ -1,0 +1,11 @@
+{
+ "ts": "20261217T223615Z",
+ "who": "a",
+ "site": "gogle0points",
+ "method": "GET",
+ "path": "/wiki/api/v2/spaces/3440645",
+ "request_body": "<raw>",
+ "status": 200,
+ "content_type": "application/json",
+ "response_text": "{\"spaceOwnerId\":\"712020:465bf50e-43bb-4c6d-a62d-daf05100c5c6\",\"authorId\":\"712020:465bf50e-43bb-4c6d-a62d-daf05100c5c6\",\"homepageId\":\"3440702\",\"createdAt\":\"2026-12-17T20:44:36.658Z\",\"icon\":null,\"description\":{},\"status\":\"current\",\"name\":\"BH Restricted Space BHREST214432\",\"key\":\"BHREST214432\",\"id\":\"3440645\",\"type\":\"global\",\"_links\":{\"webui\":\"/spaces/BHREST214432\",\"base\":\"https://gogle0points.atlassian.net/wiki\"},\"currentActiveAlias\":\"BHREST214432\"}"
+}

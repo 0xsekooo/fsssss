@@ -1,0 +1,15 @@
+{
+ "ts": "20261217T211240Z",
+ "who": "a",
+ "method": "POST",
+ "path": "/v1/url/sign",
+ "status": 200,
+ "request_body": {
+  "purpose": "img",
+  "urls": [
+   "aHR0cHM6Ly9odHRwYmluZ28ub3JnL2ltYWdlL3BuZw"
+  ]
+ },
+ "response_content_type": null,
+ "response_text": "{\"signed\":{\"https://httpbingo.org/image/png\":\"https://client.api.app.eu.gocapable.com/v1/url/i/eyJ2IjoxLCJ1IjoiaHR0cHM6Ly9odHRwYmluZ28ub3JnL2ltYWdlL3BuZyIsImMiOiJlNTViNWE2ZC0yNzRmLTRiMTUtYTRjMS0zNWQzZTMzNWQ2YTQiLCJhIjoiY29uZmx1ZW5jZS1zdWl0ZSIsInQiOiJpbWciLCJtIjoyNjIxNDQwLCJlIjoxNzk3NTQ4NDAwfQ/VBqGljh_6XKXkNekokzhiFyevumPkjbP6QZxA8u_P-o\"}}"
+}

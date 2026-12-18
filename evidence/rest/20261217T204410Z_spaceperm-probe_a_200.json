@@ -1,0 +1,11 @@
+{
+ "ts": "20261217T204410Z",
+ "who": "a",
+ "site": "gogle0points",
+ "method": "GET",
+ "path": "/wiki/api/v2/spaces/1277954",
+ "request_body": "<raw>",
+ "status": 200,
+ "content_type": "application/json",
+ "response_text": "{\"spaceOwnerId\":\"712020:465bf50e-43bb-4c6d-a62d-daf05100c5c6\",\"authorId\":\"712020:465bf50e-43bb-4c6d-a62d-daf05100c5c6\",\"homepageId\":\"1278066\",\"createdAt\":\"2026-12-16T21:48:18.688Z\",\"icon\":null,\"description\":{},\"status\":\"current\",\"name\":\"BH Cross Instance Test\",\"key\":\"BHTEST\",\"id\":\"1277954\",\"type\":\"global\",\"_links\":{\"webui\":\"/spaces/BHTEST\",\"base\":\"https://gogle0points.atlassian.net/wiki\"},\"currentActiveAlias\":\"BHTEST\"}"
+}

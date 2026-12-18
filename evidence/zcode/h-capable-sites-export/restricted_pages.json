@@ -1,0 +1,44 @@
+{
+ "captured_from": [
+  "evidence/t2_relay/20261218T011002Z_confirm-06-rest-privpage-b_b_403.json",
+  "evidence/rest/20261218T011003Z_confirm-07-rest-privpage-a_a_200.json",
+  "evidence/rest/20261218T010926Z_final-rest-create-bhrest-rec2_a_200.json",
+  "evidence/rest/20261218T010927Z_final-rest-create-bhrest-rec3_a_200.json",
+  "evidence/zcode/h-capable-sites-export/zip_analysis.json"
+ ],
+ "space_key": "BHREST214432",
+ "space_slug": "bhrest214432",
+ "space_id": "3440645",
+ "pages": [
+  {
+   "page_id": "3440702",
+   "space_slug": "bhrest214432",
+   "title": "BH Restricted Space BHREST214432 Home",
+   "canary": "BH_PRIVATE_CANARY_7c41d9",
+   "export_file": "bh-restricted-space-bhrest214432/index.html",
+   "exposed_in_export": true,
+   "rest_as_b": 403,
+   "rest_as_a": 200
+  },
+  {
+   "page_id": "4259841",
+   "space_slug": "bhrest214432",
+   "title": "BH Restricted Record 2 556165",
+   "canary": "BH_PRIV_REC2_556165",
+   "export_file": "bh-restricted-space-bhrest214432/bh-restricted-record-2-556165.html",
+   "exposed_in_export": true,
+   "rest_as_b_control": "403 Space is restricted captured for same restricted space on page 3440702",
+   "rest_as_a_control": "created/read by A within the same restricted space"
+  },
+  {
+   "page_id": "3833868",
+   "space_slug": "bhrest214432",
+   "title": "BH Restricted Record 3 556165",
+   "canary": "BH_PRIV_REC3_556165",
+   "export_file": "bh-restricted-space-bhrest214432/bh-restricted-record-3-556165.html",
+   "exposed_in_export": true,
+   "rest_as_b_control": "403 Space is restricted captured for same restricted space on page 3440702",
+   "rest_as_a_control": "created/read by A within the same restricted space"
+  }
+ ]
+}

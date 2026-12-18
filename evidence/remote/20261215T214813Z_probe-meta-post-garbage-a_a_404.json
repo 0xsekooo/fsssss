@@ -1,0 +1,12 @@
+{
+ "ts": "20261215T214813Z",
+ "who": "a",
+ "method": "POST",
+ "path": "/v1/url/meta",
+ "status": 404,
+ "request_body": {
+  "foo": "bar"
+ },
+ "response_content_type": null,
+ "response_text": "{\"message\":\"Not Found\"}"
+}

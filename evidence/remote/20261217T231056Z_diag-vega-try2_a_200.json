@@ -1,0 +1,15 @@
+{
+ "ts": "20261217T231056Z",
+ "who": "a",
+ "method": "POST",
+ "path": "/v1/diagram/vega",
+ "status": 200,
+ "request_body": {
+  "diagram_source": "{\"$schema\": \"https://vega.github.io/schema/vega/v5.json\", \"width\": 120, \"height\": 40, \"marks\": [{\"type\": \"text\", \"encode\": {\"enter\": {\"text\": {\"value\": \"BH_VEGA_OK\"}}}}]}",
+  "diagram_type": "vega",
+  "engine_version": "",
+  "dark_mode": false
+ },
+ "response_content_type": null,
+ "response_text": "<svg xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" version=\"1.1\" class=\"marks\" width=\"120\" height=\"49\" viewBox=\"0 0 120 49\"><g fill=\"none\" stroke-miterlimit=\"4\" transform=\"translate(0,9)\"><g class=\"mark-group role-frame root\" role=\"graphics-object\" aria-roledescription=\"group mark container\"><g transform=\"translate(0,0)\"><path class=\"background\" aria-hidden=\"true\" d=\"M0,0h120v40h-120Z\"/><g><g class=\"mark-text role-mark\" role=\"graphics-object\" aria-roledescription=\"text mark container\"><text text-anchor=\"start\" transform=\"translate(0,0)\" font-family=\"sans-serif\" font-size=\"11px\" fill=\"#000\">BH_VEGA_OK</text></g></g><path class=\"foreground\" aria-hidden=\"true\" d=\"\" display=\"none\"/></g></g></g></svg>"
+}

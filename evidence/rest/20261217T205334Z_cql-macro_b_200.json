@@ -1,0 +1,11 @@
+{
+ "ts": "20261217T205334Z",
+ "who": "b",
+ "site": "numfusa",
+ "method": "GET",
+ "path": "/wiki/rest/api/search?limit=10&cql=macro%20%3D%20%22njyzjq-cf-mc-diagrams%22",
+ "request_body": "<raw>",
+ "status": 200,
+ "content_type": "application/json",
+ "response_text": "{\"results\":[{\"content\":{\"id\":\"2260997\",\"type\":\"page\",\"status\":\"current\",\"title\":\"\\uD83D\\uDCCA Capable Diagrams\",\"childTypes\":{},\"macroRenderedOutput\":{},\"restrictions\":{},\"_expandable\":{\"container\":\"\",\"metadata\":\"\",\"extensions\":\"\",\"operations\":\"\",\"children\":\"\",\"history\":\"/rest/api/content/2260997/history\",\"ancestors\":\"\",\"body\":\"\",\"version\":\"\",\"descendants\":\"\",\"space\":\"/rest/api/space/CAPABLEASSETSTORE\"},\"_links\":{\"webui\":\"/spaces/CAPABLEASSETSTORE/pages/2260997/Capable+Diagrams\",\"self\":\"https://numfusa.atlassian.net/wiki/rest/api/content/2260997\",\"tinyui\":\"/x/BYAi\"}},\"title\":\"\\uD83D\\uDCCA Capable Diagrams\",\"excerpt\":\"Capable Diagrams turns text and drawings into rendered, versioned diagrams directly in your pages - no external drawing tool required. It speaks every popular diagram language, from a full draw.io canvas to text-based Mermaid, PlantUML and BPMN.\\nCapable Diagrams turns text and drawings into rendered, versioned diagrams directly in your pages - no external dr\",\"url\":\"/spaces/CAPABLEASSETSTORE/pages/2260997/Capable+Diagrams\",\"resultGlobalContainer\":{\"title\":\"Capable Asset Store\",\"displayUrl\":\"/spaces/CAPABLEASSETSTORE\"},\"breadcrumbs\":[],\"entityType\":\"content\",\"iconCssClass\":\"aui-icon content-type-page\",\"lastModified\":\"2026-12-15T21:00:41.000Z\",\"friendlyLastModified\":\"Dec 15, 2026\",\"score\":0.0}],\"start\":0,\"limit\":10,\"size\":1,\"totalSize\":1,\"cqlQuery\":\"macro = \\\"njyzjq-cf-mc-diagrams\\\"\",\"searchDuration\":249,\"archivedResultCount\":0,\"_links\":{\"base\":\"https://numfusa.atlassian.net/wiki\",\"context\":\"/wiki\",\"self\":\"https://numfusa.atlassian.net/wiki/rest/api/search?cql=macro%20%3D%20%22njyzjq-cf-mc-diagrams%22\"}}"
+}

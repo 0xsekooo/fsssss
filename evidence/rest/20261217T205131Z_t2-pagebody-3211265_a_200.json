@@ -1,0 +1,11 @@
+{
+ "ts": "20261217T205131Z",
+ "who": "a",
+ "site": "gogle0points",
+ "method": "GET",
+ "path": "/wiki/rest/api/content/3211265?expand=body.storage",
+ "request_body": "<raw>",
+ "status": 200,
+ "content_type": "application/json",
+ "response_text": "{\"id\":\"3211265\",\"type\":\"page\",\"ari\":\"ari:cloud:confluence:9476e477-625b-48ff-97cb-8ab376cb4575:page/3211265\",\"base64EncodedAri\":\"YXJpOmNsb3VkOmNvbmZsdWVuY2U6OTQ3NmU0NzctNjI1Yi00OGZmLTk3Y2ItOGFiMzc2Y2I0NTc1OmNvbnRlbnQvMzIxMTI2NQ==\",\"status\":\"current\",\"title\":\"BH ExtImg Test b47243\",\"macroRenderedOutput\":{},\"body\":{\"storage\":{\"value\":\"<p>extimg</p><ac:image><ri:url ri:value=\\\"https://httpbingo.org/image/png\\\" /></ac:image>\",\"representation\":\"storage\",\"embeddedContent\":[],\"_expandable\":{\"content\":\"/rest/api/content/3211265\"}},\"_expandable\":{\"editor\":\"\",\"atlas_doc_format\":\"\",\"view\":\"\",\"export_view\":\"\",\"styled_view\":\"\",\"markdown\":\"\",\"dynamic\":\"\",\"editor2\":\"\",\"anonymous_export_view\":\"\"}},\"extensions\":{\"position\":3047},\"_expandable\":{\"container\":\"/rest/api/space/BHTEST\",\"metadata\":\"\",\"restrictions\":\"/rest/api/content/3211265/restriction/byOperation\",\"history\":\"/rest/api/content/3211265/history\",\"version\":\"\",\"descendants\":\"/rest/api/content/3211265/descendant\",\"space\":\"/rest/api/space/BHTEST\",\"childTypes\":\"\",\"schedulePublishInfo\":\"\",\"operations\":\"\",\"schedulePublishDate\":\"\",\"children\":\"/rest/api/content/3211265/child\",\"ancestors\":\"\",\"draftVersion\":\"\"},\"_links\":{\"editui\":\"/spaces/BHTEST/pages/edit-v2/3211265\",\"webui\":\"/spaces/BHTEST/pages/3211265/BH+ExtImg+Test+b47243\",\"edituiv2\":\"/spaces/BHTEST/pages/edit-v2/3211265\",\"context\":\"/wiki\",\"self\":\"https://gogle0points.atlassian.net/wiki/rest/api/content/3211265\",\"tinyui\":\"/x/AQAx\",\"collection\":\"/rest/api/content\",\"base\":\"https://gogle0points.atlassian.net/wiki\"}}"
+}

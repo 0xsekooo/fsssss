@@ -1,0 +1,13 @@
+request_id: cap-zip-download-1
+method: GET
+url: https://capable-sites-content-eu-production.s3.eu-central-1.amazonaws.com/sites/bhsite460148/_builds/589912e1-7b62-4c2c-88c3-03b2266bc74c.zip (signed query parameters redacted)
+identity_context: B — site collaborator on gogle0points.atlassian.net, all 11 site permissions false
+request_description: Download the archive URL returned by buildZipDownloadUrl as B
+response_status: 200
+--- response summary ---
+size: 207636
+sha256: 62082ed52b925c2d9f493ba84d50e7685f8b495280ca9184c1531c255a142ee4
+file_count: 98
+canary_counts: {"BH_PRIVATE_CANARY_7c41d9": 1, "BH_PRIV_REC2_556165": 1, "BH_PRIV_REC3_556165": 1}
+files_with_canary: {"BH_PRIVATE_CANARY_7c41d9": ["bh-restricted-space-bhrest214432/index.html"], "BH_PRIV_REC2_556165": ["bh-restricted-space-bhrest214432/bh-restricted-record-2-556165.html"], "BH_PRIV_REC3_556165": ["bh-restricted-space-bhrest214432/bh-restricted-record-3-556165.html"]}
+private_space_slug_files: ["bh-restricted-space-bhrest214432.html", "bh-restricted-space-bhrest214432/bh-restricted-record-2-556165.html", "bh-restricted-space-bhrest214432/bh-restricted-record-2-556165.md", "bh-restricted-space-bhrest214432/bh-restricted-record-3-556165.html", "bh-restricted-space-bhrest214432/bh-restricted-record-3-556165.md", "bh-restricted-space-bhrest214432/index.html", "bh-restricted-space-bhrest214432/index.md", "bh-restricted-space-bhrest214432/sitemap.xml"]

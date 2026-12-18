@@ -1,0 +1,166 @@
+{
+ "ts": "20261217T180807Z",
+ "who": "b",
+ "tag": "pubproc4-logs-b",
+ "http_status": 200,
+ "request": {
+  "operationName": "useInvokeExtensionRelayMutation",
+  "variables": {
+   "input": {
+    "contextIds": [
+     "ari:cloud:confluence:e55b5a6d-274f-4b15-a4c1-35d3e335d6a4:workspace/33a43f51-7a15-4f7c-8e10-9e0c903d75f9"
+    ],
+    "extensionId": "ari:cloud:ecosystem::extension/940ba09e-2961-4460-b5d2-92bc1d4754e8/a4748ec2-e494-4e79-8df6-4bef5e1e06a3/static/conf-wrapper-space",
+    "payload": {
+     "call": {
+      "functionKey": "rpc",
+      "payload": {
+       "type": "query",
+       "path": "publish.confluence.process.logs",
+       "input": {
+        "processId": "ed542c92-3613-4031-9016-6ba75fa22f2a",
+        "limit": 10,
+        "offset": 0
+       },
+       "isBatchCall": false
+      }
+     },
+     "context": {
+      "cloudId": "e55b5a6d-274f-4b15-a4c1-35d3e335d6a4",
+      "localId": "ari-cloud-ecosystem--extension-940ba09e-2961-4460-b5d2-92bc1d4754e8-a4748ec2-e494-4e79-8df6-4bef5e1e06a3-static-conf-wrapper-space",
+      "accountId": "712020:4a2ffddb-c6af-4bbb-ac6f-95f91d5bddea",
+      "environmentId": "a4748ec2-e494-4e79-8df6-4bef5e1e06a3",
+      "environmentType": "PRODUCTION",
+      "moduleKey": "conf-wrapper-space",
+      "siteUrl": "https://numfusa.atlassian.net",
+      "appVersion": "14.6.0",
+      "extension": {
+       "space": {
+        "id": "819204",
+        "key": "SD"
+       },
+       "type": "confluence:spacePage"
+      },
+      "spaceKey": "SD",
+      "space": {
+       "id": "819204",
+       "key": "SD"
+      },
+      "type": "confluence:spacePage"
+     },
+     "contextToken": "eyJhbGciOiJS...<redacted>"
+    },
+    "entryPoint": "resolver"
+   }
+  }
+ },
+ "response_redacted": {
+  "data": {
+   "invokeExtension": {
+    "success": true,
+    "response": {
+     "body": {
+      "result": {
+       "data": {
+        "logs": [
+         {
+          "processLogId": "619c6c65-bb58-4669-b9ff-6d4774369d87",
+          "processId": "ed542c92-3613-4031-9016-6ba75fa22f2a",
+          "processItemId": null,
+          "level": "info",
+          "message": "Publish maintenance completed",
+          "createdAt": "2026-12-17T18:08:00.637Z"
+         },
+         {
+          "processLogId": "335295d3-0449-40fb-9199-d9fec4423cd9",
+          "processId": "ed542c92-3613-4031-9016-6ba75fa22f2a",
+          "processItemId": "7083d605-be3a-47e2-bb20-c2bd6fe107ed",
+          "level": "info",
+          "message": "Cleaned publish state for page 819483",
+          "createdAt": "2026-12-17T18:08:00.584Z"
+         },
+         {
+          "processLogId": "6f51e628-ecb0-4ee6-9f91-daa81dd0fee8",
+          "processId": "ed542c92-3613-4031-9016-6ba75fa22f2a",
+          "processItemId": "d9ef0b7c-02da-420f-8c96-bf87587f59f1",
+          "level": "info",
+          "message": "Cleaned publish state for page 6357000",
+          "createdAt": "2026-12-17T18:08:00.410Z"
+         },
+         {
+          "processLogId": "2337f2b9-61a6-4421-88ce-40a2a8afdaa0",
+          "processId": "ed542c92-3613-4031-9016-6ba75fa22f2a",
+          "processItemId": "cf832361-1e9c-4860-9f84-f3eaa2d30307",
+          "level": "info",
+          "message": "Cleaned publish state for page 2523467",
+          "createdAt": "2026-12-17T18:08:00.224Z"
+         },
+         {
+          "processLogId": "e94d30c6-0cf9-4466-8b79-f0948beccfc3",
+          "processId": "ed542c92-3613-4031-9016-6ba75fa22f2a",
+          "processItemId": "a6ef1e85-d5ea-475a-80e9-d30640ddfab6",
+          "level": "info",
+          "message": "Cleaned publish state for page 5898241",
+          "createdAt": "2026-12-17T18:08:00.049Z"
+         },
+         {
+          "processLogId": "79fc31f9-ed0e-4a6d-9fdb-5c8b5298f5a8",
+          "processId": "ed542c92-3613-4031-9016-6ba75fa22f2a",
+          "processItemId": "9b99f0a4-9d05-4304-beb9-1889cf7f3c9b",
+          "level": "info",
+          "message": "Cleaned publish state for page 6389761",
+          "createdAt": "2026-12-17T18:07:59.683Z"
+         },
+         {
+          "processLogId": "3b02cdbf-265a-4b58-a05d-0782dd8d1f43",
+          "processId": "ed542c92-3613-4031-9016-6ba75fa22f2a",
+          "processItemId": "93009030-8e8f-48ba-b630-e8fe7a7feabe",
+          "level": "info",
+          "message": "Cleaned publish state for page 2719786",
+          "createdAt": "2026-12-17T18:07:59.238Z"
+         },
+         {
+          "processLogId": "09e2ba55-4f31-4701-aacd-2e18eec120f5",
+          "processId": "ed542c92-3613-4031-9016-6ba75fa22f2a",
+          "processItemId": "75f6b6d9-d06b-411f-a31f-790e53817758",
+          "level": "info",
+          "message": "Cleaned publish state for page 3047427",
+          "createdAt": "2026-12-17T18:07:59.047Z"
+         },
+         {
+          "processLogId": "3444efc1-908f-4fcb-8653-239af6dba507",
+          "processId": "ed542c92-3613-4031-9016-6ba75fa22f2a",
+          "processItemId": "09fd7795-77a6-4a55-aaca-cee6d6c9c0d4",
+          "level": "info",
+          "message": "Cleaned publish state for page 6422543",
+          "createdAt": "2026-12-17T18:07:58.301Z"
+         },
+         {
+          "processLogId": "5701a56a-9d79-4364-8419-1a1dce013e94",
+          "processId": "ed542c92-3613-4031-9016-6ba75fa22f2a",
+          "processItemId": "6e1f5ced-ccd7-4c2f-959d-65f297f53cff",
+          "level": "info",
+          "message": "Cleaned publish state for page 819413",
+          "createdAt": "2026-12-17T18:07:57.408Z"
+         }
+        ],
+        "total": 21,
+        "hasMore": true
+       }
+      }
+     }
+    },
+    "contextToken": {
+     "jwt": "eyJhbGciOiJS...<redacted>",
+     "expiresAt": "1797531114000"
+    },
+    "rateLimitProperties": {
+     "rateLimitRemaining": 74,
+     "rateLimitReset": 1797530886,
+     "rateLimitValue": 300
+    },
+    "errors": null
+   }
+  }
+ }
+}

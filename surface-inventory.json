@@ -1,0 +1,37 @@
+{
+  "schema": "bughunter.surface-inventory.v1",
+  "program": "capable",
+  "generated_at": "2026-12-15T20:40:29.329943+00:00",
+  "root": "/root/bughunt/capable",
+  "status": "EMPTY",
+  "sources": [
+    "ledger.jsonl",
+    "scope.json"
+  ],
+  "scope_hosts": [
+    "https://marketplace.atlassian.com/apps/1234376?hosting=cloud&tab=overview",
+    "https://marketplace.atlassian.com/apps/1235439?hosting=cloud&tab=overview",
+    "https://marketplace.atlassian.com/apps/1235440?hosting=cloud&tab=overview",
+    "https://marketplace.atlassian.com/apps/1234761?hosting=cloud&tab=overview",
+    "https://marketplace.atlassian.com/apps/1235690?hosting=cloud&tab=overview",
+    "https://marketplace.atlassian.com/apps/1235441?hosting=cloud&tab=overview",
+    "https://marketplace.atlassian.com/apps/1235438?hosting=cloud&tab=overview",
+    "https://marketplace.atlassian.com/apps/2029014394?hosting=cloud&tab=overview",
+    "https://marketplace.atlassian.com/apps/1192022879?hosting=cloud&tab=overview",
+    "https://marketplace.atlassian.com/apps/1238214?hosting=cloud&tab=overview",
+    "https://marketplace.atlassian.com/apps/1216514/google-analytics-for-confluence-page-view-tracker-reports",
+    "https://marketplace.atlassian.com/apps/1225465/pdf-for-confluence-import-embed-documents?hosting=cloud&tab=overview",
+    "https://marketplace.atlassian.com/apps/1224602/smartsheet-for-confluence-tables-gantt-sheets-roadmap?hosting=cloud&tab=overview",
+    "https://marketplace.atlassian.com/apps/1224156/miro-whiteboard-for-confluence-draw-miro-boards?hosting=cloud&tab=overview",
+    "https://marketplace.atlassian.com/apps/1224606/microsoft-power-bi-embed-for-confluence-reporting?hosting=cloud&tab=overview"
+  ],
+  "endpoints": [],
+  "counts": {
+    "endpoints": 0,
+    "with_params": 0,
+    "object_endpoints": 0,
+    "tested": 0,
+    "confirmed": 0,
+    "ledger_surfaces": 0
+  }
+}

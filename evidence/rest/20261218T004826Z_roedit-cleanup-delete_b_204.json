@@ -1,0 +1,11 @@
+{
+ "ts": "20261218T004826Z",
+ "who": "b",
+ "site": "numfusa",
+ "method": "DELETE",
+ "path": "/wiki/rest/api/content/9633794",
+ "request_body": "<raw>",
+ "status": 204,
+ "content_type": null,
+ "response_text": ""
+}

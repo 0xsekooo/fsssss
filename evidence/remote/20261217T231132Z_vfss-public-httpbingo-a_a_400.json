@@ -1,0 +1,15 @@
+{
+ "ts": "20261217T231132Z",
+ "who": "a",
+ "method": "POST",
+ "path": "/v1/diagram/vega",
+ "status": 400,
+ "request_body": {
+  "diagram_source": "{\"$schema\": \"https://vega.github.io/schema/vega/v5.json\", \"width\": 240, \"height\": 80, \"data\": [{\"name\": \"d\", \"url\": \"https://httpbingo.org/json\", \"format\": {\"type\": \"json\"}}], \"marks\": [{\"type\": \"rect\", \"encode\": {\"enter\": {\"x\": {\"value\": 0}, \"y\": {\"value\": 0}, \"width\": {\"value\": 20}, \"height\": {\"value\": 20}, \"fill\": {\"value\": \"#eef\"}}}}, {\"type\": \"text\", \"from\": {\"data\": \"d\"}, \"encode\": {\"enter\": {\"text\": {\"field\": \"slideshow.author\"}, \"x\": {\"value\": 5}, \"y\": {\"value\": 40}, \"fill\": {\"value\": \"#000\"}}}}]}",
+  "diagram_type": "vega",
+  "engine_version": "",
+  "dark_mode": false
+ },
+ "response_content_type": null,
+ "response_text": "Error 400: Unable to load data from an URL: Kroki does not load external resources in Vega and Vega-Lite diagrams.\nPlease include your data set as 'values'. (exit code 13)"
+}

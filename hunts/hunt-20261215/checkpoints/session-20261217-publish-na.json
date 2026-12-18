@@ -1,0 +1,14 @@
+{
+  "name": "session-20261217-publish-na",
+  "agent": "orchestrator",
+  "note": "T1 paid-Confluence restricted-content sweep (page, attachment, calendar custom-content; suite 14.6.0): all app content-level controls held \u2014 pageMetadata.getShareInfo/get, accessor.index.page, node.get (all types), approval set/approve/repa",
+  "ts": "2026-12-17T18:37:09+00:00",
+  "next_action": "Continue until-found: (a) formatting app macro renderers (swagger/rss/tablecsv/search) via content-context tokens for SSRF/XXE/read-scope; (b) publishOnApproval approver interaction; (c) fresh ideas on T1 Standard / T2 Advanced surfaces; restricted-page battery is closed as enforced.",
+  "slice_status": "CHECKPOINTED",
+  "objective": {
+    "kind": "p1p2p3-until-found",
+    "status": "OPEN"
+  },
+  "event_count": 9,
+  "state_sha256": "8dd769108e8d8e99"
+}

@@ -1,0 +1,254 @@
+{
+  "schema_version": "bughunter.workspace.v1",
+  "hunt": {
+    "id": "hunt-20261215",
+    "program": "capable",
+    "status": "suspended",
+    "objective": {
+      "kind": "p1p2p3-until-found",
+      "status": "OPEN"
+    },
+    "next_action": "Continue hunt for a new P1/P2/P3 per standing objective; candidate confirmed P3 is recorded as h-capable-sites-export-20261218; no further work on this finding unless report draft/submission or platform feedback.",
+    "resume_count": 0,
+    "scope_fingerprint": "ef5a0220a058ce261664b11fffea3d7f46953432879328572f86507f940c7cab",
+    "scope_status": "loaded",
+    "task_budget": {
+      "max_tasks": 500,
+      "max_attempts_per_task": 3
+    },
+    "created_at": "2026-12-15T20:40:42+00:00",
+    "updated_at": "2026-12-18T01:25:04+00:00",
+    "updated_by": "orchestrator",
+    "schema_version": "bughunter.workspace.v1",
+    "last_checkpoint": "session-20261218-confirmed"
+  },
+  "root_node_id": "n_4eae31921d128cac",
+  "nodes": {
+    "n_4eae31921d128cac": {
+      "id": "n_4eae31921d128cac",
+      "kind": "application",
+      "name": "capable",
+      "parent_id": null,
+      "children": [],
+      "source": {
+        "file": null,
+        "line_start": null,
+        "line_end": null
+      },
+      "provenance": {
+        "discovered_by": "orchestrator",
+        "method": "hunt-init",
+        "at": "2026-12-15T20:40:42+00:00",
+        "confidence": "high"
+      },
+      "params": [],
+      "returns": "unknown",
+      "side_effects": [],
+      "callers": [],
+      "callees": [],
+      "related": [],
+      "auth": {
+        "authentication": "unknown",
+        "authorization": "unknown",
+        "validation": "unknown"
+      },
+      "data_flow": "unknown",
+      "hypotheses": [],
+      "questions": [],
+      "status": "discovered",
+      "next_step": "unknown",
+      "http_method": null,
+      "updated_at": "2026-12-15T20:40:42+00:00",
+      "updated_by": "orchestrator"
+    },
+    "prog_prog80415b2524ae7dd4": {
+      "id": "prog_prog80415b2524ae7dd4",
+      "kind": "program",
+      "name": "capable",
+      "parent": null,
+      "source": "surface-inventory.json",
+      "provenance": "surface-inventory",
+      "confidence": "HIGH",
+      "created_by": "orchestrator",
+      "updated_at": "2026-12-15T20:40:49+00:00"
+    }
+  },
+  "tasks": {},
+  "hypotheses": {},
+  "coverage": {},
+  "notes": [
+    {
+      "id": "note_ba1957e3907e53b5",
+      "ts": "2026-12-15T20:40:42+00:00",
+      "agent": "orchestrator",
+      "text": "Initialized hunt hunt-20261215 for capable.",
+      "links": {
+        "nodes": [
+          "n_4eae31921d128cac"
+        ],
+        "tasks": [],
+        "hypotheses": []
+      }
+    },
+    {
+      "id": "note_d68927728630b010",
+      "ts": "2026-12-16T22:27:07+00:00",
+      "agent": "orchestrator",
+      "text": "Session 2026-12-16 resume baseline: scope fingerprint verified. Manual Forge resolver relay testing on operator tenants numfusa (T1) and gogle0points (T2). Tested 138 RPC paths across suite/Jira apps: permission checks enforced on node/team/calendar/quality/presence/draft; cross-instance and attachment-image mismatches 404. Leads: (1) images.insert resolves a supplied attachment fileId globally and embeds a reference exposing hidden page title/space key in storage, but no bytes leaked and fileId must be known; (2) sites.* procedures and preview/render paths mostly untested; (3) publish.process.* untested; (4) formatting AI/banner/card generators and SSRF endpoints unproven; (5) Jira apps global pages use JQL index (permission checked so far). No confirmed finding; ledger empty.",
+      "links": {
+        "nodes": [],
+        "tasks": [],
+        "hypotheses": []
+      }
+    },
+    {
+      "id": "note_9b7e8bbef99b0d49",
+      "ts": "2026-12-17T03:05:33+00:00",
+      "agent": "orchestrator",
+      "text": "Session 2026-12-17 deep sweep (no confirmed finding): (1) CONFIRMED URL path traversal in images.confluence.content.getAttachmentImage via attachmentId (e.g. ../../../../content/<P2>/child/attachment/<att>) — same and separate Images app (d8793129) — but fetch runs with the CALLER's Confluence identity: cross-user target (B SECRET page 2195478/att5373994) returns 404 while A-readable target returns bytes; no privilege escalation, not submittable. (2) Poll macros are scoped by signed context token contentId; payload context spoof ignored; cross-tenant null. (3) TikZ renderer: app filter bypassable via \\csname/@@input and \\openout write, but TeX openin_any/openout_any=p, per-request CWD (jobname file), no shell-escape (write18 ignored), cross-request read failed; relative /etc read failed (CWD != /), '..' blocked by CDN 403. (4) Approval app server-enforces approver list, allowUserUpdates, restrictApprovalPermissions, authTokenRequired (2FA), space-admin; TOTP status cross-user denied; TOTP verify of self-computed RFC6238 codes failed (functional, not security). (5) Sites on T2: collaborator perms granular (setPassword/setSso/domains/setCollaborators/signOutEveryone/spaces/publishingMode/AskAI all denied); silent ignore on subdomain/theme fields; slug validation rejects traversal; subdomain regex enforced on create; preview iframe sandbox allow-scripts (no same-origin) + CSP; staging deploy + zip export worked (no out-of-site leakage); build zip image names hashed (no zipslip; Confluence strips ../ from attachment title, %2f stays literal). (6) Cross-instance: appsettings change on T1 did not propagate to T2; gateway mint blocks A for SECRET content/space tokens; context token authoritative. (7) SSRF guards: /v1/url/sign rejects internal/sslip/nip, /v1/url/proxy blocks IPs/private/rebinding (rbndr 500), /v1/rss/meta same; git-raw allows only raw.githubusercontent.com. (8) CSRF: gateway returns 403 Invalid CORS for evil Origin even with SameSite=None session cookie. (9) Studio append/update fails storage key regex for relay contexts (untested IDOR); AI unavailable on T1 (ai.available=false). (10) Separate apps checked: Publishing 6.7.0 same publish checks; Approval 11.7.0 same; Images 6.6.0 same traversal; Formatting 8.7.0 banner/card paths absent; PDF client-side URL fetch. (11) T1/T2 are Confluence FREE edition -> page/space restrictions impossible -> preview-restricted-page test BLOCKED by edition, not negative. (12) No secrets in bundles (AIza in Excalidraw vendor = public).",
+      "links": {
+        "nodes": [],
+        "tasks": [],
+        "hypotheses": []
+      }
+    },
+    {
+      "id": "note_408c0621fce69b49",
+      "ts": "2026-12-17T18:36:55+00:00",
+      "agent": "orchestrator",
+      "text": "20261217 publish-restriction lead -> DOCUMENTED NA (not a finding). Executed on T1 numfusa (paid Confluence, suite 14.6.0): A space admin (not on B's restricted page allowlist; REST 403 on page; restriction GET/PUT/DELETE 404; bulk.summary 0) sets publish config on AHTGTB4D9 (source 9076748, target A personal space 753667) and calls publish.confluence.bulk.publish {contents:[{id:9404417,type:page}]} -> true -> process 'Successfully published page 9404417' -> target page 8782529 body 'B CONFIDENTIAL PUBRESTRICT-9F6182E985' (canary verified). Reproduced page 9306118 -> target 9077434 (canary PUBRESTRICT2-C3110A23F5). publishAllPages re-published state-known items only (never-published restricted page 9273371 NOT enumerated). Server gates verified: source-space admin (SD -> 'Space not found, or you must be a space administrator to perform bulk publishing') and target-space admin (config.set target=SD -> 'User does not have permission to administer the target space'). Vendor docs cover it: confluence-page-restrictions ('app adds its own app user to source restrictions to read and republish restricted content; Restrictions are not copied'), troubleshooting 'Restricted source page was published and now anyone in the target space can read it' ('deliberately not copied'), FAQ ('Bulk runs need a space administrator of both the source and the target space'). Captures: evidence/docs/publish-restricted-na/. fp-db row added (fp-db.md). Not submitted. Objective remains OPEN.",
+      "links": {
+        "nodes": [],
+        "tasks": [],
+        "hypotheses": []
+      }
+    },
+    {
+      "id": "note_d134a5e00e722804",
+      "ts": "2026-12-17T19:36:59+00:00",
+      "agent": "orchestrator",
+      "text": "20261217 session-2 sweep (T1 paid Confluence; suite 14.6.0 + separate apps). New NEGATIVES, all server-enforced: restricted-page battery (pageMetadata get/getShareInfo, index.page, node.get x7 types, approval set/approve/repair via suite AND separate Approval app v11.9.0, headings, images insert/replace/banner/getAttachmentImage incl traversal, markdown/diagrams index, publish set/process, migrate/repair/remove) -> denied/not-found. Calendar on restricted custom-content calendar -> not found; subscription.adminList A denied (Confluence admin); feeds enabled but not ready. Team/teamconfiguration for SECRET -> A denied. canReadPage -> caller must read content (no oracle). AI/msteams/ledgerStatus/tableHealth -> admin gated (B ok). shared JWT regular/sensitive -> per-account claims (aud forge-client/forge-oauth), no role escalation. Separate Publishing v6.9.0 bullets skipped (not confirmed in source space). Separate Formatting v8.9.0 poll -> content-keyed: B poll on restricted 8945682, A token for page 9371799 get=null; A vote/reset only own record. images.insert externalImages -> writes ac:image ri:url to storage, no server fetch/attachment (no SSRF). T2 page restrictions unavailable (Free) despite A administer+restrict_content; both A and B see all T2 spaces. HTML macro: suite key njyzjq-cf-mc-html did not render on page; separate Formatting key ndunzd-cf-mc-html rendered inline in the CDN app iframe (sandbox allow-same-origin allow-scripts) with htmlMacroJavascriptEnabled in both app stores; JS did not execute in that render -> sandbox claim unresolved, needs proper renderer path. TOTP remains functional quirk (correct RFC codes rejected), not a bypass.",
+      "links": {
+        "nodes": [],
+        "tasks": [],
+        "hypotheses": []
+      }
+    },
+    {
+      "id": "note_3f1919bef4f04818",
+      "ts": "2026-12-17T20:26:06+00:00",
+      "agent": "orchestrator",
+      "text": "20261217 sweep-3 (continuing after user directive). New results: (a) Search macro njyzjq-cf-mc-search renders; the app's Confluence API calls are platform-proxied Forge requestConfluence with a 3LO asUser token (iss auth.atlassian.com, aud site+installation, sub=A, client D7Y2...), cookie-less; CQL results (type in page/blogpost ORDER BY lastModified, limit 25) returned 25 ids and ALL are readable by A (200) — the 'B Restricted Secret' titles are A-readable publish copies in AHTGTB4D9 (8782529/9077434/9175054/9207830). No search leak. (b) formatting.confluence.banner.generate/card.generate: not implemented in suite or separate Formatting v8.9.0 (404 on both query/mutation) — analytics labels only. (c) Separate Publishing app v6.9.0 (app a726f499 env 00118475 install 54cbdbc0): config is content-scoped; config.set schema {contentId, contentType(page|blogpost|space|customcontent|folder), configuration{sourceSpaceId(number),...}}. Space-level config (contentId 819204 SD) as B succeeded (node space-819204 publish.configuration, enabled:false, allowedPublishers:[], target 9076748). As A the same space config was DENIED 'User does not have permission to update the content'. Page-level config.set returns 'Resource Not Found' for A AND B even on readable pages within spaces that have a config -> flow unsupported/broken in this version, inconclusive not authz. bulk.summary {spaceKey} returns counts only for spaces the caller can access (A SECRET -> null, B SECRET -> counts); A SD -> zero counts. bulk.publish {contents:[{id:8945682}]} as A -> 'Resource Not Found' fail-closed; process.recent A -> []; no copy in target space. Target-admin test with SECRET target could not be exercised because the page-level config path is broken (B same). (d) Jira apps: issue CRM-7 panel iframes captured; markdown bundle is the shared Capable client (only accessor.jira.bandana.get + ai.available Jira-specific). bandana.get {containerId:10033,entityType:issue} -> 'User does not have read permission for container' for BOTH A and B; project container -> 'schema does not exist'. No lead. (e) HTML macro suite key njyzjq-cf-mc-html still does not render; ndunzd-cf-mc-html renders inline (DOMPurify) in the Formatting CDN frame; htmlMacroJavascriptEnabled set in both app stores; JS did not execute in inspected renders (no nested srcdoc iframe, no title/attr change); sandbox claim NOT yet adjudicated.",
+      "links": {
+        "nodes": [],
+        "tasks": [],
+        "hypotheses": []
+      }
+    },
+    {
+      "id": "note_8d98e0caa34495da",
+      "ts": "2026-12-18T01:25:00+00:00",
+      "agent": "orchestrator",
+      "text": "20261218 CONFIRMED P3 finding h-capable-sites-export-20261218: Capable Sites ZIP export (sites.confluence.site.deploy mode=zip + buildZipDownloadUrl) discloses private Confluence space BHREST214432 content to a zero-permission site collaborator who cannot read it via previewPage/previewSite/Confluence REST; B all 11 site permissions false exported 26 pages/2 spaces, archive 207636 bytes SHA-256 62082ed52b925c2d9f493ba84d50e7685f8b495280ca9184c1531c255a142ee4 with canaries BH_PRIVATE_CANARY_7c41d9, BH_PRIV_REC2_556165, BH_PRIV_REC3_556165; controls: B REST 403 Space is restricted, previewPage 403, previewSite omits space, deploy(mode=deploy)/promote 403 publish denied; A preview includes space; independent §71.6 refutation STANDS; ledger CONFIRMED rev0, derived §63 gate all_gates_passed true, engine severity P3; evidence restored and extra pages deleted; objective remains OPEN for a new finding.",
+      "links": {
+        "nodes": [],
+        "tasks": [],
+        "hypotheses": []
+      }
+    }
+  ],
+  "failures": [],
+  "conflicts": [],
+  "evidence": [],
+  "questions": [],
+  "decisions": [],
+  "stale_relations": [],
+  "blocks": {},
+  "parameters": {},
+  "checkpoints": [
+    {
+      "name": "session-20261216-baseline",
+      "agent": "orchestrator",
+      "note": "Manual RPC authz sweep with A/B; no confirmed violation. Continue with sites preview/metadata, publish process logs, and untested content access paths; image fileId metadata lead retained.",
+      "ts": "2026-12-16T22:27:07+00:00",
+      "next_action": "Test sites.confluence.site.previewPage/previewSite and pageMetadata.get as A against B-restricted SECRET page; inspect sites.* source for input shapes",
+      "slice_status": "CHECKPOINTED",
+      "objective": {
+        "kind": "p1p2p3-until-found",
+        "status": "OPEN"
+      },
+      "event_count": 4,
+      "state_sha256": "07b94a0cb6d7e04f"
+    },
+    {
+      "name": "session-20261217-deep-sweep",
+      "agent": "orchestrator",
+      "note": "Deep sweep on capable (T1 numfusa + T2 gogle0points). No confirmed P1/P2/P3. Key results: attachment URL path traversal (user-scoped only); poll scoping solid; TikZ sandbox holds; approval 2FA/restrict/allowUserUpdates server-enforced; site",
+      "ts": "2026-12-17T03:09:58+00:00",
+      "next_action": "Continue on capable: (a) test Node prototype pollution via object-accepting RPCs (sites.update theme, approval/publish configuration, member options); (b) formatting macro renderers with content-context tokens (swagger/rss/url macros) for SSRF/XXE; (c) business logic in publish approvers/publishOnApproval; (d) consider requesting a paid-edition test tenant from operator to unblock restricted-content tests; (e) record negatives through ledger gate chain and refresh coverage.",
+      "slice_status": "SUSPENDED",
+      "objective": {
+        "kind": "p1p2p3-until-found",
+        "status": "OPEN"
+      },
+      "event_count": 6,
+      "state_sha256": "e933bee56c645709"
+    },
+    {
+      "name": "session-20261217-publish-na",
+      "agent": "orchestrator",
+      "note": "T1 paid-Confluence restricted-content sweep (page, attachment, calendar custom-content; suite 14.6.0): all app content-level controls held — pageMetadata.getShareInfo/get, accessor.index.page, node.get (all types), approval set/approve/repa",
+      "ts": "2026-12-17T18:37:09+00:00",
+      "next_action": "Continue until-found: (a) formatting app macro renderers (swagger/rss/tablecsv/search) via content-context tokens for SSRF/XXE/read-scope; (b) publishOnApproval approver interaction; (c) fresh ideas on T1 Standard / T2 Advanced surfaces; restricted-page battery is closed as enforced.",
+      "slice_status": "CHECKPOINTED",
+      "objective": {
+        "kind": "p1p2p3-until-found",
+        "status": "OPEN"
+      },
+      "event_count": 9,
+      "state_sha256": "8dd769108e8d8e99"
+    },
+    {
+      "name": "session-20261217-sweep2",
+      "agent": "orchestrator",
+      "note": "See note: restricted-content battery fully enforced on T1 (suite + separate Approval/Formatting/Images/Publishing), calendar/team/AI/msteams/canReadPage/JWT/admin gates enforced, images external URL not fetched, Formatting poll content-keye",
+      "ts": "2026-12-17T19:37:00+00:00",
+      "next_action": "Resolve HTML-macro JS renderer path and test sandbox claim (nested srcdoc sandbox flags + parent __bridge access); then test untested Jira apps Markdown for Jira 4.6.0 / Diagrams for Jira 5.6.0 via scripts/jira_relay.py; then swagger/rss via separate Formatting app backend; refresh coverage matrix.",
+      "slice_status": "CHECKPOINTED",
+      "objective": {
+        "kind": "p1p2p3-until-found",
+        "status": "OPEN"
+      },
+      "event_count": 11,
+      "state_sha256": "2a5e42327de085b2"
+    },
+    {
+      "name": "session-20261217-sweep3",
+      "agent": "orchestrator",
+      "note": "Search macro asUser-filtered (no leak); banner/card generate unimplemented; separate Publishing v6.9.0 space config enforced for A, page config broken for A and B (inconclusive), bulk.summary space-gated, bulk.publish fail-closed on restric",
+      "ts": "2026-12-17T20:26:06+00:00",
+      "next_action": "Adjudicate HTML-macro JS sandbox claim by locating the iframe renderer path (macro-editor-created config; formatting app macro client chunk; check htmlMacroJavascriptEnabled read scope). Then AI/RAG authorization: studio/search-studio and index.page asApp content fetch with viewer context (T1 Standard AI available, builtinAvailable false). Then T2 Advanced sites collaborator/AI paths with B as non-admin if possible.",
+      "slice_status": "CHECKPOINTED",
+      "objective": {
+        "kind": "p1p2p3-until-found",
+        "status": "OPEN"
+      },
+      "event_count": 13,
+      "state_sha256": "9fa3c4ef5e9089d0"
+    },
+    {
+      "name": "session-20261218-confirmed",
+      "agent": "orchestrator",
+      "note": "Confirmed P3 finding h-capable-sites-export-20261218 with executed canary export proof and independent refutation STANDS; derived §63 gate all_gates_passed true; state restored.",
+      "ts": "2026-12-18T01:25:04+00:00",
+      "next_action": "Continue hunt for a new P1/P2/P3 per standing objective; candidate confirmed P3 is recorded as h-capable-sites-export-20261218; no further work on this finding unless report draft/submission or platform feedback.",
+      "slice_status": "SUSPENDED",
+      "objective": {
+        "kind": "p1p2p3-until-found",
+        "status": "OPEN"
+      },
+      "event_count": 15,
+      "state_sha256": "8e27bbbea5543c67"
+    }
+  ]
+}

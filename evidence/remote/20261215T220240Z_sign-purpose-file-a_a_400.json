@@ -1,0 +1,15 @@
+{
+ "ts": "20261215T220240Z",
+ "who": "a",
+ "method": "POST",
+ "path": "/v1/url/sign",
+ "status": 400,
+ "request_body": {
+  "purpose": "file",
+  "urls": [
+   "aHR0cDovLzE2OS4yNTQuMTY5LjI1NC9sYXRlc3QvbWV0YS1kYXRhLw"
+  ]
+ },
+ "response_content_type": null,
+ "response_text": "{\"message\":\"purpose must be img\"}"
+}

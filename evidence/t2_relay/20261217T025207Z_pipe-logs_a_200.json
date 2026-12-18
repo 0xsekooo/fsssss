@@ -1,0 +1,139 @@
+{
+ "ts": "20261217T025207Z",
+ "who": "a",
+ "tag": "pipe-logs",
+ "http_status": 200,
+ "request": {
+  "operationName": "useInvokeExtensionRelayMutation",
+  "variables": {
+   "input": {
+    "contextIds": [
+     "ari:cloud:confluence:9476e477-625b-48ff-97cb-8ab376cb4575:workspace/725b1575-72db-4d46-bc69-1fc64dcc4b05"
+    ],
+    "extensionId": "ari:cloud:ecosystem::extension/940ba09e-2961-4460-b5d2-92bc1d4754e8/a4748ec2-e494-4e79-8df6-4bef5e1e06a3/static/conf-wrapper-space",
+    "payload": {
+     "call": {
+      "functionKey": "rpc",
+      "payload": {
+       "type": "query",
+       "path": "sites.confluence.site.deployLogs",
+       "input": {
+        "siteId": "d2169937-5350-48a9-9299-7a23cab43ee4",
+        "processId": "e957a78d-ded8-4ae7-9192-e5b7279665e7",
+        "limit": 50,
+        "offset": 0
+       },
+       "isBatchCall": false
+      }
+     },
+     "context": {
+      "localId": "ari-cloud-ecosystem--extension-940ba09e-2961-4460-b5d2-92bc1d4754e8-a4748ec2-e494-4e79-8df6-4bef5e1e06a3-static-conf-wrapper-space",
+      "environmentId": "a4748ec2-e494-4e79-8df6-4bef5e1e06a3",
+      "environmentType": "PRODUCTION",
+      "moduleKey": "conf-wrapper-space",
+      "siteUrl": "https://gogle0points.atlassian.net",
+      "appVersion": "14.7.0",
+      "extension": {
+       "space": {
+        "id": "1277954",
+        "key": "BHTEST"
+       },
+       "type": "confluence:spacePage"
+      },
+      "spaceKey": "BHTEST",
+      "space": {
+       "id": "1277954",
+       "key": "BHTEST"
+      },
+      "type": "confluence:spacePage",
+      "macro": null
+     },
+     "contextToken": "eyJhbGciOiJS...<redacted>"
+    },
+    "entryPoint": "resolver"
+   }
+  }
+ },
+ "response_redacted": {
+  "result": {
+   "data": {
+    "logs": [
+     {
+      "processLogId": "e08de702-9a95-4ba1-8ded-dce21366a02e",
+      "processId": "e957a78d-ded8-4ae7-9192-e5b7279665e7",
+      "processItemId": null,
+      "level": "info",
+      "message": "Deploy complete \u2014 4 pages across 1 space(s) \u2192 https://staging.eu.capable-sites.com/bhsite460148-ff916e37747412758e8a6d9f51f466a3/",
+      "createdAt": "2026-12-17T02:51:46.819Z"
+     },
+     {
+      "processLogId": "f6f459bc-7d6e-47bd-9d5c-8adbf95d7a7d",
+      "processId": "e957a78d-ded8-4ae7-9192-e5b7279665e7",
+      "processItemId": null,
+      "level": "info",
+      "message": "Uploaded 20 global files (homepage, CSS, JS, search index)",
+      "createdAt": "2026-12-17T02:51:46.589Z"
+     },
+     {
+      "processLogId": "58788d07-4506-4edc-a0bb-c0a80ef848fa",
+      "processId": "e957a78d-ded8-4ae7-9192-e5b7279665e7",
+      "processItemId": null,
+      "level": "info",
+      "message": "Uploading 19 inline + 0 chunked file(s) (1 unchanged skipped)",
+      "createdAt": "2026-12-17T02:51:46.355Z"
+     },
+     {
+      "processLogId": "769e4ad3-b08a-48b2-ad98-1f723fc88f58",
+      "processId": "e957a78d-ded8-4ae7-9192-e5b7279665e7",
+      "processItemId": null,
+      "level": "info",
+      "message": "Finalizing deploy \u2014 generating global files and search index...",
+      "createdAt": "2026-12-17T02:51:45.407Z"
+     },
+     {
+      "processLogId": "da008d98-391f-4118-8c96-21c74a498bd3",
+      "processId": "e957a78d-ded8-4ae7-9192-e5b7279665e7",
+      "processItemId": null,
+      "level": "info",
+      "message": "Space \"BHTEST\" complete: 4 pages, 10 files uploaded",
+      "createdAt": "2026-12-17T02:51:44.452Z"
+     },
+     {
+      "processLogId": "8525d66c-1c07-4e4f-b949-5d3b0b59bd82",
+      "processId": "e957a78d-ded8-4ae7-9192-e5b7279665e7",
+      "processItemId": null,
+      "level": "info",
+      "message": "Processing space \"BHTEST\" (slug: bh-cross-instance-test)...",
+      "createdAt": "2026-12-17T02:51:41.597Z"
+     },
+     {
+      "processLogId": "eb31208b-2b20-4aa1-92d1-31d03dc069c9",
+      "processId": "e957a78d-ded8-4ae7-9192-e5b7279665e7",
+      "processItemId": null,
+      "level": "info",
+      "message": "Total pages to process: 4",
+      "createdAt": "2026-12-17T02:51:40.229Z"
+     },
+     {
+      "processLogId": "8c37d8b3-8baf-4916-b5bb-e233423876d2",
+      "processId": "e957a78d-ded8-4ae7-9192-e5b7279665e7",
+      "processItemId": null,
+      "level": "info",
+      "message": "Space \"BHTEST\": 4 pages in scope",
+      "createdAt": "2026-12-17T02:51:40.205Z"
+     },
+     {
+      "processLogId": "0a4ba11b-57a6-4c20-9daf-11e4124b59f7",
+      "processId": "e957a78d-ded8-4ae7-9192-e5b7279665e7",
+      "processItemId": null,
+      "level": "info",
+      "message": "Preparing deploy for 1 space(s): BHTEST",
+      "createdAt": "2026-12-17T02:51:39.550Z"
+     }
+    ],
+    "total": 9,
+    "hasMore": false
+   }
+  }
+ }
+}

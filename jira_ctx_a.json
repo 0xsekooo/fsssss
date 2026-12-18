@@ -1,0 +1,61 @@
+{
+ "jira-issue-markdown:ai.available,accessor.shared.jwt.regular": {
+  "operationName": "useInvokeExtensionRelayMutation",
+  "variables": {
+   "input": {
+    "contextIds": [
+     "ari:cloud:jira:e55b5a6d-274f-4b15-a4c1-35d3e335d6a4:workspace/8c100a6c-bfc1-411e-a6be-a30402ca9d5c"
+    ],
+    "extensionId": "ari:cloud:ecosystem::extension/47a4b2c7-0f3b-46d1-880b-f7289c76966c/ea6c9a04-c7d0-4946-bce2-3b6f98c6083d/static/jira-issue-markdown",
+    "payload": {
+     "call": {
+      "functionKey": "rpc",
+      "payload": {
+       "context": {
+        "_locale": "en"
+       },
+       "type": "query",
+       "path": "ai.available,accessor.shared.jwt.regular",
+       "input": {
+        "0": null,
+        "1": null
+       },
+       "isBatchCall": true
+      }
+     },
+     "context": {
+      "cloudId": "e55b5a6d-274f-4b15-a4c1-35d3e335d6a4",
+      "localId": "ari:cloud:ecosystem::extension/47a4b2c7-0f3b-46d1-880b-f7289c76966c/ea6c9a04-c7d0-4946-bce2-3b6f98c6083d/static/jira-issue-markdown-7e4a1e58-1797381615340",
+      "environmentId": "ea6c9a04-c7d0-4946-bce2-3b6f98c6083d",
+      "environmentType": "PRODUCTION",
+      "moduleKey": "jira-issue-markdown",
+      "siteUrl": "https://numfusa.atlassian.net",
+      "appVersion": "4.7.0",
+      "extension": {
+       "issue": {
+        "key": "CRM-7",
+        "id": "10033",
+        "type": "Task",
+        "typeId": "10008"
+       },
+       "project": {
+        "id": "10001",
+        "key": "CRM",
+        "type": "software"
+       },
+       "type": "jira:issuePanel",
+       "jira": {
+        "isNewNavigation": true
+       }
+      }
+     },
+     "extensionPayload": {
+      "isNewToIssue": false
+     },
+     "contextToken": "eyJhbGciOiJSUzI1NiIsImtpZCI6ImZvcmdlL2NvbnRleHQtdG9rZW4vd2YtNjdiYjcwZGEtNzUwMS00MjIzLWJjYmMtOTJhMTJlZGEwZjc4In0.eyJhY2NvdW50SWQiOiI3MTIwMjA6NDY1YmY1MGUtNDNiYi00YzZkLWE2MmQtZGFmMDUxMDBjNWM2IiwiYXBwSWQiOiJhcmk6Y2xvdWQ6ZWNvc3lzdGVtOjphcHAvNDdhNGIyYzctMGYzYi00NmQxLTg4MGItZjcyODljNzY5NjZjIiwiYXBwVmVyc2lvbiI6IjQuNy4wIiwiY29udGV4dCI6eyJhY2NvdW50SWQiOiI3MTIwMjA6NDY1YmY1MGUtNDNiYi00YzZkLWE2MmQtZGFmMDUxMDBjNWM2IiwibG9jYWxJZCI6ImFyaTpjbG91ZDplY29zeXN0ZW06OmV4dGVuc2lvbi80N2E0YjJjNy0wZjNiLTQ2ZDEtODgwYi1mNzI4OWM3Njk2NmMvZWE2YzlhMDQtYzdkMC00OTQ2LWJjZTItM2I2Zjk4YzYwODNkL3N0YXRpYy9qaXJhLWlzc3VlLW1hcmtkb3duIiwiY2xvdWRJZCI6ImU1NWI1YTZkLTI3NGYtNGIxNS1hNGMxLTM1ZDNlMzM1ZDZhNCIsIm1vZHVsZUtleSI6ImppcmEtaXNzdWUtbWFya2Rvd24iLCJlbnZpcm9ubWVudElkIjoiZWE2YzlhMDQtYzdkMC00OTQ2LWJjZTItM2I2Zjk4YzYwODNkIiwiZW52aXJvbm1lbnRUeXBlIjoiUFJPRFVDVElPTiIsInNpdGVVcmwiOiJodHRwczovL251bWZ1c2EuYXRsYXNzaWFuLm5ldCIsImV4dGVuc2lvbiI6eyJpc3N1ZSI6eyJrZXkiOiJDUk0tNyIsImlkIjoiMTAwMzMiLCJ0eXBlIjoiVGFzayIsInR5cGVJZCI6IjEwMDA4In0sInByb2plY3QiOnsiaWQiOiIxMDAwMSIsImtleSI6IkNSTSIsInR5cGUiOiJzb2Z0d2FyZSJ9LCJ0eXBlIjoiamlyYTppc3N1ZVBhbmVsIiwiamlyYSI6eyJpc05ld05hdmlnYXRpb24iOnRydWV9fX0sImNvbnRleHRJZHMiOlsiYXJpOmNsb3VkOmppcmE6ZTU1YjVhNmQtMjc0Zi00YjE1LWE0YzEtMzVkM2UzMzVkNmE0OndvcmtzcGFjZS84YzEwMGE2Yy1iZmMxLTQxMWUtYTZiZS1hMzA0MDJjYTlkNWMiXSwiZXh0ZW5zaW9uSWQiOiJhcmk6Y2xvdWQ6ZWNvc3lzdGVtOjpleHRlbnNpb24vNDdhNGIyYzctMGYzYi00NmQxLTg4MGItZjcyODljNzY5NjZjL2VhNmM5YTA0LWM3ZDAtNDk0Ni1iY2UyLTNiNmY5OGM2MDgzZC9zdGF0aWMvamlyYS1pc3N1ZS1tYXJrZG93biIsInVubGljZW5zZWQiOmZhbHNlLCJleHRlbnNpb25UeXBlIjoiamlyYTppc3N1ZVBhbmVsIiwiaW5zdGFsbGF0aW9uSWQiOiI4NTljNmE4My04M2EwLTQwYWYtYjYzYi1jMWUyNWYwNTc2NjQiLCJpc3MiOiJmb3JnZS9jb250ZXh0LXRva2VuIiwiYXVkIjoiZm9yZ2UiLCJpYXQiOjE3OTc0NTYxNzksIm5iZiI6MTc5NzQ1NjE3OSwiZXhwIjoxNzk3NDU3MDc5LCJqdGkiOiI2ZjBlYjQ2YTQ4MDhjZGNhZDExODFjMjg0N2M2NWM1OGU4YmM1YTA1In0.vB1UudOgjuG70tu55Cemij05fV7iyONfmS-povNQ8maPSQjK_wfdeB1BULyIayM3NDBwkLEiJSg6N6LFtvl8NE1Lqs0DHPvXDYeiHDuyzSXftDA44MOHw2rojcaUkzSX3ZcgI0tGmNLafy9-WFLrg0O0vQqMdbj9bWbYJLC5A_kD0xjq1R0JWL-moriF3qdNsq6XzAOVTz7NUbPTDX-xOUrnNwloe5z1ZBRBdXwcqhuA8H6vRQ1BoOuYPjSlsF5a-CuzPox970XQCdKlFfwZieLggBQJeQS-2FaP3jB5JU5Aw2EFqRHUPT3qmWwQeqpDVJzvvX_9pyFef79ic40mhQ"
+    },
+    "entryPoint": "resolver"
+   }
+  }
+ }
+}

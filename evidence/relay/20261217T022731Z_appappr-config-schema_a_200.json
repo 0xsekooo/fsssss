@@ -1,0 +1,18 @@
+{
+ "ts": "20261217T022731Z",
+ "who": "a",
+ "tag": "appappr-config-schema",
+ "http_status": 200,
+ "request": {
+  "call": {
+   "functionKey": "rpc",
+   "payload": {
+    "type": "mutation",
+    "path": "approval.confluence.config.set",
+    "input": {},
+    "isBatchCall": false
+   }
+  }
+ },
+ "response_redacted": "{\"data\":{\"invokeExtension\":{\"success\":true,\"response\":{\"body\":{\"error\":{\"message\":\"contentId or spaceId is required to check space admin permissions\",\"code\":-32600,\"data\":{\"code\":\"BAD_REQUEST\",\"httpStatus\":400,\"path\":\"approval.confluence.config.set\"}}}},\"contextToken\":{\"jwt\":\"eyJhbGciOiJSUzI1NiIsImtpZCI6ImZvcmdlL2NvbnRleHQtdG9rZW4vd2YtNjdiYjcwZGEtNzUwMS00MjIzLWJjYmMtOTJhMTJlZGEwZjc4In0.eyJhY2NvdW50SWQiOiI3MTIwMjA6NDY1YmY1MGUtNDNiYi00YzZkLWE2MmQtZGFmMDUxMDBjNWM2IiwiYXBwSWQiOiJhcmk6Y2xvdWQ6ZWNvc3lzdGVtOjphcHAvYzk5NzViODAtNDQ1YS00ZjRhLTlmOTQtZTUyZjlhNmNhMTM0IiwiYXBwVmVyc2lvbiI6IjExLjcuMCIsImNvbnRleHQiOnsiYWNjb3VudElkIjoiNzEyMDIwOjQ2NWJmNTBlLTQzYmItNGM2ZC1hNjJkLWRhZjA1MTAwYzVjNiIsImxvY2FsSWQiOiJhcmktY2xvdWQtZWNvc3lzdGVtLS1leHRlbnNpb24tYzk5NzViODAtNDQ1YS00ZjRhLTlmOTQtZTUyZjlhNmNhMTM0LTMzYjZkMDM1LTQzZTQtNGIyYy04ZjBmLTNhMjgxNzYwMmMzNi1zdGF0aWMtY29uZi13cmFwcGVyLXNwYWNlIiwiY2xvdWRJZCI6ImU1NWI1YTZkLTI3NGYtNGIxNS1hNGMxLTM1ZDNlMzM1ZDZhNCIsIm1vZHVsZUtleSI6ImNvbmYtd3JhcHBlci1zcGFjZSIsImVudmlyb25tZW50SWQiOiIzM2I2ZDAzNS00M2U0LTRiMmMtOGYwZi0zYTI4MTc2MDJjMzYiLCJlbnZpcm9ubWVudFR5cGUiOiJQUk9EVUNUSU9OIiwic2l0ZVVybCI6Imh0dHBzOi8vbnVtZnVzYS5hdGxhc3NpYW4ubmV0IiwiYXBwVmVyc2lvbiI6IjExLjcuMCIsImV4dGVuc2lvbiI6eyJzcGFjZSI6eyJpZCI6IjgxOTIwNCIsImtleSI6IlNEIn0sInR5cGUiOiJjb25mbHVlbmNlOnNwYWNlUGFnZSJ9LCJzcGFjZUtleSI6IlNEIiwic3BhY2UiOnsiaWQiOiI4MTkyMDQiLCJrZXkiOiJTRCJ9LCJ0eXBlIjoiY29uZmx1ZW5jZTpzcGFjZVBhZ2UifSwiY29udGV4dElkcyI6WyJhcmk6Y2xvdWQ6Y29uZmx1ZW5jZTplNTViNWE2ZC0yNzRmLTRiMTUtYTRjMS0zNWQzZTMzNWQ2YTQ6d29ya3NwYWNlLzMzYTQzZjUxLTdhMTUtNGY3Yy04ZTEwLTllMGM5MDNkNzVmOSJdLCJleHRlbnNpb25JZCI6ImFyaTpjbG91ZDplY29zeXN0ZW06OmV4dGVuc2lvbi9jOTk3NWI4MC00NDVhLTRmNGEtOWY5NC1lNTJmOWE2Y2ExMzQvMzNiNmQwMzUtNDNlNC00YjJjLThmMGYtM2EyODE3NjAyYzM2L3N0YXRpYy9jb25mLXdyYXBwZXItc3BhY2UiLCJ1bmxpY2Vuc2VkIjpmYWxzZSwiZXh0ZW5zaW9uVHlwZSI6ImNvbmZsdWVuY2U6c3BhY2VQYWdlIiwiaW5zdGFsbGF0aW9uSWQiOiI1YjNjMjQwNy00MWRjLTQ1YmMtYTliMi1iNWMyYjBlOTBmNjQiLCJpc3MiOiJmb3JnZS9jb250ZXh0LXRva2VuIiwiYXVkIjoiZm9yZ2UiLCJpYXQiOjE3OTc0NzQ0MzksIm5iZiI6MTc5NzQ3NDQzOSwiZXhwIjoxNzk3NDc1MzM5LCJqdGkiOiI5MWRiMzJkODdmOTI1NWRlYThhZTg5MzFlZDcwNTk3ZTIxZmMzYTEzIn0.YzG5hAjqBzFh_sInasPnXdmc1UzjdcJhhmDOUWaBRrqkYqGJtBSRLVCCeXZM_SoeD9REAt406uH7GTEzP-zepC4qvrfVIyhLmqaWMvisW9A_k9aX24JFsDAcJQ-p3ns_tqEx83N6HnX4Fjo-4243jI0trQ9m4n4yTzSTxemMmLOBXD48m2gMoQ2IsLZRnDcVlYje7_68O2JR1-FdxG77IUJgJq258hMNAFzJqA04smFBs6kVPMTcyLsYaYMPP1ps_x_hZxRBdoKd196eU_FwAiX-D4ailTvofU5GNoElvEur0MUP_6lLaf1VsYkg2J1tPMhl41Ac6iuLUoOKaCZpXg\",\"expiresAt\":\"1797475339000\"},\"rateLimitProperties\":{\"rateLimitRemaining\":99,\"rateLimitReset\":1797474451,\"rateLimitValue\":300},\"errors\":null}}}"
+}

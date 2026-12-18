@@ -1,0 +1,15 @@
+{
+ "ts": "20261217T001619Z",
+ "who": "a",
+ "method": "POST",
+ "path": "/v1/diagram/plantuml",
+ "status": 400,
+ "request_body": {
+  "diagram_source": "@startuml\nnote \"FE=%file_exists(\"/etc/passwd\")\"\n@enduml",
+  "diagram_type": "plantuml",
+  "engine_version": "",
+  "dark_mode": false
+ },
+ "response_content_type": null,
+ "response_text": "Error 400: Syntax Error? (Assumed diagram type: sequence) (line: 2)"
+}

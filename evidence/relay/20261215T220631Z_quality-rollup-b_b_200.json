@@ -1,0 +1,174 @@
+{
+ "ts": "20261215T220631Z",
+ "who": "b",
+ "tag": "quality-rollup-b",
+ "http_status": 200,
+ "request": {
+  "operationName": "useInvokeExtensionRelayMutation",
+  "variables": {
+   "input": {
+    "contextIds": [
+     "ari:cloud:confluence:e55b5a6d-274f-4b15-a4c1-35d3e335d6a4:workspace/33a43f51-7a15-4f7c-8e10-9e0c903d75f9"
+    ],
+    "extensionId": "ari:cloud:ecosystem::extension/940ba09e-2961-4460-b5d2-92bc1d4754e8/a4748ec2-e494-4e79-8df6-4bef5e1e06a3/static/conf-wrapper-space",
+    "payload": {
+     "call": {
+      "functionKey": "rpc",
+      "payload": {
+       "type": "query",
+       "path": "quality.report.rollup",
+       "input": null,
+       "isBatchCall": false
+      }
+     },
+     "context": {
+      "cloudId": "e55b5a6d-274f-4b15-a4c1-35d3e335d6a4",
+      "localId": "ari-cloud-ecosystem--extension-940ba09e-2961-4460-b5d2-92bc1d4754e8-a4748ec2-e494-4e79-8df6-4bef5e1e06a3-static-conf-wrapper-space",
+      "accountId": "712020:4a2ffddb-c6af-4bbb-ac6f-95f91d5bddea",
+      "environmentId": "a4748ec2-e494-4e79-8df6-4bef5e1e06a3",
+      "environmentType": "PRODUCTION",
+      "moduleKey": "conf-wrapper-space",
+      "siteUrl": "https://numfusa.atlassian.net",
+      "appVersion": "14.6.0",
+      "extension": {
+       "space": {
+        "id": "819204",
+        "key": "SD"
+       },
+       "type": "confluence:spacePage"
+      },
+      "spaceKey": "SD",
+      "space": {
+       "id": "819204",
+       "key": "SD"
+      },
+      "type": "confluence:spacePage"
+     },
+     "contextToken": "eyJhbGciOiJS...<redacted>"
+    },
+    "entryPoint": "resolver"
+   }
+  }
+ },
+ "response_redacted": {
+  "data": {
+   "invokeExtension": {
+    "success": true,
+    "response": {
+     "body": {
+      "result": {
+       "data": {
+        "generatedAt": 1797369315381,
+        "spaces": [
+         {
+          "checkedAt": 1797369278641,
+          "indexedPages": 0,
+          "olderThanYears": {
+           "1": 0,
+           "2": 0,
+           "3": 0,
+           "5": 0
+          },
+          "spaceId": "753667",
+          "spaceKey": "~712020465bf50e43bb4c6da62ddaf05100c5c6",
+          "spaceName": "Google Points",
+          "tagCounts": {},
+          "totalPages": 2
+         },
+         {
+          "checkedAt": 1797369287914,
+          "indexedPages": 0,
+          "olderThanYears": {
+           "1": 0,
+           "2": 0,
+           "3": 0,
+           "5": 0
+          },
+          "spaceId": "786434",
+          "spaceKey": "~7120204a2ffddbc6af4bbbac6f95f91d5bddea",
+          "spaceName": "Test",
+          "tagCounts": {},
+          "totalPages": 2
+         },
+         {
+          "checkedAt": 1797369296076,
+          "indexedPages": 1,
+          "olderThanYears": {
+           "1": 0,
+           "2": 0,
+           "3": 0,
+           "5": 0
+          },
+          "spaceId": "819204",
+          "spaceKey": "SD",
+          "spaceName": "Software Development",
+          "tagCounts": {
+           "empty-page": 1
+          },
+          "totalPages": 5,
+          "wordBuckets": {
+           "300to1000": 0,
+           "50to300": 0,
+           "gte1000": 0,
+           "lt50": 1
+          }
+         },
+         {
+          "checkedAt": 1797369305971,
+          "indexedPages": 0,
+          "olderThanYears": {
+           "1": 0,
+           "2": 0,
+           "3": 0,
+           "5": 0
+          },
+          "spaceId": "1048578",
+          "spaceKey": "SECRET",
+          "spaceName": "Secret Space",
+          "tagCounts": {},
+          "totalPages": 2
+         },
+         {
+          "checkedAt": 1797369315381,
+          "indexedPages": 13,
+          "olderThanYears": {
+           "1": 0,
+           "2": 0,
+           "3": 0,
+           "5": 0
+          },
+          "spaceId": "2523140",
+          "spaceKey": "CAPABLEASSETSTORE",
+          "spaceName": "Capable Asset Store",
+          "tagCounts": {
+           "cap-sentence": 4,
+           "cap-title-ap": 12,
+           "cap-title-chicago": 12
+          },
+          "totalPages": 13,
+          "wordBuckets": {
+           "300to1000": 4,
+           "50to300": 9,
+           "gte1000": 0,
+           "lt50": 0
+          }
+         }
+        ]
+       }
+      }
+     }
+    },
+    "contextToken": {
+     "jwt": "eyJhbGciOiJS...<redacted>",
+     "expiresAt": "1797372571000"
+    },
+    "rateLimitProperties": {
+     "rateLimitRemaining": 74,
+     "rateLimitReset": 1797372391,
+     "rateLimitValue": 300
+    },
+    "errors": null
+   }
+  }
+ }
+}

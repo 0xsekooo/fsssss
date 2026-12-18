@@ -1,0 +1,93 @@
+{
+ "ts": "20261218T003140Z",
+ "who": "b",
+ "tag": "zeroperm-b-getfull",
+ "http_status": 200,
+ "request": {
+  "operationName": "useInvokeExtensionRelayMutation",
+  "variables": {
+   "input": {
+    "contextIds": [
+     "ari:cloud:confluence:9476e477-625b-48ff-97cb-8ab376cb4575:workspace/725b1575-72db-4d46-bc69-1fc64dcc4b05"
+    ],
+    "extensionId": "ari:cloud:ecosystem::extension/940ba09e-2961-4460-b5d2-92bc1d4754e8/a4748ec2-e494-4e79-8df6-4bef5e1e06a3/static/conf-wrapper-space",
+    "payload": {
+     "call": {
+      "functionKey": "rpc",
+      "payload": {
+       "type": "query",
+       "path": "sites.confluence.site.getFull",
+       "input": {
+        "siteId": "d2169937-5350-48a9-9299-7a23cab43ee4"
+       },
+       "isBatchCall": false
+      }
+     },
+     "context": {
+      "localId": "ari-cloud-ecosystem--extension-940ba09e-2961-4460-b5d2-92bc1d4754e8-a4748ec2-e494-4e79-8df6-4bef5e1e06a3-static-conf-wrapper-space",
+      "environmentId": "a4748ec2-e494-4e79-8df6-4bef5e1e06a3",
+      "environmentType": "PRODUCTION",
+      "moduleKey": "conf-wrapper-space",
+      "siteUrl": "https://gogle0points.atlassian.net",
+      "appVersion": "14.9.0",
+      "extension": {
+       "space": {
+        "id": "1277954",
+        "key": "BHTEST"
+       },
+       "type": "confluence:spacePage"
+      },
+      "spaceKey": "BHTEST",
+      "space": {
+       "id": "1277954",
+       "key": "BHTEST"
+      },
+      "type": "confluence:spacePage",
+      "macro": null
+     },
+     "contextToken": "eyJhbGciOiJS...<redacted>"
+    },
+    "entryPoint": "resolver"
+   }
+  }
+ },
+ "response_redacted": {
+  "result": {
+   "data": {
+    "publishingMode": "staged",
+    "id": "d2169937-5350-48a9-9299-7a23cab43ee4",
+    "title": "BH Test Site",
+    "subdomain": "bhsite460148",
+    "spaceKeys": [
+     "BHTEST",
+     "BHREST214432"
+    ],
+    "theme": {},
+    "headerLinks": [],
+    "footerText": "",
+    "spaceNames": {},
+    "showSpaceTabs": false,
+    "showSpaceAvatars": false,
+    "showPageDates": false,
+    "showPageAuthor": false,
+    "askAiVoiceOff": false,
+    "integrations": {
+     "capableAnalytics": false,
+     "cookieConsent": false
+    },
+    "access": {
+     "visibility": "public",
+     "hasPassword": true,
+     "sessionTtlHours": 24
+    },
+    "deltaDeploy": false,
+    "deployStatus": "deployed",
+    "lastDeployedAt": "2026-12-17T21:58:30.762Z",
+    "lastDeployedGeneratorVersion": 83,
+    "lastProcessId": "4e2d482a-a68d-4750-9e59-da0b31d30401",
+    "createdAt": "2026-12-16T22:29:10.196Z",
+    "updatedAt": "2026-12-18T00:31:35.696Z"
+   }
+  }
+ }
+}

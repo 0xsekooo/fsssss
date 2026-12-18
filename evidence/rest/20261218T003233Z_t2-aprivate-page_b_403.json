@@ -1,0 +1,8 @@
+{
+ "ts": "20261218T003233Z",
+ "who": "b",
+ "method": "GET",
+ "path": "/wiki/rest/api/content/3440702?expand=body.storage",
+ "status": 403,
+ "response_text": "{\"statusCode\":403,\"data\":{\"authorized\":false,\"valid\":false,\"errors\":[{\"message\":{\"key\":\"confluence.space.restricted\",\"translation\":\"Space is restricted\",\"args\":[]}}],\"successful\":false},\"message\":\"com.atlassian.confluence.api.service.exceptions.api.PermissionException: Space is restricted\"}"
+}

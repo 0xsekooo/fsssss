@@ -1,0 +1,14 @@
+{
+ "ts": "20261217T231032Z",
+ "who": "a",
+ "method": "POST",
+ "path": "/v1/diagram/vega/svg?token=<redacted>",
+ "status": 400,
+ "request_body": {
+  "diagram_source": "{\"$schema\": \"https://vega.github.io/schema/vega/v5.json\", \"width\": 120, \"height\": 40, \"marks\": [{\"type\": \"text\", \"encode\": {\"enter\": {\"text\": {\"value\": \"BH_VEGA_OK\"}}}}]}",
+  "diagram_type": "vega",
+  "output_format": "svg"
+ },
+ "response_content_type": null,
+ "response_text": ""
+}

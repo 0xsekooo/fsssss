@@ -1,0 +1,15 @@
+{
+ "ts": "20261217T000532Z",
+ "who": "a",
+ "method": "POST",
+ "path": "/v1/url/sign",
+ "status": 200,
+ "request_body": {
+  "purpose": "img",
+  "urls": [
+   "aHR0cDovLzE2OS4yNTQuMTY5LjI1NC5zc2xpcC5pby9sYXRlc3QvbWV0YS1kYXRhL2FtaS1pZA=="
+  ]
+ },
+ "response_content_type": null,
+ "response_text": "{\"signed\":{}}"
+}

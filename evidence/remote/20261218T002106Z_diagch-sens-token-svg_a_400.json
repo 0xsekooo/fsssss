@@ -1,0 +1,8 @@
+{
+ "ts": "20261218T002106Z",
+ "who": "a",
+ "method": "POST",
+ "path": "/v1/diagram/plantuml/svg?token=<redacted>",
+ "status": 400,
+ "response_text": ""
+}

@@ -1,0 +1,44 @@
+{
+ "ts": "20261217T203923Z",
+ "who": "a",
+ "site": "gogle0points",
+ "method": "PUT",
+ "path": "/wiki/rest/api/content/3506177/restriction",
+ "request_body": [
+  {
+   "operation": "read",
+   "restrictions": {
+    "user": {
+     "results": [
+      {
+       "type": "known",
+       "accountId": "712020:4a2ffddb-c6af-4bbb-ac6f-95f91d5bddea"
+      }
+     ]
+    },
+    "group": {
+     "results": []
+    }
+   }
+  },
+  {
+   "operation": "update",
+   "restrictions": {
+    "user": {
+     "results": [
+      {
+       "type": "known",
+       "accountId": "712020:4a2ffddb-c6af-4bbb-ac6f-95f91d5bddea"
+      }
+     ]
+    },
+    "group": {
+     "results": []
+    }
+   }
+  }
+ ],
+ "status": 403,
+ "content_type": "application/json",
+ "response_text": "{\"statusCode\":403,\"data\":{\"authorized\":false,\"valid\":false,\"errors\":[{\"message\":{\"translation\":\"Not enough permissions to alter ContentRestrictions on a content with ContentId <3506177>\",\"args\":[]}}],\"successful\":false},\"message\":\"com.atlassian.confluence.api.service.exceptions.api.PermissionException: Not enough permissions to alter ContentRestrictions on a content with ContentId <3506177>\"}"
+}

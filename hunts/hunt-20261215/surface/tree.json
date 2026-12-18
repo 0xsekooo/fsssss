@@ -1,0 +1,54 @@
+{
+  "schema_version": "bughunter.workspace.v1",
+  "root_node_id": "n_4eae31921d128cac",
+  "nodes": {
+    "n_4eae31921d128cac": {
+      "id": "n_4eae31921d128cac",
+      "kind": "application",
+      "name": "capable",
+      "parent_id": null,
+      "children": [],
+      "source": {
+        "file": null,
+        "line_start": null,
+        "line_end": null
+      },
+      "provenance": {
+        "discovered_by": "orchestrator",
+        "method": "hunt-init",
+        "at": "2026-12-15T20:40:42+00:00",
+        "confidence": "high"
+      },
+      "params": [],
+      "returns": "unknown",
+      "side_effects": [],
+      "callers": [],
+      "callees": [],
+      "related": [],
+      "auth": {
+        "authentication": "unknown",
+        "authorization": "unknown",
+        "validation": "unknown"
+      },
+      "data_flow": "unknown",
+      "hypotheses": [],
+      "questions": [],
+      "status": "discovered",
+      "next_step": "unknown",
+      "http_method": null,
+      "updated_at": "2026-12-15T20:40:42+00:00",
+      "updated_by": "orchestrator"
+    },
+    "prog_prog80415b2524ae7dd4": {
+      "id": "prog_prog80415b2524ae7dd4",
+      "kind": "program",
+      "name": "capable",
+      "parent": null,
+      "source": "surface-inventory.json",
+      "provenance": "surface-inventory",
+      "confidence": "HIGH",
+      "created_by": "orchestrator",
+      "updated_at": "2026-12-15T20:40:49+00:00"
+    }
+  }
+}

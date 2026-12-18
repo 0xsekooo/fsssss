@@ -1,0 +1,77 @@
+{
+  "schema_version": "bughunter.workspace.v1",
+  "writer": "hunt_workspace.py",
+  "task_statuses": [
+    "blocked",
+    "completed",
+    "deferred",
+    "failed",
+    "planned",
+    "running",
+    "skipped"
+  ],
+  "security_states": [
+    "BLOCKED",
+    "CONFIRMED",
+    "ERROR",
+    "INCONCLUSIVE",
+    "NEGATIVE_WITHIN_TESTED_SCOPE",
+    "NOT_REPRODUCED",
+    "UNTESTED"
+  ],
+  "failure_classes": [
+    "application_response",
+    "authentication",
+    "authorization",
+    "dependency",
+    "environmental",
+    "invalid_input",
+    "parser_failure",
+    "rate_limit",
+    "scope_restriction",
+    "timeout",
+    "tool_failure",
+    "unknown",
+    "unsupported_operation"
+  ],
+  "block_classes": [
+    "authentication_requirement",
+    "authorization_enforcement",
+    "client_side_restriction",
+    "csrf_rejection",
+    "network_or_infrastructure_failure",
+    "rate_limiting",
+    "session_state_dependency",
+    "unknown",
+    "waf_or_bot_challenge"
+  ],
+  "block_statuses": [
+    "ALTERNATIVE_QUEUED",
+    "BLOCKED_PERMANENT",
+    "OPEN",
+    "RESOLVED_EXPECTED_CONTROL",
+    "RESOLVED_PREREQUISITE_MISSING"
+  ],
+  "kinds": [
+    "api_group",
+    "application",
+    "authz",
+    "call_site",
+    "class",
+    "component",
+    "endpoint",
+    "event",
+    "form",
+    "function",
+    "handler",
+    "javascript",
+    "method",
+    "middleware",
+    "module",
+    "page",
+    "parameter",
+    "ui_route"
+  ],
+  "notes": "Unavailable fields are unknown or unobserved. Values are never stored.",
+  "promotion": "This ledger does not set program ledger.jsonl status."
+}

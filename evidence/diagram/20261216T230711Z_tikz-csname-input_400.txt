@@ -1,0 +1,22 @@
+Error 400: ! LaTeX Error: File `/etc/hostname.tex' not found.
+
+Type X to quit or <RETURN> to proceed,
+or enter new name. (Default extension: tex)
+
+Enter file name: 
+! Emergency stop.
+<read *> 
+         
+l.3 \csname input\endcsname{/etc/hostname}
+
+latex: Not reading from /dev/null.tex (openin_any = p; no extended check).
+
+latex: Not reading from /dev/null.tex (openin_any = p; no extended check).
+
+latex: Not reading from /dev/null.tex (openin_any = p; no extended check).
+
+latex: Not reading from /etc/hostname (openin_any = p; no extended check).
+
+latex: Not reading from /etc/hostname (openin_any = p; no extended check).
+
+latex: Not reading from /etc/hostname (openin_any = p; no extended check). (exit code 1)

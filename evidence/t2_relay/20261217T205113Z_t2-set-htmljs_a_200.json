@@ -1,0 +1,78 @@
+{
+ "ts": "20261217T205113Z",
+ "who": "a",
+ "tag": "t2-set-htmljs",
+ "http_status": 200,
+ "request": {
+  "operationName": "useInvokeExtensionRelayMutation",
+  "variables": {
+   "input": {
+    "contextIds": [
+     "ari:cloud:confluence:9476e477-625b-48ff-97cb-8ab376cb4575:workspace/725b1575-72db-4d46-bc69-1fc64dcc4b05"
+    ],
+    "extensionId": "ari:cloud:ecosystem::extension/940ba09e-2961-4460-b5d2-92bc1d4754e8/a4748ec2-e494-4e79-8df6-4bef5e1e06a3/static/conf-wrapper-space",
+    "payload": {
+     "call": {
+      "functionKey": "rpc",
+      "payload": {
+       "type": "mutation",
+       "path": "accessor.confluence.appsettings.setFeatures",
+       "input": {
+        "htmlMacroJavascriptEnabled": true
+       },
+       "isBatchCall": false
+      }
+     },
+     "context": {
+      "localId": "ari-cloud-ecosystem--extension-940ba09e-2961-4460-b5d2-92bc1d4754e8-a4748ec2-e494-4e79-8df6-4bef5e1e06a3-static-conf-wrapper-space",
+      "environmentId": "a4748ec2-e494-4e79-8df6-4bef5e1e06a3",
+      "environmentType": "PRODUCTION",
+      "moduleKey": "conf-wrapper-space",
+      "siteUrl": "https://gogle0points.atlassian.net",
+      "appVersion": "14.7.0",
+      "extension": {
+       "space": {
+        "id": "1277954",
+        "key": "BHTEST"
+       },
+       "type": "confluence:spacePage"
+      },
+      "spaceKey": "BHTEST",
+      "space": {
+       "id": "1277954",
+       "key": "BHTEST"
+      },
+      "type": "confluence:spacePage",
+      "macro": null
+     },
+     "contextToken": "eyJhbGciOiJS...<redacted>"
+    },
+    "entryPoint": "resolver"
+   }
+  }
+ },
+ "response_redacted": {
+  "result": {
+   "data": {
+    "nodeId": "global-confluence",
+    "version": 0,
+    "type": "appsettings",
+    "containerId": "global",
+    "data": {
+     "featurePermissions": {
+      "teamAdmin": {
+       "feature": "teamAdmin",
+       "userPermissions": [],
+       "groupPermissions": []
+      }
+     },
+     "features": {
+      "htmlMacroJavascriptEnabled": true
+     }
+    },
+    "createdBy": "712020:465bf50e-43bb-4c6d-a62d-daf05100c5c6",
+    "createdAt": 1797540673
+   }
+  }
+ }
+}

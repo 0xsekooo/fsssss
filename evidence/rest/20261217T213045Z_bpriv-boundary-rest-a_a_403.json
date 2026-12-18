@@ -1,0 +1,11 @@
+{
+ "ts": "20261217T213045Z",
+ "who": "a",
+ "site": "gogle0points",
+ "method": "GET",
+ "path": "/wiki/rest/api/content/3309771?expand=space,version",
+ "request_body": "<raw>",
+ "status": 403,
+ "content_type": "application/json",
+ "response_text": "{\"statusCode\":403,\"data\":{\"authorized\":false,\"valid\":false,\"errors\":[{\"message\":{\"key\":\"confluence.space.restricted\",\"translation\":\"Space is restricted\",\"args\":[]}}],\"successful\":false},\"message\":\"com.atlassian.confluence.api.service.exceptions.api.PermissionException: Space is restricted\"}"
+}

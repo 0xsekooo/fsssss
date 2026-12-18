@@ -1,0 +1,123 @@
+{
+ "ts": "20261217T223402Z",
+ "who": "a",
+ "tag": "apprreset-set",
+ "http_status": 200,
+ "request": {
+  "operationName": "useInvokeExtensionRelayMutation",
+  "variables": {
+   "input": {
+    "contextIds": [
+     "ari:cloud:confluence:e55b5a6d-274f-4b15-a4c1-35d3e335d6a4:workspace/33a43f51-7a15-4f7c-8e10-9e0c903d75f9"
+    ],
+    "extensionId": "ari:cloud:ecosystem::extension/940ba09e-2961-4460-b5d2-92bc1d4754e8/a4748ec2-e494-4e79-8df6-4bef5e1e06a3/static/conf-wrapper-space",
+    "payload": {
+     "call": {
+      "functionKey": "rpc",
+      "payload": {
+       "type": "mutation",
+       "path": "approval.confluence.content.set",
+       "input": {
+        "contentId": "9240667",
+        "contentType": "page",
+        "options": {
+         "minimumApprovers": 1,
+         "minimumRejections": 1
+        },
+        "users": [
+         "712020:465bf50e-43bb-4c6d-a62d-daf05100c5c6"
+        ]
+       },
+       "isBatchCall": false
+      }
+     },
+     "context": {
+      "cloudId": "e55b5a6d-274f-4b15-a4c1-35d3e335d6a4",
+      "localId": "ari-cloud-ecosystem--extension-940ba09e-2961-4460-b5d2-92bc1d4754e8-a4748ec2-e494-4e79-8df6-4bef5e1e06a3-static-conf-wrapper-space",
+      "accountId": "712020:465bf50e-43bb-4c6d-a62d-daf05100c5c6",
+      "environmentId": "a4748ec2-e494-4e79-8df6-4bef5e1e06a3",
+      "environmentType": "PRODUCTION",
+      "moduleKey": "conf-wrapper-space",
+      "siteUrl": "https://numfusa.atlassian.net",
+      "appVersion": "14.9.0",
+      "extension": {
+       "space": {
+        "id": "819204",
+        "key": "SD"
+       },
+       "type": "confluence:spacePage"
+      },
+      "spaceKey": "SD",
+      "space": {
+       "id": "819204",
+       "key": "SD"
+      },
+      "type": "confluence:spacePage"
+     },
+     "contextToken": "eyJhbGciOiJS...<redacted>"
+    },
+    "entryPoint": "resolver"
+   }
+  }
+ },
+ "response_redacted": {
+  "data": {
+   "invokeExtension": {
+    "success": true,
+    "response": {
+     "body": {
+      "result": {
+       "data": {
+        "nodeId": "page-9240667",
+        "version": 1,
+        "type": "approval.content",
+        "containerId": "9240667",
+        "data": {
+         "createdBy": "712020:465bf50e-43bb-4c6d-a62d-daf05100c5c6",
+         "createdAt": 1797546833,
+         "state": 1,
+         "status": 0,
+         "statusAt": 1797546833,
+         "options": {
+          "minimumApprovers": 1,
+          "minimumRejections": 1,
+          "publishOnApproval": false
+         },
+         "users": [
+          {
+           "createdBy": "712020:465bf50e-43bb-4c6d-a62d-daf05100c5c6",
+           "createdAt": 1797546833,
+           "accountId": "712020:465bf50e-43bb-4c6d-a62d-daf05100c5c6",
+           "status": 0,
+           "respondedAt": null
+          }
+         ],
+         "events": [
+          {
+           "createdBy": "712020:465bf50e-43bb-4c6d-a62d-daf05100c5c6",
+           "createdAt": 1797546833,
+           "accountId": "712020:465bf50e-43bb-4c6d-a62d-daf05100c5c6",
+           "status": 4
+          }
+         ]
+        },
+        "createdBy": "712020:465bf50e-43bb-4c6d-a62d-daf05100c5c6",
+        "createdAt": 1797546841
+       }
+      }
+     }
+    },
+    "contextToken": {
+     "jwt": "eyJhbGciOiJS...<redacted>",
+     "expiresAt": "1797546948000"
+    },
+    "rateLimitProperties": {
+     "rateLimitRemaining": 99,
+     "rateLimitReset": 1797546840,
+     "rateLimitValue": 300
+    },
+    "errors": null
+   }
+  }
+ }
+}

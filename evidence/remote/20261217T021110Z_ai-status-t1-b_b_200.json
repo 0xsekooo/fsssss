@@ -1,0 +1,10 @@
+{
+ "ts": "20261217T021110Z",
+ "who": "b",
+ "method": "GET",
+ "path": "/v1/ai/status",
+ "status": 200,
+ "request_body": "<raw>",
+ "response_content_type": null,
+ "response_text": "{\"enabled\":true,\"builtin\":false,\"mode\":\"builtin\",\"usable\":false,\"reason\":\"builtin_unavailable\"}"
+}

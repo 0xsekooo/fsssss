@@ -1,0 +1,13 @@
+{
+ "ts": "20261218T001210Z",
+ "who": "a",
+ "method": "POST",
+ "path": "/v1/diagram/plantuml/svg?token=<redacted>",
+ "status": 400,
+ "request_body": {
+  "diagram_source": "@startuml\nAlice -> Bob: hi\n@enduml"
+ },
+ "response_content_type": null,
+ "response_headers": {},
+ "response_text": ""
+}

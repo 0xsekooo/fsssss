@@ -1,0 +1,88 @@
+{
+ "ts": "20261217T204719Z",
+ "who": "b",
+ "tag": "q-series-b",
+ "http_status": 200,
+ "request": {
+  "operationName": "useInvokeExtensionRelayMutation",
+  "variables": {
+   "input": {
+    "contextIds": [
+     "ari:cloud:confluence:9476e477-625b-48ff-97cb-8ab376cb4575:workspace/725b1575-72db-4d46-bc69-1fc64dcc4b05"
+    ],
+    "extensionId": "ari:cloud:ecosystem::extension/940ba09e-2961-4460-b5d2-92bc1d4754e8/a4748ec2-e494-4e79-8df6-4bef5e1e06a3/static/conf-wrapper-space",
+    "payload": {
+     "call": {
+      "functionKey": "rpc",
+      "payload": {
+       "type": "query",
+       "path": "quality.report.series",
+       "input": {
+        "period": "week"
+       },
+       "isBatchCall": false
+      }
+     },
+     "context": {
+      "localId": "ari-cloud-ecosystem--extension-940ba09e-2961-4460-b5d2-92bc1d4754e8-a4748ec2-e494-4e79-8df6-4bef5e1e06a3-static-conf-wrapper-space",
+      "environmentId": "a4748ec2-e494-4e79-8df6-4bef5e1e06a3",
+      "environmentType": "PRODUCTION",
+      "moduleKey": "conf-wrapper-space",
+      "siteUrl": "https://gogle0points.atlassian.net",
+      "appVersion": "14.7.0",
+      "extension": {
+       "space": {
+        "id": "1277954",
+        "key": "BHTEST"
+       },
+       "type": "confluence:spacePage"
+      },
+      "spaceKey": "BHTEST",
+      "space": {
+       "id": "1277954",
+       "key": "BHTEST"
+      },
+      "type": "confluence:spacePage",
+      "macro": null
+     },
+     "contextToken": "eyJhbGciOiJS...<redacted>"
+    },
+    "entryPoint": "resolver"
+   }
+  }
+ },
+ "response_redacted": {
+  "result": {
+   "data": {
+    "period": "week",
+    "points": [
+     {
+      "capturedAt": 1797540407545,
+      "indexedPages": 18,
+      "olderThanYears": {
+       "1": 0,
+       "2": 0,
+       "3": 0,
+       "5": 0
+      },
+      "periodKey": "2026-12-14",
+      "tagCounts": {
+       "alt-text": 2,
+       "cap-sentence": 6,
+       "cap-title-ap": 6,
+       "cap-title-chicago": 6,
+       "empty-page": 9
+      },
+      "totalPages": 18,
+      "wordBuckets": {
+       "300to1000": 1,
+       "50to300": 5,
+       "gte1000": 0,
+       "lt50": 12
+      }
+     }
+    ]
+   }
+  }
+ }
+}

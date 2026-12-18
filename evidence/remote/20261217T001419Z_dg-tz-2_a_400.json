@@ -1,0 +1,15 @@
+{
+ "ts": "20261217T001419Z",
+ "who": "a",
+ "method": "POST",
+ "path": "/v1/diagram/tikz",
+ "status": 400,
+ "request_body": {
+  "diagram_source": "\\begin{tikzpicture}\\draw (0,0) circle (1);\\end{tikzpicture}",
+  "diagram_type": "tikz",
+  "engine_version": "",
+  "dark_mode": false
+ },
+ "response_content_type": null,
+ "response_text": "Error 400: ! LaTeX Error: Missing \\begin{document}.\n\nSee the LaTeX manual or LaTeX Companion for explanation.\nType  H <return>  for immediate help.\n ...                                              \n                                                  \nl.2 ...re}\\draw (0,0) circle (1);\\end{tikzpicture}\n\nlatex: Not reading from /dev/null.tex (openin_any = p; no extended check).\n\nlatex: Not reading from /dev/null.tex (openin_any = p; no extended check).\n\nlatex: Not reading from /dev/null.tex (openin_any = p; no extended check). (exit code 1)"
+}

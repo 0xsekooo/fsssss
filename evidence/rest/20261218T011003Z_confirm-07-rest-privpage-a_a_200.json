@@ -1,0 +1,11 @@
+{
+ "ts": "20261218T011003Z",
+ "who": "a",
+ "site": "gogle0points",
+ "method": "GET",
+ "path": "/wiki/rest/api/content/3440702?expand=body.storage",
+ "request_body": "<raw>",
+ "status": 200,
+ "content_type": "application/json",
+ "response_text": "{\"id\":\"3440702\",\"type\":\"page\",\"ari\":\"ari:cloud:confluence:9476e477-625b-48ff-97cb-8ab376cb4575:page/3440702\",\"base64EncodedAri\":\"YXJpOmNsb3VkOmNvbmZsdWVuY2U6OTQ3NmU0NzctNjI1Yi00OGZmLTk3Y2ItOGFiMzc2Y2I0NTc1OmNvbnRlbnQvMzQ0MDcwMg==\",\"status\":\"current\",\"title\":\"BH Restricted Space BHREST214432 Home\",\"macroRenderedOutput\":{},\"body\":{\"storage\":{\"value\":\"<p>BH_PRIVATE_CANARY_7c41d9 &mdash; only account A can read this space.</p>\",\"representation\":\"storage\",\"embeddedContent\":[],\"_expandable\":{\"content\":\"/rest/api/content/3440702\"}},\"_expandable\":{\"editor\":\"\",\"atlas_doc_format\":\"\",\"view\":\"\",\"export_view\":\"\",\"styled_view\":\"\",\"markdown\":\"\",\"dynamic\":\"\",\"editor2\":\"\",\"anonymous_export_view\":\"\"}},\"extensions\":{\"position\":941},\"_expandable\":{\"container\":\"/rest/api/space/BHREST214432\",\"metadata\":\"\",\"restrictions\":\"/rest/api/content/3440702/restriction/byOperation\",\"history\":\"/rest/api/content/3440702/history\",\"version\":\"\",\"descendants\":\"/rest/api/content/3440702/descendant\",\"space\":\"/rest/api/space/BHREST214432\",\"childTypes\":\"\",\"schedulePublishInfo\":\"\",\"operations\":\"\",\"schedulePublishDate\":\"\",\"children\":\"/rest/api/content/3440702/child\",\"ancestors\":\"\",\"draftVersion\":\"\"},\"_links\":{\"editui\":\"/spaces/BHREST214432/pages/edit-v2/3440702\",\"webui\":\"/spaces/BHREST214432/overview\",\"edituiv2\":\"/spaces/BHREST214432/pages/edit-v2/3440702\",\"context\":\"/wiki\",\"self\":\"https://gogle0points.atlassian.net/wiki/rest/api/content/3440702\",\"tinyui\":\"/x/PoA0\",\"collection\":\"/rest/api/content\",\"base\":\"https://gogle0points.atlassian.net/wiki\"}}"
+}
